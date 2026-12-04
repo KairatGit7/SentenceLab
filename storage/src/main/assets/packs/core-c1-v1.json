@@ -1,0 +1,1775 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "core-c1-v1",
+    "title": "SentenceLab · C1",
+    "scope": "task",
+    "created": "2026-12-04"
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "adverbs-1",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "adverbs-1-01",
+            "prompt": "When did you first understand where the extra fees came from?",
+            "template": "Only [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "understand",
+              "reviewing",
+              "fees",
+              "the",
+              "never",
+              "I",
+              "after",
+              "did",
+              "invoices",
+              "the"
+            ],
+            "answers": [
+              6,
+              1,
+              3,
+              8,
+              7,
+              5,
+              0,
+              9,
+              2
+            ],
+            "correct_sentence": "Only after reviewing the invoices did I understand the fees.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только после проверки счетов я понял, откуда взялись сборы.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-02",
+            "prompt": "When did the team finally notice a problem with the readings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "notice",
+              "the",
+              "Only",
+              "did",
+              "test",
+              "the",
+              "error",
+              "the",
+              "repeating",
+              "team",
+              "never",
+              "after"
+            ],
+            "answers": [
+              2,
+              11,
+              8,
+              5,
+              4,
+              3,
+              1,
+              9,
+              0,
+              7,
+              6
+            ],
+            "correct_sentence": "Only after repeating the test did the team notice the error.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только повторив эксперимент, команда заметила ошибку.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-03",
+            "prompt": "When did you realize why the bus no longer stopped there?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "did",
+              "reading",
+              "never",
+              "notice",
+              "I",
+              "the",
+              "understand",
+              "Only",
+              "the",
+              "after",
+              "change"
+            ],
+            "answers": [
+              7,
+              9,
+              1,
+              5,
+              3,
+              0,
+              4,
+              6,
+              8,
+              10
+            ],
+            "correct_sentence": "Only after reading the notice did I understand the change.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только прочитав объявление, я понял причину изменения.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-04",
+            "prompt": "At what point did the tenant agree to reimburse the owner?",
+            "template": "Only [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "agree",
+              "never",
+              "tenant",
+              "photographs",
+              "pay",
+              "to",
+              "the",
+              "did",
+              "after",
+              "seeing",
+              "the"
+            ],
+            "answers": [
+              8,
+              9,
+              10,
+              3,
+              7,
+              6,
+              2,
+              0,
+              5,
+              4
+            ],
+            "correct_sentence": "Only after seeing the photographs did the tenant agree to pay.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только увидев фотографии, арендатор согласился заплатить.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-05",
+            "prompt": "When did the department confirm that the timetable was wrong?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "the",
+              "confirm",
+              "original",
+              "the",
+              "never",
+              "did",
+              "Only",
+              "department",
+              "this",
+              "after",
+              "checking",
+              "records"
+            ],
+            "answers": [
+              6,
+              9,
+              10,
+              3,
+              2,
+              11,
+              5,
+              0,
+              7,
+              1,
+              8
+            ],
+            "correct_sentence": "Only after checking the original records did the department confirm this.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только проверив исходные записи, отдел подтвердил это.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-06",
+            "prompt": "When did your colleague recognize the value of the old map?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "after",
+              "maps",
+              "its",
+              "colleague",
+              "appreciate",
+              "value",
+              "Only",
+              "did",
+              "never",
+              "comparing",
+              "the",
+              "my"
+            ],
+            "answers": [
+              6,
+              0,
+              9,
+              10,
+              1,
+              7,
+              11,
+              3,
+              4,
+              2,
+              5
+            ],
+            "correct_sentence": "Only after comparing the maps did my colleague appreciate its value.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только сравнив карты, мой коллега оценил её ценность.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-07",
+            "prompt": "When did the consultants understand the scale of the disruption?",
+            "template": "Only [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "the",
+              "did",
+              "scale",
+              "consultants",
+              "after",
+              "staff",
+              "grasp",
+              "interviewing",
+              "never",
+              "the"
+            ],
+            "answers": [
+              5,
+              8,
+              10,
+              6,
+              2,
+              0,
+              4,
+              7,
+              1,
+              3
+            ],
+            "correct_sentence": "Only after interviewing the staff did the consultants grasp the scale.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Только опросив сотрудников, консультанты поняли масштаб перебоев.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-08",
+            "prompt": "Why did it take the committee so long to revisit the vote?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "the",
+              "revisit",
+              "after",
+              "vote",
+              "the",
+              "never",
+              "did",
+              "committee",
+              "the",
+              "petition",
+              "receiving",
+              "Only"
+            ],
+            "answers": [
+              11,
+              2,
+              10,
+              4,
+              9,
+              6,
+              0,
+              7,
+              1,
+              8,
+              3
+            ],
+            "correct_sentence": "Only after receiving the petition did the committee revisit the vote.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Комитет вернулся к голосованию только после получения петиции.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-09",
+            "prompt": "When did Noor decide to change the device settings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "reading",
+              "did",
+              "after",
+              "Only",
+              "the",
+              "the",
+              "change",
+              "never",
+              "Noor",
+              "settings",
+              "manual"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              5,
+              10,
+              1,
+              8,
+              6,
+              4,
+              9
+            ],
+            "correct_sentence": "Only after reading the manual did Noor change the settings.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Нур изменил настройки только после прочтения инструкции.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          },
+          {
+            "id": "adverbs-1-10",
+            "prompt": "What did it take for the library to revise its lending policy?",
+            "template": "Only [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "surveying",
+              "the",
+              "policy",
+              "library",
+              "did",
+              "its",
+              "users",
+              "revise",
+              "never",
+              "after",
+              "its"
+            ],
+            "answers": [
+              9,
+              0,
+              10,
+              6,
+              4,
+              1,
+              3,
+              7,
+              5,
+              2
+            ],
+            "correct_sentence": "Only after surveying its users did the library revise its policy.",
+            "explanation": "Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "adverbs",
+                "word_order"
+              ],
+              "translation_ru": "Библиотека пересмотрела правила выдачи книг только после опроса читателей.",
+              "explanation_ru": "Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.",
+              "distractors_en": "Never changes the meaning. Here the speaker says the action happened only after a particular event.",
+              "distractors_ru": "Never меняет смысл. Здесь действие произошло только после конкретного события."
+            }
+          }
+        ]
+      },
+      {
+        "id": "complex_sentences-2",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "complex_sentences-2-01",
+            "prompt": "Could the team have prevented the overflow by inspecting the drain?",
+            "template": "They [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "inspected",
+              "the",
+              "the",
+              "overflow",
+              "had",
+              "they",
+              "drain",
+              "prevented",
+              "would",
+              "has",
+              "have"
+            ],
+            "answers": [
+              8,
+              10,
+              7,
+              2,
+              3,
+              4,
+              5,
+              0,
+              1,
+              6
+            ],
+            "correct_sentence": "They would have prevented the overflow had they inspected the drain.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы они проверили слив, то предотвратили бы перелив.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-02",
+            "prompt": "Would you have made the train if the lecture had ended sooner?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "the",
+              "would",
+              "the",
+              "ended",
+              "I",
+              "sooner",
+              "lecture",
+              "have",
+              "has",
+              "train",
+              "had",
+              "caught"
+            ],
+            "answers": [
+              4,
+              1,
+              7,
+              11,
+              0,
+              9,
+              10,
+              2,
+              6,
+              3,
+              5
+            ],
+            "correct_sentence": "I would have caught the train had the lecture ended sooner.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы лекция закончилась раньше, я бы успел на поезд.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-03",
+            "prompt": "Could you have saved room if you had used smaller boxes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "saved",
+              "has",
+              "boxes",
+              "have",
+              "had",
+              "we",
+              "would",
+              "used",
+              "space",
+              "We",
+              "smaller"
+            ],
+            "answers": [
+              9,
+              6,
+              3,
+              0,
+              8,
+              4,
+              5,
+              7,
+              10,
+              2
+            ],
+            "correct_sentence": "We would have saved space had we used smaller boxes.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы мы взяли коробки поменьше, то сэкономили бы место.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-04",
+            "prompt": "Would the lab have caught the defect by repeating the test?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "would",
+              "it",
+              "repeated",
+              "defect",
+              "lab",
+              "test",
+              "has",
+              "the",
+              "spotted",
+              "have",
+              "the",
+              "had"
+            ],
+            "answers": [
+              4,
+              0,
+              9,
+              8,
+              7,
+              3,
+              11,
+              1,
+              2,
+              10,
+              5
+            ],
+            "correct_sentence": "The lab would have spotted the defect had it repeated the test.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы лаборатория повторила проверку, она бы обнаружила дефект.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-05",
+            "prompt": "Could they have noticed the duplicate bookings without that report?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "calendar",
+              "They",
+              "have",
+              "they",
+              "noticed",
+              "had",
+              "duplicates",
+              "would",
+              "has",
+              "checked",
+              "the",
+              "the"
+            ],
+            "answers": [
+              1,
+              7,
+              2,
+              4,
+              10,
+              6,
+              5,
+              3,
+              9,
+              11,
+              0
+            ],
+            "correct_sentence": "They would have noticed the duplicates had they checked the calendar.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы они сверились с календарём, они бы заметили повторные брони.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-06",
+            "prompt": "Would you have visited the exhibition with more time?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "would",
+              "have",
+              "stayed",
+              "I",
+              "I",
+              "visited",
+              "has",
+              "the",
+              "longer",
+              "had",
+              "exhibition"
+            ],
+            "answers": [
+              3,
+              0,
+              1,
+              5,
+              7,
+              10,
+              9,
+              4,
+              2,
+              8
+            ],
+            "correct_sentence": "I would have visited the exhibition had I stayed longer.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы я остался подольше, то посетил бы выставку.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-07",
+            "prompt": "Would you have purchased the insurance if you'd known about the storm?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "about",
+              "storm",
+              "insurance",
+              "bought",
+              "would",
+              "had",
+              "known",
+              "has",
+              "have",
+              "I"
+            ],
+            "answers": [
+              5,
+              9,
+              4,
+              3,
+              6,
+              10,
+              7,
+              1,
+              0,
+              2
+            ],
+            "correct_sentence": "I would have bought insurance had I known about the storm.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы я знал о буре, то купил бы страховку.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-08",
+            "prompt": "Would the guide have changed the route if warned about the closure?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "warning",
+              "received",
+              "The",
+              "changed",
+              "would",
+              "had",
+              "the",
+              "she",
+              "have",
+              "has",
+              "guide",
+              "course"
+            ],
+            "answers": [
+              2,
+              10,
+              4,
+              8,
+              3,
+              11,
+              5,
+              7,
+              1,
+              6,
+              0
+            ],
+            "correct_sentence": "The guide would have changed course had she received the warning.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы экскурсовод получила предупреждение, она бы изменила маршрут.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-09",
+            "prompt": "Would Lina have applied if she had known the deadline?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "had",
+              "she",
+              "have",
+              "the",
+              "would",
+              "earlier",
+              "Lina",
+              "has",
+              "deadline",
+              "known",
+              "applied"
+            ],
+            "answers": [
+              6,
+              4,
+              2,
+              10,
+              5,
+              0,
+              1,
+              9,
+              3,
+              8
+            ],
+            "correct_sentence": "Lina would have applied earlier had she known the deadline.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы Лина знала срок подачи заявок, она бы подала заявку раньше.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          },
+          {
+            "id": "complex_sentences-2-10",
+            "prompt": "Could we have kept the room if we had paid the deposit sooner?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "paid",
+              "room",
+              "the",
+              "would",
+              "have",
+              "has",
+              "had",
+              "earlier",
+              "we",
+              "kept"
+            ],
+            "answers": [
+              3,
+              4,
+              9,
+              2,
+              1,
+              6,
+              8,
+              0,
+              7
+            ],
+            "correct_sentence": "We would have kept the room had we paid earlier.",
+            "explanation": "Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "complex_sentences",
+                "past_perfect"
+              ],
+              "translation_ru": "Если бы мы заплатили раньше, комната бы осталась за нами.",
+              "explanation_ru": "В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.",
+              "distractors_en": "Has does not open this past counterfactual construction.",
+              "distractors_ru": "Has не вводит такую конструкцию о нереальном прошлом."
+            }
+          }
+        ]
+      },
+      {
+        "id": "passive-3",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "passive-3-01",
+            "prompt": "What does the archive believe happened to the original chart?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "having",
+              "during",
+              "disappeared",
+              "have",
+              "chart",
+              "believed",
+              "a",
+              "to",
+              "move",
+              "original",
+              "is"
+            ],
+            "answers": [
+              9,
+              4,
+              10,
+              5,
+              7,
+              3,
+              2,
+              1,
+              6,
+              8
+            ],
+            "correct_sentence": "The original chart is believed to have disappeared during a move.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Считается, что оригинал диаграммы пропал во время переезда.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-02",
+            "prompt": "When do they think the conservation work began?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "is",
+              "The",
+              "started",
+              "spring",
+              "have",
+              "conservation",
+              "to",
+              "work",
+              "thought",
+              "last",
+              "having"
+            ],
+            "answers": [
+              1,
+              5,
+              7,
+              0,
+              8,
+              6,
+              4,
+              2,
+              9,
+              3
+            ],
+            "correct_sentence": "The conservation work is thought to have started last spring.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Предполагается, что реставрационные работы начались прошлой весной.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-03",
+            "prompt": "Where do reporters think the equipment was shipped?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "been",
+              "have",
+              "equipment",
+              "to",
+              "shipped",
+              "campus",
+              "is",
+              "another",
+              "believed",
+              "having",
+              "The",
+              "to"
+            ],
+            "answers": [
+              10,
+              2,
+              6,
+              8,
+              11,
+              1,
+              0,
+              4,
+              3,
+              7,
+              5
+            ],
+            "correct_sentence": "The equipment is believed to have been shipped to another campus.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Считается, что оборудование отправили в другой кампус.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-04",
+            "prompt": "How long do the investigators think the leak went undetected?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "weeks",
+              "having",
+              "leak",
+              "thought",
+              "for",
+              "several",
+              "have",
+              "continued",
+              "is",
+              "to"
+            ],
+            "answers": [
+              2,
+              8,
+              3,
+              9,
+              6,
+              7,
+              4,
+              5,
+              0
+            ],
+            "correct_sentence": "The leak is thought to have continued for several weeks.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Предполагается, что утечка продолжалась несколько недель.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-05",
+            "prompt": "When do local historians think the old bridge finally collapsed?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "collapsed",
+              "to",
+              "have",
+              "having",
+              "is",
+              "winter",
+              "bridge",
+              "The",
+              "the",
+              "during",
+              "believed",
+              "floods"
+            ],
+            "answers": [
+              7,
+              6,
+              4,
+              10,
+              1,
+              2,
+              0,
+              9,
+              8,
+              5,
+              11
+            ],
+            "correct_sentence": "The bridge is believed to have collapsed during the winter floods.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Считается, что мост обрушился во время зимних паводков.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-06",
+            "prompt": "How do researchers explain the change in animal numbers?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "believed",
+              "drought",
+              "animals",
+              "The",
+              "have",
+              "having",
+              "to",
+              "are",
+              "the",
+              "during",
+              "migrated"
+            ],
+            "answers": [
+              3,
+              2,
+              7,
+              0,
+              6,
+              4,
+              10,
+              9,
+              8,
+              1
+            ],
+            "correct_sentence": "The animals are believed to have migrated during the drought.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Считается, что животные мигрировали во время засухи.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-07",
+            "prompt": "Where do curators think the missing pages were found?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "surfaced",
+              "said",
+              "pages",
+              "in",
+              "a",
+              "have",
+              "warehouse",
+              "are",
+              "to",
+              "missing",
+              "having"
+            ],
+            "answers": [
+              9,
+              2,
+              7,
+              1,
+              8,
+              5,
+              0,
+              3,
+              4,
+              6
+            ],
+            "correct_sentence": "The missing pages are said to have surfaced in a warehouse.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Говорят, что пропавшие страницы обнаружили на складе.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-08",
+            "prompt": "What do observers think happened to most of the shoreline markers?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "to",
+              "markers",
+              "having",
+              "storm",
+              "vanished",
+              "are",
+              "have",
+              "Several",
+              "during",
+              "thought",
+              "the"
+            ],
+            "answers": [
+              7,
+              1,
+              5,
+              9,
+              0,
+              6,
+              4,
+              8,
+              10,
+              3
+            ],
+            "correct_sentence": "Several markers are thought to have vanished during the storm.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Предполагается, что несколько меток исчезли во время шторма.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-09",
+            "prompt": "Why is the office opening on a different site?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "inspection",
+              "The",
+              "site",
+              "previous",
+              "having",
+              "failed",
+              "said",
+              "is",
+              "its",
+              "to",
+              "safety",
+              "have"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              7,
+              6,
+              9,
+              11,
+              5,
+              8,
+              10,
+              0
+            ],
+            "correct_sentence": "The previous site is said to have failed its safety inspection.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Говорят, что прежнее помещение не прошло проверку безопасности.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          },
+          {
+            "id": "passive-3-10",
+            "prompt": "Why are the dated figures absent from the latest report?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "are",
+              "have",
+              "to",
+              "removed",
+              "believed",
+              "been",
+              "editing",
+              "figures",
+              "during",
+              "having"
+            ],
+            "answers": [
+              7,
+              0,
+              4,
+              2,
+              1,
+              5,
+              3,
+              8,
+              6
+            ],
+            "correct_sentence": "The figures are believed to have been removed during editing.",
+            "explanation": "Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "passive",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Считается, что устаревшие данные убрали при редактировании.",
+              "explanation_ru": "В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.",
+              "distractors_en": "Having cannot replace to have after this reporting passive.",
+              "distractors_ru": "В этом обороте после страдательного залога having не заменяет to have."
+            }
+          }
+        ]
+      },
+      {
+        "id": "comparisons-4",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "comparisons-4-01",
+            "prompt": "Does being farther from the router make your connection worse?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "more",
+              "farther",
+              "becomes",
+              "weaker",
+              "away",
+              "signal",
+              "the",
+              "you",
+              "sit"
+            ],
+            "answers": [
+              2,
+              5,
+              8,
+              9,
+              7,
+              4,
+              0,
+              6,
+              3
+            ],
+            "correct_sentence": "The farther away you sit the weaker the signal becomes.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем дальше вы садитесь от роутера, тем слабее становится сигнал.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-02",
+            "prompt": "If we start earlier can we finish faster?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "sooner",
+              "finish",
+              "The",
+              "the",
+              "start",
+              "can",
+              "we",
+              "we",
+              "more",
+              "earlier"
+            ],
+            "answers": [
+              2,
+              9,
+              7,
+              4,
+              3,
+              0,
+              6,
+              5,
+              1
+            ],
+            "correct_sentence": "The earlier we start the sooner we can finish.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем раньше мы начнём, тем скорее сможем закончить.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-03",
+            "prompt": "How does shorter notice affect the size of the audience?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "tends",
+              "to",
+              "more",
+              "the",
+              "be",
+              "audience",
+              "the",
+              "notice",
+              "shorter",
+              "the",
+              "smaller",
+              "The"
+            ],
+            "answers": [
+              11,
+              8,
+              3,
+              7,
+              6,
+              10,
+              9,
+              5,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "The shorter the notice the smaller the audience tends to be.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем меньше времени остаётся после объявления, тем меньше обычно аудитория.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-04",
+            "prompt": "Why does practicing more often help during a busy week?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "becomes",
+              "more",
+              "easier",
+              "often",
+              "easy",
+              "the",
+              "routine",
+              "practice",
+              "the",
+              "you"
+            ],
+            "answers": [
+              1,
+              3,
+              9,
+              7,
+              8,
+              2,
+              5,
+              6,
+              0
+            ],
+            "correct_sentence": "The more often you practice the easier the routine becomes.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем чаще вы практикуетесь, тем легче выполнять привычные действия.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-05",
+            "prompt": "What happens to the queues as the cafeteria gets busier?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "cafeteria",
+              "more",
+              "busier",
+              "the",
+              "queues",
+              "become",
+              "the",
+              "gets",
+              "longer",
+              "The"
+            ],
+            "answers": [
+              10,
+              3,
+              0,
+              1,
+              8,
+              4,
+              9,
+              7,
+              5,
+              6
+            ],
+            "correct_sentence": "The busier the cafeteria gets the longer the queues become.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем больше людей в столовой, тем длиннее очереди.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-06",
+            "prompt": "Why do researchers pay extra attention to a very small sample?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "the",
+              "sample",
+              "wider",
+              "is",
+              "the",
+              "more",
+              "usually",
+              "interval",
+              "smaller",
+              "the",
+              "The",
+              "confidence"
+            ],
+            "answers": [
+              10,
+              8,
+              4,
+              1,
+              9,
+              2,
+              0,
+              11,
+              7,
+              6,
+              3
+            ],
+            "correct_sentence": "The smaller the sample the wider the confidence interval usually is.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем меньше выборка, тем обычно шире доверительный интервал.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-07",
+            "prompt": "What happens to comprehension when the lecturer slows down?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "material",
+              "more",
+              "understand",
+              "the",
+              "easier",
+              "slower",
+              "speaks",
+              "to",
+              "she",
+              "is",
+              "the"
+            ],
+            "answers": [
+              5,
+              8,
+              6,
+              3,
+              4,
+              10,
+              0,
+              9,
+              7,
+              2
+            ],
+            "correct_sentence": "The slower she speaks the easier the material is to understand.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем медленнее она говорит, тем легче понять материал.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-08",
+            "prompt": "How does waiting affect the price of a frequently booked train?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "more",
+              "you",
+              "The",
+              "fare",
+              "higher",
+              "get",
+              "can",
+              "the",
+              "wait",
+              "longer"
+            ],
+            "answers": [
+              3,
+              10,
+              2,
+              9,
+              8,
+              5,
+              0,
+              4,
+              7,
+              6
+            ],
+            "correct_sentence": "The longer you wait the higher the fare can get.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем дольше вы ждёте, тем выше может стать цена билета.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-09",
+            "prompt": "What effect does a thicker window have on indoor noise?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "to",
+              "the",
+              "be",
+              "the",
+              "tends",
+              "quieter",
+              "The",
+              "room",
+              "more",
+              "glass",
+              "thicker",
+              "the"
+            ],
+            "answers": [
+              6,
+              10,
+              1,
+              9,
+              11,
+              5,
+              3,
+              7,
+              4,
+              0,
+              2
+            ],
+            "correct_sentence": "The thicker the glass the quieter the room tends to be.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем толще стекло, тем тише обычно в помещении.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          },
+          {
+            "id": "comparisons-4-10",
+            "prompt": "Why did you measure that same distance several times?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "more",
+              "the",
+              "we",
+              "becomes",
+              "take",
+              "estimate",
+              "the",
+              "most",
+              "more",
+              "measurements",
+              "precise"
+            ],
+            "answers": [
+              8,
+              9,
+              2,
+              4,
+              6,
+              0,
+              10,
+              1,
+              5,
+              3
+            ],
+            "correct_sentence": "The more measurements we take the more precise the estimate becomes.",
+            "explanation": "Use the plus a comparative in each part to describe two quantities changing together.",
+            "sentencelab": {
+              "level": "C1",
+              "tags": [
+                "comparisons",
+                "complex_sentences"
+              ],
+              "translation_ru": "Чем больше измерений мы выполняем, тем точнее становится оценка.",
+              "explanation_ru": "Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.",
+              "distractors_en": "Use the comparatives that state the direction of change given in the prompt.",
+              "distractors_ru": "Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

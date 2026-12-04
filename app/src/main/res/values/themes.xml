@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SentenceLab" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/start_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <color name="start_background">#F9F9F4</color>
+</resources>

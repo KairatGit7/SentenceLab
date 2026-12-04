@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "drill-bas-001",
+    "title": "Build a Sentence drill — 8 items",
+    "scope": "task",
+    "difficulty": "band-5",
+    "created": "2026-09-12",
+    "timing": {
+      "writing_seconds": 720
+    }
+  },
+  "writing": {
+    "tasks": [
+      {
+        "type": "build_a_sentence",
+        "id": "drill-bas",
+        "instructions": "Read what the first person says. Then choose a word for each space to complete the reply. Not every word is used.",
+        "items": [
+          {
+            "id": "bs1",
+            "prompt_speaker": "Nina",
+            "prompt": "Are you free to meet on Monday?",
+            "template": "Monday [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "works",
+              "as",
+              "long",
+              "as",
+              "it",
+              "is",
+              "after",
+              "two",
+              "o'clock",
+              "are",
+              "before"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "correct_sentence": "Monday works as long as it is after two o'clock.",
+            "explanation": "The conjunction is the three-word \"as long as\", and \"it\" takes \"is\"."
+          },
+          {
+            "id": "bs2",
+            "prompt_speaker": "Jonas",
+            "prompt": "Why didn't you hand in the essay?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]] [[12]].",
+            "bank": [
+              "I",
+              "uploaded",
+              "the",
+              "wrong",
+              "file",
+              "and",
+              "did",
+              "not",
+              "notice",
+              "until",
+              "this",
+              "morning",
+              "upload",
+              "noticing"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "correct_sentence": "I uploaded the wrong file and did not notice until this morning.",
+            "explanation": "Two finished past events in sequence both take the past simple."
+          },
+          {
+            "id": "bs3",
+            "prompt_speaker": "Amira",
+            "prompt": "Do you know where the seminar is?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "has",
+              "been",
+              "moved",
+              "to",
+              "room",
+              "204",
+              "because",
+              "of",
+              "the",
+              "heating",
+              "moving",
+              "due"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "correct_sentence": "It has been moved to room 204 because of the heating.",
+            "explanation": "The room did not move itself, so the passive; \"because of\" takes a noun phrase."
+          },
+          {
+            "id": "bs4",
+            "prompt_speaker": "Chris",
+            "prompt": "Shall I wait for you outside?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "should",
+              "not",
+              "be",
+              "more",
+              "than",
+              "five",
+              "minutes",
+              "could",
+              "many"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "correct_sentence": "I should not be more than five minutes.",
+            "explanation": "\"Should not\" is the promise; \"more than\" is the comparison a countable noun takes here."
+          },
+          {
+            "id": "bs5",
+            "prompt_speaker": "Yusuf",
+            "prompt": "How long have you been on the waiting list?",
+            "template": "They [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "have",
+              "not",
+              "told",
+              "me",
+              "anything",
+              "since",
+              "September",
+              "has",
+              "for"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "correct_sentence": "They have not told me anything since September.",
+            "explanation": "\"They\" takes \"have\", and \"since\" marks the point the wait started, where \"for\" would mark a length."
+          },
+          {
+            "id": "bs6",
+            "prompt_speaker": "Grace",
+            "prompt": "Did the experiment work?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]].",
+            "bank": [
+              "had",
+              "just",
+              "started",
+              "the",
+              "readings",
+              "when",
+              "we",
+              "ran",
+              "out",
+              "of",
+              "time",
+              "start",
+              "while"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "correct_sentence": "We had just started the readings when we ran out of time.",
+            "explanation": "The past perfect marks the earlier event, and \"when\" pins the later one to a moment."
+          },
+          {
+            "id": "bs7",
+            "prompt_speaker": "Mei",
+            "prompt": "Is the reading list online?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]] [[11]] [[12]].",
+            "bank": [
+              "is",
+              "online",
+              "though",
+              "you",
+              "need",
+              "to",
+              "be",
+              "logged",
+              "in",
+              "to",
+              "see",
+              "it",
+              "although",
+              "needs"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "correct_sentence": "It is online though you need to be logged in to see it.",
+            "explanation": "\"Though\" can trail a clause where \"although\" would open one; \"you\" takes \"need\"."
+          },
+          {
+            "id": "bs8",
+            "prompt_speaker": "Felix",
+            "prompt": "Can I borrow your calculator?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "will",
+              "need",
+              "it",
+              "back",
+              "before",
+              "the",
+              "exam",
+              "starts",
+              "needing",
+              "after"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correct_sentence": "I will need it back before the exam starts.",
+            "explanation": "\"Will\" takes the bare infinitive, and you need it back before the exam, not after it."
+          }
+        ]
+      }
+    ]
+  }
+}

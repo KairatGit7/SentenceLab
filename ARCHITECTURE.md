@@ -1,0 +1,33 @@
+# Architecture
+
+SentenceLab uses three Gradle modules. Each feature has its own screen and depends on shared state and design components.
+
+| Module | Responsibility |
+| --- | --- |
+| `:domain` | Pure Kotlin sentence parsing, validation, binary scoring, editor state, attempt statistics, and review scheduling |
+| `:storage` | Room entities and DAO, transactional repository, bundled packs, DataStore preferences, and backup serialization |
+| `:app` | Hilt graph, AndroidX Navigation 3, adaptive Material 3 UI, localized resources, Android file pickers, and ViewModel |
+
+The Android app uses Jetpack Compose and switches between bottom navigation and a rail at 600 dp. Practice removes the primary navigation and wraps both blanks and available tokens. The root ViewModel accepts actions and exposes an immutable StateFlow. Navigation and lifecycle visibility are distinct from the persisted practice session.
+
+## Grading and persistence
+
+Each imported exercise is validated before saving. Answer slots hold unique bank indices. The engine compares the text behind those indices so identical copies are interchangeable. A complete reply is worth one point if it matches any validated key. Every other reply is worth zero. Feedback selects the accepted key with the fewest differing positions. A slot marker shows that difference and does not diagnose its cause.
+
+The ViewModel serializes mutations. A transition from an incomplete to a complete reply grades in immediate practice. Each action targets a session ID, question index, and retry round. Room writes the draft, attempt, daily count, and review update in one transaction. The attempt key is `sessionId:questionIndex:round`. A repeated insert cannot increment the counts twice. A retry increments the round, so it cannot change first-attempt statistics.
+
+Room persists selected tokens, stable bank order, undo history, item position, and the shared deadline. A visible-item clock uses monotonic elapsed time for response duration. An exam uses a wall-clock deadline, so backgrounding or recreating the app does not restart the exam. When it expires, the attempt is finalized at the next timer check or foreground load. Its elapsed time can be affected by a manual device clock change.
+
+Database version 1 has an exported Room schema under `storage/schemas`. The database factory refuses unhandled version changes. For a future version, bump the schema version, supply a Room migration and register it, and add a migration test using the versioned schemas.
+
+## Spaced review and statistics
+
+A complete incorrect first attempt makes an exercise due today. A correct first attempt on or after the due date advances the interval through 1, 3, 7, 14, and 30 days. Another mistake resets the interval. An immediate retry does not alter the schedule. Study streaks count consecutive local dates with at least one complete response and can continue from yesterday if there has been no practice yet today.
+
+The progress screen measures first attempts per question visit. Incomplete exam items contribute zero to first-attempt accuracy and are omitted from the count of questions answered and the average response time. Repeated mistakes are complete incorrect first attempts grouped by exercise. Topic recommendations use observed first-attempt accuracy in tagged exercises with at least two first attempts and at least one miss.
+
+## Upstream reuse
+
+The original project was inspected at commit `3de6c7dcbad3df4b3a7565a3199e5fd522290a86`. The Kotlin engine adapts `src/lib/sentence.ts`, the Build a Sentence parts of `src/schema/test.ts`, `src/engine/scoring.ts`, and `src/engine/timing.ts`. The editor follows the upstream numbered-blank and word-bank model and adapts bank capitalization. The JSON intake and external generation prompt follow the upstream documentation and generation workflow. The upstream sample drill is included as a compatibility test fixture under its MIT license. See [Third-party notices](THIRD_PARTY_NOTICES.md).
+
+The Android application, Room storage, settings, built-in content, feedback UI, study modes, backup system, localization, and native tests were implemented for SentenceLab. Presentation and task storage can grow by introducing a new exercise type, course catalog mapper, keyed scoring or human feedback policy, and renderer alongside the current implementation. Future AI providers can implement `QuestionProvider` and return raw JSON for the same local validator.

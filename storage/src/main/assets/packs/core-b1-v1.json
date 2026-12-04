@@ -1,0 +1,4139 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "core-b1-v1",
+    "title": "SentenceLab · B1",
+    "scope": "task",
+    "created": "2026-12-04"
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "prepositions-1",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "prepositions-1-01",
+            "prompt": "You're at the bus stop already. Why are you still there?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "next",
+              "this",
+              "stop",
+              "during",
+              "wait",
+              "bus",
+              "have",
+              "for",
+              "to",
+              "at",
+              "the"
+            ],
+            "answers": [
+              6,
+              8,
+              4,
+              7,
+              10,
+              0,
+              5,
+              9,
+              1,
+              2
+            ],
+            "correct_sentence": "I have to wait for the next bus at this stop.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Мне нужно дождаться здесь следующего автобуса.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-02",
+            "prompt": "Can the study group start without Maya?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "for",
+              "to",
+              "library",
+              "Maya",
+              "We",
+              "wait",
+              "outside",
+              "need",
+              "at"
+            ],
+            "answers": [
+              5,
+              8,
+              2,
+              6,
+              1,
+              4,
+              7,
+              0,
+              3
+            ],
+            "correct_sentence": "We need to wait for Maya outside the library.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Нам нужно дождаться Майю у библиотеки.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-03",
+            "prompt": "Could you stay in the hall until the doctor gets here?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "downstairs",
+              "the",
+              "in",
+              "the",
+              "for",
+              "I'll",
+              "wait",
+              "hall",
+              "doctor",
+              "at"
+            ],
+            "answers": [
+              5,
+              6,
+              4,
+              1,
+              8,
+              2,
+              3,
+              7,
+              0
+            ],
+            "correct_sentence": "I'll wait for the doctor in the hall downstairs.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Я подожду врача в коридоре внизу.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-04",
+            "prompt": "Can you wait for the delivery at reception?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "by",
+              "desk",
+              "wait",
+              "the",
+              "delivery",
+              "front",
+              "the",
+              "at",
+              "can",
+              "for"
+            ],
+            "answers": [
+              8,
+              2,
+              9,
+              3,
+              4,
+              7,
+              6,
+              5,
+              1
+            ],
+            "correct_sentence": "I can wait for the delivery at the front desk.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Я могу подождать доставку на стойке регистрации.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-05",
+            "prompt": "What were you doing near the lab door between classes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "to",
+              "wait",
+              "partner",
+              "for",
+              "between",
+              "had",
+              "classes",
+              "my",
+              "with",
+              "I"
+            ],
+            "answers": [
+              9,
+              5,
+              0,
+              1,
+              3,
+              7,
+              2,
+              4,
+              6
+            ],
+            "correct_sentence": "I had to wait for my partner between classes.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Между занятиями мне пришлось подождать напарника.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-06",
+            "prompt": "Should we leave the station now or wait for Lina?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "by",
+              "office",
+              "with",
+              "wait",
+              "Lina",
+              "the",
+              "for",
+              "station",
+              "Let's",
+              "ticket"
+            ],
+            "answers": [
+              8,
+              3,
+              6,
+              4,
+              0,
+              5,
+              7,
+              9,
+              1
+            ],
+            "correct_sentence": "Let's wait for Lina by the station ticket office.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Давайте подождём Лину у кассы вокзала.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-07",
+            "prompt": "What will you do until the printer is free?",
+            "template": "I'll [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "for",
+              "outside",
+              "room",
+              "printing",
+              "turn",
+              "my",
+              "wait",
+              "at",
+              "the"
+            ],
+            "answers": [
+              6,
+              0,
+              5,
+              4,
+              1,
+              8,
+              3,
+              2
+            ],
+            "correct_sentence": "I'll wait for my turn outside the printing room.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Я подожду своей очереди возле комнаты с принтером.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-08",
+            "prompt": "Where are you meeting the teaching assistant for your lab tour?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "for",
+              "laboratory",
+              "wait",
+              "I'll",
+              "with",
+              "teaching",
+              "assistant",
+              "near",
+              "the",
+              "the"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              9,
+              5,
+              6,
+              7,
+              8,
+              1
+            ],
+            "correct_sentence": "I'll wait for the teaching assistant near the laboratory.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Я подожду ассистента преподавателя рядом с лабораторией.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-09",
+            "prompt": "Why are your classmates still at the sports center?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "wait",
+              "their",
+              "with",
+              "to",
+              "after",
+              "have",
+              "They",
+              "for",
+              "parents",
+              "practice"
+            ],
+            "answers": [
+              6,
+              5,
+              3,
+              0,
+              7,
+              1,
+              8,
+              4,
+              9
+            ],
+            "correct_sentence": "They have to wait for their parents after practice.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "После тренировки им нужно дождаться родителей.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          },
+          {
+            "id": "prepositions-1-10",
+            "prompt": "Why is the class still at the exhibition entrance?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "inside",
+              "for",
+              "the",
+              "before",
+              "with",
+              "guide",
+              "we",
+              "wait",
+              "go",
+              "must"
+            ],
+            "answers": [
+              9,
+              7,
+              1,
+              2,
+              5,
+              3,
+              6,
+              8,
+              0
+            ],
+            "correct_sentence": "We must wait for the guide before we go inside.",
+            "explanation": "Wait takes for before the person or thing you are expecting. Use wait for plus a noun.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "prepositions",
+                "gerunds_infinitives"
+              ],
+              "translation_ru": "Нам нужно дождаться экскурсовода, прежде чем входить.",
+              "explanation_ru": "Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.",
+              "distractors_en": "The spare preposition cannot introduce the person or thing being waited for here.",
+              "distractors_ru": "После wait to нужен глагол, например wait to enter."
+            }
+          }
+        ]
+      },
+      {
+        "id": "objects-2",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "objects-2-01",
+            "prompt": "What should the team do with the new schedule during the meeting?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "schedule",
+              "during",
+              "should",
+              "the",
+              "discuss",
+              "the",
+              "new",
+              "meeting",
+              "about"
+            ],
+            "answers": [
+              2,
+              4,
+              3,
+              6,
+              0,
+              1,
+              5,
+              7
+            ],
+            "correct_sentence": "We should discuss the new schedule during the meeting.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Нам стоит обсудить новое расписание на встрече.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-02",
+            "prompt": "What do you plan to do before we vote on the policy?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "we",
+              "discuss",
+              "I",
+              "the",
+              "vote",
+              "to",
+              "want",
+              "about",
+              "before",
+              "proposal"
+            ],
+            "answers": [
+              2,
+              6,
+              5,
+              1,
+              3,
+              9,
+              8,
+              0,
+              4
+            ],
+            "correct_sentence": "I want to discuss the proposal before we vote.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я хочу обсудить предложение, прежде чем мы проголосуем.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-03",
+            "prompt": "What should we put on the agenda this afternoon?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "for",
+              "about",
+              "field",
+              "trip",
+              "to",
+              "budget",
+              "the",
+              "discuss",
+              "We",
+              "need",
+              "the"
+            ],
+            "answers": [
+              8,
+              9,
+              4,
+              7,
+              10,
+              5,
+              0,
+              6,
+              2,
+              3
+            ],
+            "correct_sentence": "We need to discuss the budget for the field trip.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Нам нужно обсудить бюджет выездной поездки.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-04",
+            "prompt": "What did your group meet early to do?",
+            "template": "Our [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "discuss",
+              "early",
+              "met",
+              "about",
+              "survey",
+              "results",
+              "group",
+              "the",
+              "to"
+            ],
+            "answers": [
+              6,
+              2,
+              1,
+              8,
+              0,
+              7,
+              4,
+              5
+            ],
+            "correct_sentence": "Our group met early to discuss the survey results.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Наша группа собралась пораньше, чтобы обсудить результаты опроса.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-05",
+            "prompt": "What is the professor doing about the lab safety rules tomorrow?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "tomorrow",
+              "discuss",
+              "The",
+              "safety",
+              "the",
+              "about",
+              "professor",
+              "will",
+              "rules",
+              "class",
+              "in"
+            ],
+            "answers": [
+              2,
+              6,
+              7,
+              1,
+              4,
+              3,
+              8,
+              10,
+              9,
+              0
+            ],
+            "correct_sentence": "The professor will discuss the safety rules in class tomorrow.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Завтра преподаватель обсудит правила безопасности на занятии.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-06",
+            "prompt": "Did you set aside time to go over the design?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "morning",
+              "briefing",
+              "discuss",
+              "can",
+              "after",
+              "design",
+              "about",
+              "We",
+              "the"
+            ],
+            "answers": [
+              8,
+              4,
+              3,
+              9,
+              6,
+              5,
+              0,
+              1,
+              2
+            ],
+            "correct_sentence": "We can discuss the design after the morning briefing.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Мы можем обсудить дизайн после утреннего совещания.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-07",
+            "prompt": "Could you tell me why Sam wants to meet this week?",
+            "template": "Sam [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "about",
+              "discuss",
+              "to",
+              "for",
+              "timeline",
+              "the",
+              "project",
+              "the",
+              "wants"
+            ],
+            "answers": [
+              8,
+              2,
+              1,
+              5,
+              4,
+              3,
+              7,
+              6
+            ],
+            "correct_sentence": "Sam wants to discuss the timeline for the project.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Сэм хочет обсудить сроки проекта.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-08",
+            "prompt": "What's on the agenda after the first presentation?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "We",
+              "short",
+              "presentation",
+              "discuss",
+              "about",
+              "will",
+              "the",
+              "after",
+              "break",
+              "the"
+            ],
+            "answers": [
+              0,
+              5,
+              3,
+              6,
+              2,
+              7,
+              9,
+              1,
+              8
+            ],
+            "correct_sentence": "We will discuss the presentation after the short break.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Мы обсудим презентацию после короткого перерыва.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-09",
+            "prompt": "Is the leadership team ready to look at those findings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "its",
+              "meeting",
+              "findings",
+              "The",
+              "plans",
+              "team",
+              "about",
+              "to",
+              "discuss",
+              "at",
+              "the"
+            ],
+            "answers": [
+              3,
+              5,
+              4,
+              7,
+              8,
+              10,
+              2,
+              9,
+              0,
+              1
+            ],
+            "correct_sentence": "The team plans to discuss the findings at its meeting.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Команда планирует обсудить выводы на своём собрании.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          },
+          {
+            "id": "objects-2-10",
+            "prompt": "What would you like to talk through before the rehearsal?",
+            "template": "I'd [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "before",
+              "rehearsal",
+              "the",
+              "like",
+              "about",
+              "discuss",
+              "to",
+              "plan",
+              "lighting"
+            ],
+            "answers": [
+              3,
+              6,
+              5,
+              2,
+              8,
+              7,
+              0,
+              1
+            ],
+            "correct_sentence": "I'd like to discuss the lighting plan before rehearsal.",
+            "explanation": "Discuss takes a direct object. Put the thing you discuss straight after discuss.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я хотел бы обсудить план освещения до репетиции.",
+              "explanation_ru": "У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.",
+              "distractors_en": "We say discuss the issue. Talk about the issue uses about.",
+              "distractors_ru": "Говорят discuss the issue, а с talk нужен about."
+            }
+          }
+        ]
+      },
+      {
+        "id": "objects-3",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "objects-3-01",
+            "prompt": "What will you do for the visitors who missed the safety talk?",
+            "template": "I'll [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "to",
+              "for",
+              "again",
+              "group",
+              "the",
+              "the",
+              "rules",
+              "safety",
+              "explain"
+            ],
+            "answers": [
+              8,
+              4,
+              7,
+              6,
+              0,
+              5,
+              3,
+              2
+            ],
+            "correct_sentence": "I'll explain the safety rules to the group again.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я ещё раз объясню группе правила безопасности.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-02",
+            "prompt": "What can we do if the new students missed orientation?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "We",
+              "can",
+              "for",
+              "the",
+              "room",
+              "to",
+              "explain",
+              "tomorrow",
+              "bookings",
+              "them"
+            ],
+            "answers": [
+              0,
+              1,
+              6,
+              3,
+              4,
+              8,
+              5,
+              9,
+              7
+            ],
+            "correct_sentence": "We can explain the room bookings to them tomorrow.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Мы можем завтра объяснить им, как бронировать аудитории.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-03",
+            "prompt": "Why is Lena meeting the assistant on Monday?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "research",
+              "to",
+              "explain",
+              "for",
+              "needs",
+              "She",
+              "to",
+              "plan",
+              "her",
+              "assistant",
+              "the"
+            ],
+            "answers": [
+              5,
+              4,
+              6,
+              2,
+              8,
+              0,
+              7,
+              1,
+              10,
+              9
+            ],
+            "correct_sentence": "She needs to explain her research plan to the assistant.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Ей нужно объяснить ассистенту свой план исследования.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-04",
+            "prompt": "Can you help our guests understand how to use the passes?",
+            "template": "I'll [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "now",
+              "our",
+              "to",
+              "for",
+              "explain",
+              "guests",
+              "the",
+              "visitor",
+              "passes"
+            ],
+            "answers": [
+              4,
+              6,
+              7,
+              8,
+              2,
+              1,
+              5,
+              0
+            ],
+            "correct_sentence": "I'll explain the visitor passes to our guests now.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я сейчас объясню нашим гостям, как пользоваться пропусками.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-05",
+            "prompt": "What should I do when the instructor joins us?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "Please",
+              "instructor",
+              "explain",
+              "decision",
+              "for",
+              "class",
+              "before",
+              "to",
+              "your",
+              "the"
+            ],
+            "answers": [
+              0,
+              2,
+              8,
+              3,
+              7,
+              9,
+              1,
+              6,
+              5
+            ],
+            "correct_sentence": "Please explain your decision to the instructor before class.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Пожалуйста, объясните преподавателю своё решение перед занятием.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-06",
+            "prompt": "Why did you ask the director for a meeting?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "for",
+              "to",
+              "director",
+              "explain",
+              "want",
+              "the",
+              "to",
+              "I",
+              "delays"
+            ],
+            "answers": [
+              8,
+              5,
+              2,
+              4,
+              0,
+              9,
+              7,
+              6,
+              3
+            ],
+            "correct_sentence": "I want to explain the delays to the director.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я хочу объяснить директору причины задержек.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-07",
+            "prompt": "Why did the speaker go to the front after the quiz?",
+            "template": "She [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "us",
+              "went",
+              "last",
+              "to",
+              "question",
+              "the",
+              "there",
+              "to",
+              "explain",
+              "for"
+            ],
+            "answers": [
+              1,
+              6,
+              3,
+              8,
+              5,
+              2,
+              4,
+              7,
+              0
+            ],
+            "correct_sentence": "She went there to explain the last question to us.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Она вышла вперёд, чтобы объяснить нам последний вопрос.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-08",
+            "prompt": "What should our guide do when the other interns arrive?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "route",
+              "for",
+              "explain",
+              "guide",
+              "The",
+              "new",
+              "should",
+              "interns",
+              "the",
+              "to",
+              "the"
+            ],
+            "answers": [
+              4,
+              3,
+              6,
+              2,
+              10,
+              0,
+              9,
+              8,
+              5,
+              7
+            ],
+            "correct_sentence": "The guide should explain the route to the new interns.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Экскурсоводу следует объяснить маршрут новым стажёрам.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-09",
+            "prompt": "Can you make sure Dad knows the new code?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "new",
+              "Dad",
+              "explain",
+              "the",
+              "tonight",
+              "I",
+              "code",
+              "can",
+              "for",
+              "to"
+            ],
+            "answers": [
+              5,
+              7,
+              2,
+              3,
+              0,
+              6,
+              9,
+              1,
+              4
+            ],
+            "correct_sentence": "I can explain the new code to Dad tonight.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я могу сегодня вечером объяснить папе, как работает новый код.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          },
+          {
+            "id": "objects-3-10",
+            "prompt": "Why are you calling the receptionist now?",
+            "template": "I'm [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "to",
+              "the",
+              "explain",
+              "receptionist",
+              "calling",
+              "the",
+              "change",
+              "for",
+              "to"
+            ],
+            "answers": [
+              4,
+              0,
+              2,
+              5,
+              6,
+              8,
+              1,
+              3
+            ],
+            "correct_sentence": "I'm calling to explain the change to the receptionist.",
+            "explanation": "The pattern is explain something to someone. The thing goes after explain and the recipient follows to.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "translation_ru": "Я звоню, чтобы объяснить администратору, что изменилось.",
+              "explanation_ru": "Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.",
+              "distractors_en": "The person who hears the explanation follows to in this pattern.",
+              "distractors_ru": "В этой конструкции адресат объяснения идёт после to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "gerunds_infinitives-4",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "gerunds_infinitives-4-01",
+            "prompt": "What could you do for me with these boxes?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "the",
+              "boxes",
+              "carrying",
+              "carry",
+              "now",
+              "help",
+              "upstairs",
+              "you",
+              "can"
+            ],
+            "answers": [
+              8,
+              5,
+              7,
+              3,
+              0,
+              1,
+              6,
+              4
+            ],
+            "correct_sentence": "I can help you carry the boxes upstairs now.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Я могу сейчас помочь вам отнести коробки наверх.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-02",
+            "prompt": "What can Dana do so the new students find their way?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "hall",
+              "new",
+              "find",
+              "can",
+              "Dana",
+              "them",
+              "the",
+              "lecture",
+              "finding",
+              "help"
+            ],
+            "answers": [
+              4,
+              3,
+              9,
+              5,
+              2,
+              6,
+              1,
+              7,
+              0
+            ],
+            "correct_sentence": "Dana can help them find the new lecture hall.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Дана может помочь им найти новую аудиторию.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-03",
+            "prompt": "What could these diagrams do for people learning the process?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "can",
+              "understanding",
+              "process",
+              "These",
+              "understand",
+              "better",
+              "help",
+              "diagrams",
+              "people"
+            ],
+            "answers": [
+              4,
+              8,
+              1,
+              7,
+              9,
+              5,
+              0,
+              3,
+              6
+            ],
+            "correct_sentence": "These diagrams can help people understand the process better.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Эти схемы могут помочь людям лучше понять процесс.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-04",
+            "prompt": "Could you assist the technician with the equipment before class?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "equipment",
+              "the",
+              "technician",
+              "testing",
+              "before",
+              "help",
+              "the",
+              "class",
+              "test",
+              "can"
+            ],
+            "answers": [
+              9,
+              5,
+              1,
+              2,
+              8,
+              6,
+              0,
+              4,
+              7
+            ],
+            "correct_sentence": "I can help the technician test the equipment before class.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Я могу помочь технику проверить оборудование до занятия.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-05",
+            "prompt": "What could the chart do to make this homework clearer?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "two",
+              "you",
+              "help",
+              "This",
+              "can",
+              "methods",
+              "chart",
+              "comparing",
+              "compare",
+              "the"
+            ],
+            "answers": [
+              3,
+              6,
+              4,
+              2,
+              1,
+              8,
+              9,
+              0,
+              5
+            ],
+            "correct_sentence": "This chart can help you compare the two methods.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Эта таблица может помочь вам сравнить два метода.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-06",
+            "prompt": "How can the shuttle be useful to visitors in winter?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "in",
+              "can",
+              "campus",
+              "help",
+              "reach",
+              "reaching",
+              "winter",
+              "The",
+              "visitors",
+              "shuttle"
+            ],
+            "answers": [
+              7,
+              9,
+              1,
+              3,
+              8,
+              4,
+              2,
+              0,
+              6
+            ],
+            "correct_sentence": "The shuttle can help visitors reach campus in winter.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Зимой автобус может помочь посетителям добраться до кампуса.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-07",
+            "prompt": "What do those records do for the maintenance workers?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "track",
+              "our",
+              "repair",
+              "each",
+              "maintenance",
+              "help",
+              "records",
+              "workers",
+              "tracking"
+            ],
+            "answers": [
+              6,
+              5,
+              1,
+              4,
+              7,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "The records help our maintenance workers track each repair.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Записи помогают ремонтникам отслеживать каждый ремонт.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-08",
+            "prompt": "What can reading the instructions aloud do for the team?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "It",
+              "can",
+              "mistake",
+              "the",
+              "team",
+              "help",
+              "a",
+              "avoiding",
+              "avoid",
+              "common"
+            ],
+            "answers": [
+              0,
+              1,
+              5,
+              3,
+              4,
+              8,
+              6,
+              9,
+              2
+            ],
+            "correct_sentence": "It can help the team avoid a common mistake.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Это может помочь команде избежать распространённой ошибки.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-09",
+            "prompt": "What did the coach ask you to do with the chairs?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "She",
+              "asked",
+              "move",
+              "moving",
+              "help",
+              "the",
+              "chairs",
+              "her",
+              "me",
+              "to"
+            ],
+            "answers": [
+              0,
+              1,
+              8,
+              9,
+              4,
+              7,
+              2,
+              5,
+              6
+            ],
+            "correct_sentence": "She asked me to help her move the chairs.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Она попросила меня помочь ей передвинуть стулья.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-4-10",
+            "prompt": "What can the new software do for the library staff?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "books",
+              "faster",
+              "sorting",
+              "staff",
+              "help",
+              "can",
+              "the",
+              "the",
+              "sort"
+            ],
+            "answers": [
+              5,
+              4,
+              7,
+              3,
+              8,
+              6,
+              0,
+              1
+            ],
+            "correct_sentence": "It can help the staff sort the books faster.",
+            "explanation": "After help and the person helped, you can use the base form of the next verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Оно может помочь сотрудникам быстрее сортировать книги.",
+              "explanation_ru": "После help и того, кому помогают, можно поставить следующий глагол в начальной форме.",
+              "distractors_en": "An -ing form cannot replace the base verb in this pattern.",
+              "distractors_ru": "Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something."
+            }
+          }
+        ]
+      },
+      {
+        "id": "gerunds_infinitives-5",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "gerunds_infinitives-5-01",
+            "prompt": "What does the blue badge let visitors do?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "enter",
+              "archive",
+              "to",
+              "allows",
+              "the",
+              "badge",
+              "blue",
+              "visitors",
+              "entering"
+            ],
+            "answers": [
+              6,
+              5,
+              3,
+              7,
+              2,
+              0,
+              4,
+              1
+            ],
+            "correct_sentence": "The blue badge allows visitors to enter the archive.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Синий бейдж позволяет посетителям войти в архив.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-02",
+            "prompt": "How does the extension help students finish the draft?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "allows",
+              "over",
+              "to",
+              "draft",
+              "It",
+              "finishing",
+              "weekend",
+              "the",
+              "finish",
+              "students"
+            ],
+            "answers": [
+              5,
+              1,
+              10,
+              3,
+              9,
+              0,
+              4,
+              2,
+              8,
+              7
+            ],
+            "correct_sentence": "It allows students to finish the draft over the weekend.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Продление срока позволяет студентам закончить черновик за выходные.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-03",
+            "prompt": "Can the volunteers use the scanner in the evenings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "use",
+              "it",
+              "The",
+              "allow",
+              "after",
+              "using",
+              "rules",
+              "new",
+              "volunteers",
+              "to",
+              "hours"
+            ],
+            "answers": [
+              2,
+              7,
+              6,
+              3,
+              8,
+              9,
+              0,
+              1,
+              4,
+              10
+            ],
+            "correct_sentence": "The new rules allow volunteers to use it after hours.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Новые правила позволяют волонтёрам пользоваться сканером в нерабочее время.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-04",
+            "prompt": "Are the interns able to work from home now?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "revised",
+              "home",
+              "allows",
+              "from",
+              "to",
+              "policy",
+              "interns",
+              "working",
+              "work"
+            ],
+            "answers": [
+              0,
+              5,
+              2,
+              6,
+              4,
+              8,
+              3,
+              1
+            ],
+            "correct_sentence": "The revised policy allows interns to work from home.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Обновлённые правила позволяют стажёрам работать из дома.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-05",
+            "prompt": "Why do you need those access codes for your team?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "The",
+              "the",
+              "allow",
+              "download",
+              "team",
+              "downloading",
+              "codes",
+              "to",
+              "documents",
+              "the"
+            ],
+            "answers": [
+              0,
+              6,
+              2,
+              9,
+              4,
+              7,
+              3,
+              1,
+              8
+            ],
+            "correct_sentence": "The codes allow the team to download the documents.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Коды позволяют команде скачать документы.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-06",
+            "prompt": "How will the online form help first-year students?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "registering",
+              "It",
+              "standing",
+              "in",
+              "allows",
+              "register",
+              "to",
+              "them",
+              "line",
+              "without"
+            ],
+            "answers": [
+              1,
+              4,
+              7,
+              6,
+              5,
+              9,
+              2,
+              3,
+              8
+            ],
+            "correct_sentence": "It allows them to register without standing in line.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Она позволяет им зарегистрироваться без очереди.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-07",
+            "prompt": "Can the visitors take photos in that area?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "visitors",
+              "taking",
+              "near",
+              "take",
+              "allows",
+              "to",
+              "entrance",
+              "the",
+              "museum",
+              "photos"
+            ],
+            "answers": [
+              8,
+              4,
+              0,
+              5,
+              3,
+              9,
+              2,
+              7,
+              6
+            ],
+            "correct_sentence": "The museum allows visitors to take photos near the entrance.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Музей разрешает посетителям фотографировать у входа.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-08",
+            "prompt": "How does the movable wall help us redesign the room?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "dividing",
+              "room",
+              "two",
+              "into",
+              "It",
+              "to",
+              "allows",
+              "the",
+              "divide",
+              "us",
+              "spaces"
+            ],
+            "answers": [
+              4,
+              6,
+              9,
+              5,
+              8,
+              7,
+              1,
+              3,
+              2,
+              10
+            ],
+            "correct_sentence": "It allows us to divide the room into two spaces.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Она позволяет разделить комнату на две зоны.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-09",
+            "prompt": "What do student accounts make possible after the lab closes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "allow",
+              "They",
+              "submit",
+              "students",
+              "from",
+              "home",
+              "submitting",
+              "results",
+              "their",
+              "to"
+            ],
+            "answers": [
+              1,
+              0,
+              3,
+              9,
+              2,
+              8,
+              7,
+              4,
+              5
+            ],
+            "correct_sentence": "They allow students to submit their results from home.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Они позволяют студентам отправлять результаты из дома.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          },
+          {
+            "id": "gerunds_infinitives-5-10",
+            "prompt": "Why did the clinic extend the booking window?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "patients",
+              "to",
+              "allows",
+              "month",
+              "change",
+              "appointments",
+              "ahead",
+              "booking",
+              "a",
+              "book"
+            ],
+            "answers": [
+              4,
+              2,
+              0,
+              1,
+              9,
+              5,
+              8,
+              3,
+              6
+            ],
+            "correct_sentence": "The change allows patients to book appointments a month ahead.",
+            "explanation": "Allow takes an object followed by to and a base verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "translation_ru": "Изменение позволяет пациентам записываться на месяц вперёд.",
+              "explanation_ru": "После allow поставьте дополнение, затем to и начальную форму глагола.",
+              "distractors_en": "An -ing form cannot follow to in this allow pattern.",
+              "distractors_ru": "После to в этой модели нельзя использовать форму с -ing."
+            }
+          }
+        ]
+      },
+      {
+        "id": "present_perfect-6",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "present_perfect-6-01",
+            "prompt": "Do I still need to send the revised schedule to Maya?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "have",
+              "for",
+              "Maya",
+              "had",
+              "sent",
+              "revised",
+              "schedule",
+              "week",
+              "the",
+              "next"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              8,
+              5,
+              6,
+              1,
+              9,
+              7
+            ],
+            "correct_sentence": "I have sent Maya the revised schedule for next week.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Я уже отправил Майе обновлённое расписание на следующую неделю.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-02",
+            "prompt": "Does Nina still need to finish the registration form?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "form",
+              "registration",
+              "had",
+              "for",
+              "the",
+              "workshop",
+              "completed",
+              "the",
+              "Nina",
+              "has"
+            ],
+            "answers": [
+              8,
+              9,
+              6,
+              7,
+              1,
+              0,
+              3,
+              4,
+              5
+            ],
+            "correct_sentence": "Nina has completed the registration form for the workshop.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Нина уже заполнила регистрационную форму на семинар.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-03",
+            "prompt": "Are the library users still waiting for their new cards?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "sent",
+              "has",
+              "library",
+              "The",
+              "users",
+              "had",
+              "cards",
+              "all",
+              "new",
+              "to"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0,
+              8,
+              6,
+              9,
+              7,
+              4
+            ],
+            "correct_sentence": "The library has sent new cards to all users.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Библиотека уже отправила новые карты всем читателям.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-04",
+            "prompt": "Should we ask our neighbor to water the plants?",
+            "template": "Our [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "balcony",
+              "the",
+              "has",
+              "had",
+              "the",
+              "watered",
+              "plants",
+              "neighbor",
+              "on"
+            ],
+            "answers": [
+              7,
+              2,
+              5,
+              1,
+              6,
+              8,
+              4,
+              0
+            ],
+            "correct_sentence": "Our neighbor has watered the plants on the balcony.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Наш сосед уже полил растения на балконе.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-05",
+            "prompt": "Does the project still need a backup copy online?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "a",
+              "backup",
+              "folder",
+              "have",
+              "the",
+              "had",
+              "We",
+              "copy",
+              "in",
+              "saved",
+              "shared"
+            ],
+            "answers": [
+              6,
+              3,
+              9,
+              0,
+              1,
+              7,
+              8,
+              4,
+              10,
+              2
+            ],
+            "correct_sentence": "We have saved a backup copy in the shared folder.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Мы уже сохранили резервную копию в общей папке.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-06",
+            "prompt": "Does anyone still need to collect the parcel from reception?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "had",
+              "the",
+              "parcel",
+              "collected",
+              "desk",
+              "Our",
+              "assistant",
+              "from",
+              "the",
+              "front",
+              "has"
+            ],
+            "answers": [
+              5,
+              6,
+              10,
+              3,
+              8,
+              2,
+              7,
+              1,
+              9,
+              4
+            ],
+            "correct_sentence": "Our assistant has collected the parcel from the front desk.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Наш ассистент уже забрал посылку на стойке регистрации.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-07",
+            "prompt": "Can I still choose seats for the whole group?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "everyone",
+              "seats",
+              "booked",
+              "stage",
+              "near",
+              "for",
+              "had",
+              "the",
+              "have"
+            ],
+            "answers": [
+              8,
+              2,
+              1,
+              4,
+              7,
+              3,
+              5,
+              0
+            ],
+            "correct_sentence": "I have booked seats near the stage for everyone.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Я уже забронировал всем места рядом со сценой.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-08",
+            "prompt": "Should I call the presenter to confirm the venue?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "with",
+              "the",
+              "venue",
+              "have",
+              "presenter",
+              "We",
+              "the",
+              "had",
+              "confirmed",
+              "main"
+            ],
+            "answers": [
+              5,
+              3,
+              8,
+              1,
+              2,
+              0,
+              6,
+              9,
+              4
+            ],
+            "correct_sentence": "We have confirmed the venue with the main presenter.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Мы уже согласовали место проведения с основным докладчиком.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-09",
+            "prompt": "Do you still need to sign the papers for the landlord?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "for",
+              "our",
+              "the",
+              "My",
+              "had",
+              "signed",
+              "roommate",
+              "has",
+              "landlord",
+              "papers"
+            ],
+            "answers": [
+              3,
+              6,
+              7,
+              5,
+              2,
+              9,
+              0,
+              1,
+              8
+            ],
+            "correct_sentence": "My roommate has signed the papers for our landlord.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Мой сосед по квартире уже подписал бумаги для арендодателя.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          },
+          {
+            "id": "present_perfect-6-10",
+            "prompt": "Are the workers still fixing the roof over the entrance?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "entrance",
+              "roof",
+              "workers",
+              "main",
+              "have",
+              "repaired",
+              "the",
+              "the",
+              "over",
+              "had"
+            ],
+            "answers": [
+              2,
+              4,
+              5,
+              7,
+              1,
+              8,
+              6,
+              3,
+              0
+            ],
+            "correct_sentence": "The workers have repaired the roof over the main entrance.",
+            "explanation": "Use have or has plus a past participle to describe something already done with a result now.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "translation_ru": "Рабочие уже починили крышу над главным входом.",
+              "explanation_ru": "Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.",
+              "distractors_en": "Had would normally anchor the action to another point in the past.",
+              "distractors_ru": "Had обычно связывает действие с другой точкой в прошлом."
+            }
+          }
+        ]
+      },
+      {
+        "id": "modals-7",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "modals-7-01",
+            "prompt": "How can I make sure I reach the right lab?",
+            "template": "You [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "schedule",
+              "room",
+              "should",
+              "to",
+              "check",
+              "on",
+              "your",
+              "the",
+              "number"
+            ],
+            "answers": [
+              2,
+              4,
+              7,
+              1,
+              8,
+              5,
+              6,
+              0
+            ],
+            "correct_sentence": "You should check the room number on your schedule.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Вам следует проверить номер аудитории в расписании.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-02",
+            "prompt": "How do we find out whether the pool is open?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "home",
+              "pool",
+              "can",
+              "call",
+              "to",
+              "before",
+              "We",
+              "we",
+              "the",
+              "leave"
+            ],
+            "answers": [
+              6,
+              2,
+              3,
+              8,
+              1,
+              5,
+              7,
+              9,
+              0
+            ],
+            "correct_sentence": "We can call the pool before we leave home.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Мы можем позвонить в бассейн перед выходом из дома.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-03",
+            "prompt": "What is required before we use the chemistry lab?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "We",
+              "inside",
+              "wear",
+              "to",
+              "safety",
+              "chemistry",
+              "must",
+              "the",
+              "glasses",
+              "lab"
+            ],
+            "answers": [
+              0,
+              6,
+              2,
+              4,
+              8,
+              1,
+              7,
+              5,
+              9
+            ],
+            "correct_sentence": "We must wear safety glasses inside the chemistry lab.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "В химической лаборатории мы обязаны носить защитные очки.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-04",
+            "prompt": "What can I do to finish the draft on the train?",
+            "template": "You [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "a",
+              "could",
+              "copy",
+              "save",
+              "draft",
+              "the",
+              "to",
+              "of",
+              "offline"
+            ],
+            "answers": [
+              1,
+              3,
+              0,
+              2,
+              7,
+              5,
+              4,
+              8
+            ],
+            "correct_sentence": "You could save a copy of the draft offline.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Вы могли бы сохранить копию черновика для работы без интернета.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-05",
+            "prompt": "What do I need to do before using the rehearsal room?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "the",
+              "online",
+              "room",
+              "You",
+              "reserve",
+              "advance",
+              "must",
+              "rehearsal",
+              "to",
+              "in"
+            ],
+            "answers": [
+              3,
+              6,
+              4,
+              0,
+              7,
+              2,
+              9,
+              5,
+              1
+            ],
+            "correct_sentence": "You must reserve the rehearsal room in advance online.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Репетиционную комнату нужно заранее забронировать онлайн.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-06",
+            "prompt": "How can I keep my university login secure?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "account",
+              "strong",
+              "password",
+              "your",
+              "You",
+              "for",
+              "choose",
+              "to",
+              "should",
+              "a"
+            ],
+            "answers": [
+              4,
+              8,
+              6,
+              9,
+              1,
+              2,
+              5,
+              3,
+              0
+            ],
+            "correct_sentence": "You should choose a strong password for your account.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Вам следует выбрать надёжный пароль для аккаунта.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-07",
+            "prompt": "Can you help before the students arrive at the lab?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "students",
+              "before",
+              "to",
+              "can",
+              "tables",
+              "arrive",
+              "clean",
+              "the",
+              "the"
+            ],
+            "answers": [
+              3,
+              6,
+              8,
+              4,
+              1,
+              7,
+              0,
+              5
+            ],
+            "correct_sentence": "I can clean the tables before the students arrive.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Я могу протереть столы до прихода студентов.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-08",
+            "prompt": "How should we tell the interns about the new deadline?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "to",
+              "the",
+              "deadline",
+              "the",
+              "We",
+              "email",
+              "should",
+              "new",
+              "interns",
+              "emailing"
+            ],
+            "answers": [
+              4,
+              6,
+              5,
+              1,
+              7,
+              2,
+              0,
+              3,
+              8
+            ],
+            "correct_sentence": "We should email the new deadline to the interns.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Нам стоит отправить новый срок стажёрам по электронной почте.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-09",
+            "prompt": "Is there somewhere the team can store the equipment overnight?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "The",
+              "can",
+              "the",
+              "cabinet",
+              "this",
+              "equipment",
+              "team",
+              "leave",
+              "in",
+              "to"
+            ],
+            "answers": [
+              0,
+              6,
+              1,
+              7,
+              2,
+              5,
+              8,
+              4,
+              3
+            ],
+            "correct_sentence": "The team can leave the equipment in this cabinet.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Команда может оставить оборудование в этом шкафу.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          },
+          {
+            "id": "modals-7-10",
+            "prompt": "What could the cafe do to help its regular customers?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "opening",
+              "could",
+              "post",
+              "on",
+              "its",
+              "the",
+              "door",
+              "to",
+              "new",
+              "hours"
+            ],
+            "answers": [
+              1,
+              2,
+              5,
+              8,
+              0,
+              9,
+              3,
+              4,
+              6
+            ],
+            "correct_sentence": "It could post the new opening hours on its door.",
+            "explanation": "A modal such as should, can, or must comes before the base form of a verb.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "modals"
+              ],
+              "translation_ru": "Оно могло бы вывесить новое расписание на двери.",
+              "explanation_ru": "После модального глагола, например should, can или must, нужна начальная форма глагола.",
+              "distractors_en": "The base verb follows the modal without to.",
+              "distractors_ru": "После модального глагола не ставится to."
+            }
+          }
+        ]
+      },
+      {
+        "id": "comparisons-8",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "comparisons-8-01",
+            "prompt": "Why did you choose the train instead of the bus?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "faster",
+              "morning",
+              "the",
+              "this",
+              "was",
+              "than",
+              "that",
+              "train",
+              "bus"
+            ],
+            "answers": [
+              7,
+              4,
+              0,
+              5,
+              2,
+              8,
+              3,
+              1
+            ],
+            "correct_sentence": "The train was faster than the bus this morning.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Сегодня утром поезд был быстрее автобуса.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-02",
+            "prompt": "Which room gets more sunlight in the afternoon?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "main",
+              "brighter",
+              "that",
+              "corner",
+              "office",
+              "the",
+              "than",
+              "room",
+              "is",
+              "The"
+            ],
+            "answers": [
+              9,
+              3,
+              7,
+              8,
+              1,
+              6,
+              5,
+              0,
+              4
+            ],
+            "correct_sentence": "The corner room is brighter than the main office.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Угловая комната светлее основного офиса.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-03",
+            "prompt": "Why did we book the small van for our trip?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "option",
+              "than",
+              "other",
+              "cheaper",
+              "that",
+              "The",
+              "the",
+              "small",
+              "van",
+              "was"
+            ],
+            "answers": [
+              5,
+              7,
+              8,
+              9,
+              3,
+              1,
+              6,
+              2,
+              0
+            ],
+            "correct_sentence": "The small van was cheaper than the other option.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Маленький фургон стоил дешевле другого варианта.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-04",
+            "prompt": "Which route would you take when it snows?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "the",
+              "than",
+              "safer",
+              "that",
+              "main",
+              "road",
+              "is",
+              "uphill",
+              "path"
+            ],
+            "answers": [
+              4,
+              5,
+              6,
+              2,
+              1,
+              0,
+              7,
+              8
+            ],
+            "correct_sentence": "The main road is safer than the uphill path.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Главная дорога безопаснее тропы, которая идёт в гору.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-05",
+            "prompt": "Why is your team switching to the earlier bus?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "crowded",
+              "that",
+              "the",
+              "bus",
+              "is",
+              "The",
+              "less",
+              "earlier",
+              "express",
+              "than"
+            ],
+            "answers": [
+              5,
+              7,
+              3,
+              4,
+              6,
+              0,
+              9,
+              2,
+              8
+            ],
+            "correct_sentence": "The earlier bus is less crowded than the express.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "В более раннем автобусе меньше людей, чем в экспрессе.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-06",
+            "prompt": "What did you think of the second quiz compared with the first?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "first",
+              "quiz",
+              "the",
+              "second",
+              "that",
+              "than",
+              "easier",
+              "one",
+              "The",
+              "was"
+            ],
+            "answers": [
+              8,
+              3,
+              1,
+              9,
+              6,
+              5,
+              2,
+              0,
+              7
+            ],
+            "correct_sentence": "The second quiz was easier than the first one.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Второй тест был легче первого.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-07",
+            "prompt": "Is the new locker big enough for our instruments?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "new",
+              "than",
+              "the",
+              "is",
+              "old",
+              "that",
+              "wider",
+              "one",
+              "locker"
+            ],
+            "answers": [
+              0,
+              8,
+              3,
+              6,
+              1,
+              2,
+              4,
+              7
+            ],
+            "correct_sentence": "The new locker is wider than the old one.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Новый шкафчик шире старого.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-08",
+            "prompt": "Which workshop gave you more time for practice?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "longer",
+              "the",
+              "workshop",
+              "weekend",
+              "than",
+              "was",
+              "evening",
+              "The",
+              "class",
+              "that"
+            ],
+            "answers": [
+              7,
+              3,
+              2,
+              5,
+              0,
+              4,
+              1,
+              6,
+              8
+            ],
+            "correct_sentence": "The weekend workshop was longer than the evening class.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Семинар выходного дня длился дольше вечернего занятия.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-09",
+            "prompt": "Which package is easier to carry up the stairs?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "that",
+              "package",
+              "than",
+              "lighter",
+              "The",
+              "blue",
+              "is",
+              "red",
+              "the",
+              "one"
+            ],
+            "answers": [
+              4,
+              5,
+              1,
+              6,
+              3,
+              2,
+              8,
+              7,
+              9
+            ],
+            "correct_sentence": "The blue package is lighter than the red one.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Синяя коробка легче красной.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          },
+          {
+            "id": "comparisons-8-10",
+            "prompt": "Which office is quieter at lunchtime, the back or the front?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "back",
+              "office",
+              "quieter",
+              "office",
+              "is",
+              "than",
+              "front",
+              "that",
+              "the"
+            ],
+            "answers": [
+              0,
+              1,
+              4,
+              2,
+              5,
+              8,
+              6,
+              3
+            ],
+            "correct_sentence": "The back office is quieter than the front office.",
+            "explanation": "Use than to introduce the person or thing you are comparing with.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "comparisons"
+              ],
+              "translation_ru": "Дальний офис тише переднего.",
+              "explanation_ru": "После сравнительной степени ставьте than перед тем, с чем идёт сравнение.",
+              "distractors_en": "That does not introduce the second part of a comparison.",
+              "distractors_ru": "That не вводит вторую часть сравнения."
+            }
+          }
+        ]
+      },
+      {
+        "id": "articles-9",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "articles-9-01",
+            "prompt": "Is the lesson mostly based on a book?",
+            "template": "Most [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "material",
+              "handbook",
+              "materials",
+              "comes",
+              "of",
+              "from",
+              "the",
+              "the",
+              "course"
+            ],
+            "answers": [
+              4,
+              6,
+              0,
+              3,
+              5,
+              7,
+              8,
+              1
+            ],
+            "correct_sentence": "Most of the material comes from the course handbook.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала взята из учебного пособия.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-02",
+            "prompt": "Do we need to buy a copy of these readings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "the",
+              "on",
+              "material",
+              "available",
+              "materials",
+              "course",
+              "of",
+              "the",
+              "website",
+              "is",
+              "Most"
+            ],
+            "answers": [
+              10,
+              6,
+              0,
+              2,
+              9,
+              3,
+              1,
+              7,
+              5,
+              8
+            ],
+            "correct_sentence": "Most of the material is available on the course website.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала доступна на сайте курса.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-03",
+            "prompt": "Do we have to take notes on all the background readings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "our",
+              "guide",
+              "in",
+              "Most",
+              "materials",
+              "already",
+              "of",
+              "the",
+              "is",
+              "material",
+              "study"
+            ],
+            "answers": [
+              3,
+              6,
+              7,
+              9,
+              8,
+              5,
+              2,
+              0,
+              10,
+              1
+            ],
+            "correct_sentence": "Most of the material is already in our study guide.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала уже есть в нашем пособии.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-04",
+            "prompt": "Do I need to review the entire textbook for Friday?",
+            "template": "Most [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "from",
+              "first",
+              "three",
+              "of",
+              "is",
+              "material",
+              "the",
+              "materials",
+              "the",
+              "chapters"
+            ],
+            "answers": [
+              3,
+              6,
+              5,
+              4,
+              0,
+              8,
+              1,
+              2,
+              9
+            ],
+            "correct_sentence": "Most of the material is from the first three chapters.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала — из первых трёх глав.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-05",
+            "prompt": "Will the new staff have heard of any of this before?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "will",
+              "Most",
+              "materials",
+              "material",
+              "to",
+              "staff",
+              "the",
+              "of",
+              "be",
+              "familiar",
+              "the"
+            ],
+            "answers": [
+              1,
+              7,
+              6,
+              3,
+              0,
+              8,
+              9,
+              4,
+              10,
+              5
+            ],
+            "correct_sentence": "Most of the material will be familiar to the staff.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала будет знакома сотрудникам.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-06",
+            "prompt": "How much of the textbook did you read before the lecture?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]] [[10]].",
+            "bank": [
+              "started",
+              "lecture",
+              "most",
+              "material",
+              "I",
+              "of",
+              "materials",
+              "read",
+              "before",
+              "the",
+              "the"
+            ],
+            "answers": [
+              4,
+              7,
+              2,
+              5,
+              9,
+              3,
+              8,
+              10,
+              1,
+              0
+            ],
+            "correct_sentence": "I read most of the material before the lecture started.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Я прочитал бо́льшую часть материала до начала лекции.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-07",
+            "prompt": "Does the exam mainly cover the last two lectures?",
+            "template": "Most [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "two",
+              "comes",
+              "last",
+              "materials",
+              "the",
+              "lectures",
+              "from",
+              "the",
+              "material",
+              "of"
+            ],
+            "answers": [
+              9,
+              4,
+              8,
+              1,
+              6,
+              7,
+              2,
+              0,
+              5
+            ],
+            "correct_sentence": "Most of the material comes from the last two lectures.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала взята из двух последних лекций.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-08",
+            "prompt": "What proportion of the reading was difficult for your team?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "for",
+              "Most",
+              "materials",
+              "material",
+              "our",
+              "of",
+              "team",
+              "the",
+              "was",
+              "easy"
+            ],
+            "answers": [
+              1,
+              5,
+              7,
+              3,
+              8,
+              9,
+              0,
+              4,
+              6
+            ],
+            "correct_sentence": "Most of the material was easy for our team.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала оказалась лёгкой для нашей команды.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-09",
+            "prompt": "Will the notes be included with the recording?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "of",
+              "in",
+              "recording",
+              "the",
+              "Most",
+              "materials",
+              "appears",
+              "the",
+              "material",
+              "itself"
+            ],
+            "answers": [
+              4,
+              0,
+              7,
+              8,
+              6,
+              1,
+              3,
+              2,
+              9
+            ],
+            "correct_sentence": "Most of the material appears in the recording itself.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Бо́льшая часть материала содержится в самой записи.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          },
+          {
+            "id": "articles-9-10",
+            "prompt": "Can you access the course content in the library?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "materials",
+              "of",
+              "the",
+              "library",
+              "in",
+              "material",
+              "the",
+              "find",
+              "most",
+              "can"
+            ],
+            "answers": [
+              9,
+              7,
+              8,
+              1,
+              2,
+              5,
+              4,
+              6,
+              3
+            ],
+            "correct_sentence": "We can find most of the material in the library.",
+            "explanation": "Most of the material is natural when material means a body of content. Use a singular verb with it.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "articles",
+                "agreement"
+              ],
+              "translation_ru": "Мы можем найти бо́льшую часть материала в библиотеке.",
+              "explanation_ru": "Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.",
+              "distractors_en": "Materials means separate sources or physical substances. The reply uses the uncountable sense of material.",
+              "distractors_ru": "Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое."
+            }
+          }
+        ]
+      },
+      {
+        "id": "agreement-10",
+        "type": "build_a_sentence",
+        "instructions": "Read the first speaker's line and put words in order to complete the reply.",
+        "items": [
+          {
+            "id": "agreement-10-01",
+            "prompt": "How can we schedule a meeting that works for everyone?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "will",
+              "everyone",
+              "choose",
+              "a",
+              "time",
+              "that",
+              "suits",
+              "suit",
+              "can"
+            ],
+            "answers": [
+              8,
+              2,
+              3,
+              4,
+              5,
+              0,
+              7,
+              1
+            ],
+            "correct_sentence": "We can choose a time that will suit everyone.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Мы можем выбрать время, которое подойдёт всем.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-02",
+            "prompt": "Do the course hours work for someone who starts work at noon?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "early",
+              "her",
+              "schedule",
+              "class",
+              "suits",
+              "the",
+              "think",
+              "will",
+              "I",
+              "suit"
+            ],
+            "answers": [
+              8,
+              6,
+              5,
+              0,
+              3,
+              7,
+              9,
+              1,
+              2
+            ],
+            "correct_sentence": "I think the early class will suit her schedule.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Думаю, раннее занятие подойдёт под её график.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-03",
+            "prompt": "What sort of part-time job are you looking for?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "schedule",
+              "like",
+              "my",
+              "that",
+              "a",
+              "will",
+              "suits",
+              "suit",
+              "I'd",
+              "job"
+            ],
+            "answers": [
+              8,
+              1,
+              4,
+              9,
+              3,
+              5,
+              7,
+              2,
+              0
+            ],
+            "correct_sentence": "I'd like a job that will suit my schedule.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Я хотел бы найти работу, которая подойдёт мне по графику.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-04",
+            "prompt": "Does the color of the new uniform look good on him?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "well",
+              "green",
+              "color",
+              "does",
+              "very",
+              "suits",
+              "dark",
+              "suit",
+              "him"
+            ],
+            "answers": [
+              6,
+              1,
+              2,
+              3,
+              7,
+              8,
+              4,
+              0
+            ],
+            "correct_sentence": "The dark green color does suit him very well.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Тёмно-зелёный цвет ему действительно очень идёт.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-05",
+            "prompt": "How can we plan a trip for both families?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "that",
+              "a",
+              "families",
+              "suits",
+              "We",
+              "both",
+              "date",
+              "need",
+              "will",
+              "suit"
+            ],
+            "answers": [
+              4,
+              7,
+              1,
+              6,
+              0,
+              8,
+              9,
+              5,
+              2
+            ],
+            "correct_sentence": "We need a date that will suit both families.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Нам нужна дата, которая подойдёт обеим семьям.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-06",
+            "prompt": "Would the evening tour work for the students with lab classes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "suit",
+              "tour",
+              "The",
+              "labs",
+              "should",
+              "students",
+              "evening",
+              "with",
+              "suits",
+              "afternoon"
+            ],
+            "answers": [
+              2,
+              6,
+              1,
+              4,
+              0,
+              5,
+              7,
+              9,
+              3
+            ],
+            "correct_sentence": "The evening tour should suit students with afternoon labs.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Вечерняя экскурсия должна подойти студентам с дневными лабораторными.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-07",
+            "prompt": "Who will be comfortable with this faster course?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "course",
+              "suits",
+              "experience",
+              "students",
+              "faster",
+              "with",
+              "some",
+              "suit",
+              "will"
+            ],
+            "answers": [
+              4,
+              0,
+              8,
+              7,
+              3,
+              5,
+              6,
+              2
+            ],
+            "correct_sentence": "The faster course will suit students with some experience.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Более быстрый курс подойдёт студентам с некоторым опытом.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-08",
+            "prompt": "Do you think a standing desk is right for this office?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "desk",
+              "suits",
+              "smaller",
+              "standing",
+              "A",
+              "might",
+              "our",
+              "suit",
+              "better",
+              "office"
+            ],
+            "answers": [
+              4,
+              3,
+              0,
+              5,
+              7,
+              6,
+              2,
+              9,
+              8
+            ],
+            "correct_sentence": "A standing desk might suit our smaller office better.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Стол для работы стоя, возможно, лучше подойдёт нашему небольшому офису.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-09",
+            "prompt": "What makes this workshop a good option for Alex?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]] [[9]].",
+            "bank": [
+              "workshop",
+              "suits",
+              "could",
+              "work",
+              "short",
+              "The",
+              "her",
+              "busy",
+              "suit",
+              "schedule"
+            ],
+            "answers": [
+              5,
+              4,
+              0,
+              2,
+              8,
+              6,
+              7,
+              3,
+              9
+            ],
+            "correct_sentence": "The short workshop could suit her busy work schedule.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Короткий семинар мог бы подойти ей с её плотным графиком работы.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          },
+          {
+            "id": "agreement-10-10",
+            "prompt": "Is the latest plan a good fit for the company?",
+            "template": "The [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] [[8]].",
+            "bank": [
+              "plan",
+              "suit",
+              "needs",
+              "year",
+              "does",
+              "suits",
+              "latest",
+              "our",
+              "this"
+            ],
+            "answers": [
+              6,
+              0,
+              4,
+              1,
+              7,
+              2,
+              8,
+              3
+            ],
+            "correct_sentence": "The latest plan does suit our needs this year.",
+            "explanation": "Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.",
+            "sentencelab": {
+              "level": "B1",
+              "tags": [
+                "agreement",
+                "objects"
+              ],
+              "translation_ru": "Последний вариант действительно подходит нам в этом году.",
+              "explanation_ru": "После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.",
+              "distractors_en": "After a modal or does, use suit. A singular subject alone usually takes suits.",
+              "distractors_ru": "После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

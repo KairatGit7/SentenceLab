@@ -1,0 +1,334 @@
+package org.sentencelab
+
+import android.content.Context
+import android.net.Uri
+import android.os.SystemClock
+import androidx.annotation.StringRes
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import dagger.hilt.android.lifecycle.HiltViewModel
+import dagger.hilt.android.qualifiers.ApplicationContext
+import java.io.ByteArrayOutputStream
+import java.io.IOException
+import java.time.LocalDate
+import java.util.UUID
+import javax.inject.Inject
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.*
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import org.sentencelab.domain.*
+import org.sentencelab.storage.*
+
+data class Notice(@param:StringRes val title: Int, val details: String = "", val count: Int? = null)
+data class Ticket(val session: String, val index: Int, val round: Int) {
+    companion object {
+        fun of(session: SessionDraft) = Ticket(session.id, session.index, session.current.puzzle.round)
+    }
+}
+
+data class LabState(
+    val ready: Boolean = false,
+    val loadFailed: Boolean = false,
+    val catalog: List<LibraryExercise> = emptyList(),
+    val packs: List<PackInfo> = emptyList(),
+    val records: List<AttemptRecord> = emptyList(),
+    val bookmarks: Set<String> = emptySet(),
+    val reviews: List<ReviewRow> = emptyList(),
+    val recent: List<RecentSession> = emptyList(),
+    val preferences: Preferences = Preferences(),
+    val preferencesLoaded: Boolean = false,
+    val session: SessionDraft? = null,
+    val now: Long = System.currentTimeMillis(),
+    val notice: Notice? = null,
+    val sharedDocument: Boolean = false,
+) {
+    val today: LocalDate get() = LocalDate.parse(activityDate(now))
+    val topicIds: List<String> get() = catalog.flatMap { it.item.sentencelab.tags }.distinct()
+}
+
+enum class ExportKind { PACK, PROGRESS, BACKUP }
+
+@HiltViewModel
+class LabViewModel @Inject constructor(
+    @param:ApplicationContext private val context: Context,
+    private val repository: LabRepository,
+    private val preferences: PreferenceStore,
+) : ViewModel() {
+    private val mutable = MutableStateFlow(LabState())
+    val state = mutable.asStateFlow()
+    private val lock = Mutex()
+    private var visible = false
+    private var checkpoint: Long? = null
+    private var byId = emptyMap<String, LibraryExercise>()
+
+    init {
+        initialize()
+        viewModelScope.launch {
+            repository.exercises.collect { items ->
+                byId = items.associateBy { it.id }
+                mutable.update { it.copy(catalog = items) }
+            }
+        }
+        observe(repository.packs) { copy(packs = it) }
+        observe(repository.reviews) { copy(reviews = it) }
+        observe(repository.attempts) { copy(records = it) }
+        observe(repository.recent) { copy(recent = it) }
+        observe(repository.bookmarks) { copy(bookmarks = it) }
+        observe(preferences.settings) { copy(preferences = it, preferencesLoaded = true) }
+        viewModelScope.launch {
+            while (true) {
+                delay(500)
+                val now = System.currentTimeMillis()
+                val draft = mutable.value.session
+                if (draft?.deadlineMillis != null && !draft.closed || activityDate(now) != activityDate(mutable.value.now)) {
+                    mutable.update { it.copy(now = now) }
+                }
+                if (draft != null && !draft.closed && draft.expired(now)) submit(Ticket.of(draft), timeout = true)
+            }
+        }
+    }
+
+    fun initialize() = operation(R.string.load_failed) {
+        mutable.update { it.copy(loadFailed = false) }
+        try {
+            repository.seed()
+            val draft = repository.loadActive()
+            mutable.update { it.copy(ready = true, session = draft) }
+        } catch (error: Exception) {
+            if (error is CancellationException) throw error
+            mutable.update { it.copy(loadFailed = true) }
+            throw error
+        }
+    }
+
+    private fun <T> observe(flow: Flow<T>, change: LabState.(T) -> LabState) {
+        viewModelScope.launch { flow.collect { value -> mutable.update { it.change(value) } } }
+    }
+
+    private fun operation(@StringRes errorLabel: Int = R.string.operation_failed, action: suspend () -> Unit) {
+        viewModelScope.launch {
+            lock.withLock {
+                try {
+                    action()
+                } catch (error: CancellationException) {
+                    throw error
+                } catch (error: InvalidPack) {
+                    notice(Notice(R.string.invalid_pack, error.message.orEmpty()))
+                } catch (error: DuplicatePack) {
+                    notice(Notice(R.string.duplicate_pack, error.detail))
+                } catch (error: Exception) {
+                    notice(Notice(errorLabel, error.message.orEmpty().take(600)))
+                }
+            }
+        }
+    }
+
+    fun start(options: PracticeOptions, packId: String? = null, exerciseId: String? = null, launched: () -> Unit) = operation {
+        val current = mutable.value
+        val reviewMap = current.reviews.associateBy { it.exerciseId }
+        val today = current.today.toString()
+        val candidates = current.catalog.filter {
+            it.item.sentencelab.format == (if (options.mode == Mode.PHRASES) Format.PHRASES else Format.WORDS) &&
+                (packId == null || it.packId == packId) && (exerciseId == null || it.id == exerciseId) &&
+                (options.level == null || options.level == it.item.sentencelab.level) &&
+                (options.topics.isEmpty() || it.item.sentencelab.tags.any(options.topics::contains)) &&
+                (options.mode != Mode.REVIEW || reviewMap[it.id]?.due?.let { due -> due <= today } == true)
+        }
+        val length = if (options.mode == Mode.EXAM) 10 else options.length
+        if (candidates.isEmpty() || (options.mode == Mode.EXAM && candidates.size < 10)) {
+            notice(Notice(if (options.mode == Mode.REVIEW) R.string.no_due else R.string.no_matching))
+            return@operation
+        }
+        val ordered = when {
+            options.mode == Mode.REVIEW -> candidates.sortedBy { reviewMap.getValue(it.id).due }
+            options.randomized -> candidates.shuffled()
+            else -> candidates
+        }
+        val selected = ordered.take(length ?: if (options.mode in listOf(Mode.REVIEW, Mode.PHRASES)) ordered.size else 1)
+        val seconds = if (options.mode == Mode.EXAM) {
+            val sameTask = selected.all { it.packId == selected.first().packId && it.taskId == selected.first().taskId }
+            if (packId != null && sameTask) selected.first().taskSeconds else 390
+        } else options.seconds
+        val now = System.currentTimeMillis()
+        val draft = SessionDraft(
+            id = UUID.randomUUID().toString(),
+            options = options.copy(instant = options.instant && options.mode != Mode.EXAM),
+            queue = selected.map { QueuedItem(it.id, Puzzle.create(it.item, options.distractors, options.randomized)) },
+            deadlineMillis = seconds?.let { now + it * 1000L },
+            openedAtMillis = now,
+        )
+        repository.start(draft)
+        checkpoint = SystemClock.elapsedRealtime().takeIf { visible }
+        mutable.update { it.copy(session = draft, now = now) }
+        launched()
+    }
+
+    fun visibility(isVisible: Boolean) = operation {
+        if (visible == isVisible) return@operation
+        val draft = mutable.value.session
+        if (!isVisible && draft != null && !draft.closed && !draft.current.puzzle.locked) {
+            save(draft.withPuzzle(elapsed(draft.current.puzzle)))
+        }
+        visible = isVisible
+        checkpoint = SystemClock.elapsedRealtime().takeIf { visible }
+    }
+
+    fun edit(ticket: Ticket, change: (Puzzle) -> Puzzle) = forSession(ticket) { draft ->
+        val previous = draft.current.puzzle
+        val updated = change(previous)
+        if (updated == previous) return@forSession
+        val timed = elapsed(updated)
+        if (shouldGrade(previous, timed, draft.options.instant)) {
+            val graded = timed.copy(graded = true, undo = emptyList(), focused = null)
+            save(draft.withPuzzle(graded), listOf(score(draft, draft.index, graded)))
+        } else save(draft.withPuzzle(timed))
+    }
+
+    fun retry(ticket: Ticket) = forSession(ticket) { draft ->
+        val puzzle = draft.current.puzzle
+        val item = byId.getValue(draft.current.exerciseId).item
+        if (draft.options.instant && puzzle.graded && SentenceEngine.evaluate(item, puzzle.slots).points == 0) {
+            save(draft.withPuzzle(puzzle.retry()))
+        }
+    }
+
+    fun go(ticket: Ticket, target: Int) = forSession(ticket) { draft ->
+        if (!draft.options.instant && target in draft.queue.indices && target != draft.index) {
+            save(draft.withPuzzle(elapsed(draft.current.puzzle)).copy(index = target))
+        }
+    }
+
+    fun next(ticket: Ticket, skip: Boolean = false, automatic: Boolean = false) = forSession(ticket) { draft ->
+        if ((automatic && !visible) || !draft.options.instant || (!skip && !draft.current.puzzle.graded)) return@forSession
+        val previous = if (skip && !draft.current.puzzle.locked) {
+            draft.withPuzzle(elapsed(draft.current.puzzle).copy(skipped = true, undo = emptyList(), focused = null))
+        } else draft
+        if (draft.index + 1 < draft.queue.size) {
+            save(previous.copy(index = draft.index + 1))
+            return@forSession
+        }
+        val unlimited = draft.options.length == null && draft.options.mode in listOf(Mode.QUICK, Mode.GRAMMAR) &&
+            draft.deadlineMillis == null
+        if (!unlimited) {
+            finish(previous, timedOut = false)
+            return@forSession
+        }
+        val candidates = mutable.value.catalog.filter {
+            it.item.sentencelab.format == Format.WORDS &&
+                (draft.options.topics.isEmpty() || it.item.sentencelab.tags.any(draft.options.topics::contains)) &&
+                (draft.options.level == null || it.item.sentencelab.level == draft.options.level)
+        }
+        val rotation = candidates.filter { candidate ->
+            previous.queue.takeLast(candidates.size.coerceAtMost(20) - 1).none { it.exerciseId == candidate.id }
+        }
+        val item = (rotation.ifEmpty { candidates }).randomOrNull() ?: return@forSession
+        val next = QueuedItem(item.id, Puzzle.create(item.item, draft.options.distractors, draft.options.randomized))
+        save(previous.copy(queue = previous.queue + next, index = draft.index + 1))
+    }
+
+    fun submit(ticket: Ticket, timeout: Boolean = false) = operation {
+        val draft = mutable.value.session ?: return@operation
+        if (draft.closed || ticketMismatch(ticket, draft, timeout) || byId.isEmpty()) return@operation
+        finish(draft.withPuzzle(elapsed(draft.current.puzzle)), timeout || draft.expired(System.currentTimeMillis()))
+    }
+
+    private fun ticketMismatch(ticket: Ticket, draft: SessionDraft, timeout: Boolean) =
+        if (timeout) ticket.session != draft.id else ticket != Ticket.of(draft)
+
+    fun dismissResults() = operation {
+        if (mutable.value.session?.closed == true) {
+            repository.dismiss()
+            mutable.update { it.copy(session = null) }
+        }
+    }
+
+    private fun forSession(ticket: Ticket, action: suspend (SessionDraft) -> Unit) = operation {
+        val draft = mutable.value.session ?: return@operation
+        if (draft.closed || Ticket.of(draft) != ticket || byId.isEmpty()) return@operation
+        if (draft.expired(System.currentTimeMillis())) finish(draft.withPuzzle(elapsed(draft.current.puzzle)), true)
+        else action(draft)
+    }
+
+    private fun elapsed(puzzle: Puzzle): Puzzle {
+        val delta = checkpoint?.let { (SystemClock.elapsedRealtime() - it).coerceAtLeast(0L) } ?: 0
+        return if (!puzzle.locked) puzzle.copy(elapsedMillis = puzzle.elapsedMillis + delta) else puzzle
+    }
+
+    private suspend fun finish(draft: SessionDraft, timedOut: Boolean) {
+        val attempts = if (draft.options.instant) emptyList() else draft.queue.mapIndexed { index, item ->
+            score(draft, index, item.puzzle)
+        }
+        save(draft.copy(closed = true, timedOut = timedOut), attempts)
+    }
+
+    private fun score(draft: SessionDraft, position: Int, puzzle: Puzzle): AttemptRecord {
+        val source = byId.getValue(draft.queue[position].exerciseId)
+        val evaluation = SentenceEngine.evaluate(source.item, puzzle.slots)
+        val now = System.currentTimeMillis()
+        return AttemptRecord(
+            "${draft.id}:$position:${puzzle.round}", draft.id, source.id, position, puzzle.round,
+            now, activityDate(now), evaluation.points == 1, puzzle.elapsedMillis, evaluation.response,
+            source.item.sentencelab.level, source.item.sentencelab.tags, evaluation.outcome == Outcome.INCOMPLETE,
+        )
+    }
+
+    private suspend fun save(draft: SessionDraft, records: List<AttemptRecord> = emptyList()) {
+        val now = System.currentTimeMillis()
+        repository.commit(draft, records, now)
+        checkpoint = SystemClock.elapsedRealtime().takeIf { visible }
+        mutable.update { it.copy(session = draft, now = now) }
+    }
+
+    fun bookmark(id: String) = operation { repository.toggleBookmark(id) }
+
+    fun settings(update: (Preferences) -> Preferences) = operation { preferences.update(update) }
+
+    fun notice(notice: Notice?) { mutable.update { it.copy(notice = notice) } }
+
+    fun importText(value: String, shared: Boolean = false) = operation(R.string.import_failed) {
+        require(value.encodeToByteArray().size <= MAX_FILE_BYTES) { "Maximum file size is 8 MiB." }
+        val count = repository.importPack(value)
+        mutable.update { it.copy(sharedDocument = shared) }
+        notice(Notice(R.string.import_done, count = count))
+    }
+
+    fun importFile(uri: Uri, restore: Boolean = false, shared: Boolean = false) = operation(R.string.import_failed) {
+        val value = withContext(Dispatchers.IO) {
+            context.contentResolver.openInputStream(uri)?.use { input ->
+                val bytes = ByteArrayOutputStream()
+                val buffer = ByteArray(8192)
+                while (true) {
+                    val count = input.read(buffer)
+                    if (count < 0) break
+                    if (bytes.size() + count > MAX_FILE_BYTES) throw IOException("Maximum file size is 8 MiB.")
+                    bytes.write(buffer, 0, count)
+                }
+                bytes.toByteArray().decodeToString(throwOnInvalidSequence = true)
+            } ?: throw IOException("The document could not be opened.")
+        }
+        val count = if (restore) repository.restore(value) else repository.importPack(value)
+        val restored = if (restore && mutable.value.session == null) repository.loadActive() else null
+        mutable.update { it.copy(sharedDocument = shared, session = it.session ?: restored) }
+        notice(Notice(if (restore) R.string.restore_done else R.string.import_done, count = count))
+    }
+
+    fun clearShared() { mutable.update { it.copy(sharedDocument = false) } }
+
+    fun export(uri: Uri, kind: ExportKind, id: String? = null) = operation(R.string.export_failed) {
+        val value = when (kind) {
+            ExportKind.PACK -> repository.exportPack(requireNotNull(id))
+            ExportKind.PROGRESS -> repository.exportProgress()
+            ExportKind.BACKUP -> repository.backup()
+        }
+        withContext(Dispatchers.IO) {
+            context.contentResolver.openOutputStream(uri, "wt")?.use { it.write(value.encodeToByteArray()) }
+                ?: throw IOException("The document could not be opened.")
+        }
+        notice(Notice(R.string.export_done))
+    }
+}

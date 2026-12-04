@@ -1,0 +1,371 @@
+# A2|word_order,present_simple|takes|After I, use take. Put the person first, the action next, and the destination after to.|После I нужна форма take. Сначала назовите действующее лицо, затем действие и место назначения после to.|Takes is for he, she, or it.|Форма takes нужна с he, she или it.
+How do you get to your Spanish class?|I take the bus to my Spanish class.|Я езжу на занятия по испанскому на автобусе.
+How do you get to school in the morning?|I take the train to school every morning.|Я каждое утро езжу в школу на поезде.||Every morning I take the train to school.
+What's your usual way of getting to your doctor's office?|I take the subway to my doctor's office.|Я езжу к врачу на метро.
+How do you get to the gym on Saturday?|On Saturday I take the bus to the gym.|В субботу я езжу в спортзал на автобусе.||I take the bus to the gym on Saturday.
+How do you usually get to your evening shift?|I take the tram to my evening shift.|Я езжу на вечернюю смену на трамвае.
+Tell me how you take your cat to the vet.|I take my cat to the vet by taxi.|Я вожу кошку к ветеринару на такси.
+How do you get to the market on Fridays?|On Fridays I take the bus to the market.|По пятницам я езжу на рынок на автобусе.||I take the bus to the market on Fridays.
+How do you reach the university on rainy days?|I take the bus to campus when it rains.|В дождь я езжу на кампус на автобусе.
+How do you get to the pool after work?|I take the tram to the pool after work.|После работы я езжу в бассейн на трамвае.
+How do you take these boxes to the office?|I take the boxes to the office by car.|Я отвожу коробки в офис на машине.
+
+# A2|agreement,present_simple|open|A singular subject takes opens in the present simple. Put opens after the subject.|С подлежащим в единственном числе в Present Simple используется opens. Поставьте opens после подлежащего.|Open works with plural subjects such as the shops.|Open подходит к подлежащим во множественном числе, например the shops.
+When can I use the campus library on Mondays?|The campus library opens at eight on Mondays.|По понедельникам библиотека кампуса открывается в восемь.
+What time does the coffee shop open on weekends?|The coffee shop opens at nine on weekends.|По выходным кофейня открывается в девять.
+What time can I go to the post office on weekdays?|The post office opens at eight on weekdays.|В будни почта открывается в восемь.
+What time does the ticket office start work on Saturdays?|The ticket office opens at ten on Saturdays.|По субботам касса открывается в десять.
+I need note paper before school. When does the shop open?|The stationery shop opens at seven before school.|Магазин канцтоваров открывается в семь, ещё до начала занятий.
+When can visitors enter the art museum on Sundays?|The art museum opens at eleven on Sundays.|По воскресеньям художественный музей открывается в одиннадцать.
+Which is earlier, the cafe or the information desk?|The information desk opens before the cafe does.|Стойка информации открывается раньше кафе.
+Does the campus bookstore open before the library?|The campus bookstore opens after the library does.|Книжный магазин кампуса открывается позже библиотеки.
+When does the swimming pool open during summer?|The swimming pool opens at six during summer.|Летом бассейн открывается в шесть.
+Where can I buy bread early?|The bakery near campus opens at seven daily.|Пекарня рядом с кампусом открывается ежедневно в семь.
+
+# A2|past_simple|leave|Use left for a completed action in the past. A past time can be the last part of the reply.|Для завершённого действия в прошлом используйте left. Указание времени можно поставить в конце ответа.|Leave is the base form. Its irregular past form is left.|Leave — начальная форма. Прошедшая форма этого неправильного глагола — left.
+Where did you leave your glasses after lunch?|I left my glasses on the table after lunch.|Я оставил очки на столе после обеда.
+Where did you put the classroom key yesterday?|Yesterday I left the classroom key with the receptionist.|Вчера я оставил ключ от аудитории у администратора.||I left the classroom key with the receptionist yesterday.
+Where and when did the delivery team leave the boxes?|They left the boxes outside our office this morning.|Сегодня утром они оставили коробки у двери нашего офиса.
+Where did you leave your bike during the lecture?|I left my bike by the entrance during class.|Я оставил велосипед у входа на время занятия.
+What did Leo put in the freezer last night?|He left the fruit in the freezer last night.|Вчера вечером он убрал фрукты в морозилку.
+What did you leave on the train last week?|Last week I left my jacket on the train.|На прошлой неделе я оставил куртку в поезде.||I left my jacket on the train last week.
+Did she leave a note at the front desk before class?|She left a note at the desk before class.|Перед занятием она оставила записку на стойке.
+Why wasn't Amir at the team dinner?|He left the office before the team had dinner.|Он ушёл из офиса ещё до ужина команды.
+What did the driver leave by the gate this afternoon?|The driver left a parcel by the gate this afternoon.|Сегодня днём водитель оставил посылку у ворот.
+Where did you leave your umbrella at the cinema?|I left my umbrella under my seat at the cinema.|Я оставил зонт под своим креслом в кинотеатре.
+
+# A2|articles,objects|an|Use a before a singular count noun that starts with a consonant sound. Give the item after the recipient.|Перед исчисляемым существительным в единственном числе с согласным звуком ставится a. После получателя назовите предмет.|An is used before a vowel sound, as in an umbrella.|An ставится перед гласным звуком, например an umbrella.
+What did the tutor give you after the lesson?|She gave me a card with her email address.|Она дала мне карточку со своим электронным адресом.
+What did your coworker lend you to carry the equipment?|He lent me a bag for the camera equipment.|Он одолжил мне сумку для фотооборудования.
+What did the student at the front desk hand you?|She handed me a map of the main building.|Она вручила мне план главного корпуса.
+What did the chef offer you before work?|The chef offered me a sandwich before work started.|Повар предложил мне бутерброд перед началом работы.
+What did the bus driver give your classmate?|The driver gave her a ticket for the next bus.|Водитель дал ей билет на следующий автобус.
+What did the organizer send you last night?|The organizer sent me a link to the schedule.|Организатор прислал мне ссылку на расписание.
+What did the guide lend your brother on the tour?|She lent him a jacket for the walking tour.|Она одолжила ему куртку для пешей экскурсии.
+What did the department send you for the ceremony?|They sent me a badge for the awards ceremony.|Они прислали мне бейдж для церемонии награждения.
+What did you hand the teacher after class?|I handed her a copy of my lab report.|Я вручил ей копию своего отчёта о лабораторной работе.
+What did Sofia buy you for your bike ride?|She bought me a bottle of water for the ride.|Она купила мне бутылку воды на поездку.
+
+# B1|prepositions,gerunds_infinitives|to|Wait takes for before the person or thing you are expecting. Use wait for plus a noun.|Чтобы сказать, кого или чего вы ждёте, после wait поставьте for и существительное.|The spare preposition cannot introduce the person or thing being waited for here.|После wait to нужен глагол, например wait to enter.
+You're at the bus stop already. Why are you still there?|I have to wait for the next bus at this stop.|Мне нужно дождаться здесь следующего автобуса.|during
+Can the study group start without Maya?|We need to wait for Maya outside the library.|Нам нужно дождаться Майю у библиотеки.|at
+Could you stay in the hall until the doctor gets here?|I'll wait for the doctor in the hall downstairs.|Я подожду врача в коридоре внизу.|at
+Can you wait for the delivery at reception?|I can wait for the delivery at the front desk.|Я могу подождать доставку на стойке регистрации.|by
+What were you doing near the lab door between classes?|I had to wait for my partner between classes.|Между занятиями мне пришлось подождать напарника.|with
+Should we leave the station now or wait for Lina?|Let's wait for Lina by the station ticket office.|Давайте подождём Лину у кассы вокзала.|with
+What will you do until the printer is free?|I'll wait for my turn outside the printing room.|Я подожду своей очереди возле комнаты с принтером.|at
+Where are you meeting the teaching assistant for your lab tour?|I'll wait for the teaching assistant near the laboratory.|Я подожду ассистента преподавателя рядом с лабораторией.|with
+Why are your classmates still at the sports center?|They have to wait for their parents after practice.|После тренировки им нужно дождаться родителей.|with
+Why is the class still at the exhibition entrance?|We must wait for the guide before we go inside.|Нам нужно дождаться экскурсовода, прежде чем входить.|with
+
+# B1|objects,prepositions|about|Discuss takes a direct object. Put the thing you discuss straight after discuss.|У discuss прямое дополнение. Ставьте предмет обсуждения сразу после discuss.|We say discuss the issue. Talk about the issue uses about.|Говорят discuss the issue, а с talk нужен about.
+What should the team do with the new schedule during the meeting?|We should discuss the new schedule during the meeting.|Нам стоит обсудить новое расписание на встрече.
+What do you plan to do before we vote on the policy?|I want to discuss the proposal before we vote.|Я хочу обсудить предложение, прежде чем мы проголосуем.
+What should we put on the agenda this afternoon?|We need to discuss the budget for the field trip.|Нам нужно обсудить бюджет выездной поездки.
+What did your group meet early to do?|Our group met early to discuss the survey results.|Наша группа собралась пораньше, чтобы обсудить результаты опроса.
+What is the professor doing about the lab safety rules tomorrow?|The professor will discuss the safety rules in class tomorrow.|Завтра преподаватель обсудит правила безопасности на занятии.
+Did you set aside time to go over the design?|We can discuss the design after the morning briefing.|Мы можем обсудить дизайн после утреннего совещания.
+Could you tell me why Sam wants to meet this week?|Sam wants to discuss the timeline for the project.|Сэм хочет обсудить сроки проекта.
+What's on the agenda after the first presentation?|We will discuss the presentation after the short break.|Мы обсудим презентацию после короткого перерыва.
+Is the leadership team ready to look at those findings?|The team plans to discuss the findings at its meeting.|Команда планирует обсудить выводы на своём собрании.
+What would you like to talk through before the rehearsal?|I'd like to discuss the lighting plan before rehearsal.|Я хотел бы обсудить план освещения до репетиции.
+
+# B1|objects,prepositions|for|The pattern is explain something to someone. The thing goes after explain and the recipient follows to.|Модель explain something to someone: после explain назовите, что объясняют, а после to — кому.|The person who hears the explanation follows to in this pattern.|В этой конструкции адресат объяснения идёт после to.
+What will you do for the visitors who missed the safety talk?|I'll explain the safety rules to the group again.|Я ещё раз объясню группе правила безопасности.
+What can we do if the new students missed orientation?|We can explain the room bookings to them tomorrow.|Мы можем завтра объяснить им, как бронировать аудитории.
+Why is Lena meeting the assistant on Monday?|She needs to explain her research plan to the assistant.|Ей нужно объяснить ассистенту свой план исследования.
+Can you help our guests understand how to use the passes?|I'll explain the visitor passes to our guests now.|Я сейчас объясню нашим гостям, как пользоваться пропусками.
+What should I do when the instructor joins us?|Please explain your decision to the instructor before class.|Пожалуйста, объясните преподавателю своё решение перед занятием.
+Why did you ask the director for a meeting?|I want to explain the delays to the director.|Я хочу объяснить директору причины задержек.
+Why did the speaker go to the front after the quiz?|She went there to explain the last question to us.|Она вышла вперёд, чтобы объяснить нам последний вопрос.
+What should our guide do when the other interns arrive?|The guide should explain the route to the new interns.|Экскурсоводу следует объяснить маршрут новым стажёрам.
+Can you make sure Dad knows the new code?|I can explain the new code to Dad tonight.|Я могу сегодня вечером объяснить папе, как работает новый код.
+Why are you calling the receptionist now?|I'm calling to explain the change to the receptionist.|Я звоню, чтобы объяснить администратору, что изменилось.
+
+# B1|gerunds_infinitives,objects|to|After help and the person helped, you can use the base form of the next verb.|После help и того, кому помогают, можно поставить следующий глагол в начальной форме.|An -ing form cannot replace the base verb in this pattern.|Здесь подходит инфинитив без to. Во многих контекстах английский допускает и help someone to do something.
+What could you do for me with these boxes?|I can help you carry the boxes upstairs now.|Я могу сейчас помочь вам отнести коробки наверх.|carrying
+What can Dana do so the new students find their way?|Dana can help them find the new lecture hall.|Дана может помочь им найти новую аудиторию.|finding
+What could these diagrams do for people learning the process?|These diagrams can help people understand the process better.|Эти схемы могут помочь людям лучше понять процесс.|understanding
+Could you assist the technician with the equipment before class?|I can help the technician test the equipment before class.|Я могу помочь технику проверить оборудование до занятия.|testing
+What could the chart do to make this homework clearer?|This chart can help you compare the two methods.|Эта таблица может помочь вам сравнить два метода.|comparing
+How can the shuttle be useful to visitors in winter?|The shuttle can help visitors reach campus in winter.|Зимой автобус может помочь посетителям добраться до кампуса.|reaching
+What do those records do for the maintenance workers?|The records help our maintenance workers track each repair.|Записи помогают ремонтникам отслеживать каждый ремонт.|tracking
+What can reading the instructions aloud do for the team?|It can help the team avoid a common mistake.|Это может помочь команде избежать распространённой ошибки.|avoiding
+What did the coach ask you to do with the chairs?|She asked me to help her move the chairs.|Она попросила меня помочь ей передвинуть стулья.|moving
+What can the new software do for the library staff?|It can help the staff sort the books faster.|Оно может помочь сотрудникам быстрее сортировать книги.|sorting
+
+# B1|gerunds_infinitives,objects|entering|Allow takes an object followed by to and a base verb.|После allow поставьте дополнение, затем to и начальную форму глагола.|An -ing form cannot follow to in this allow pattern.|После to в этой модели нельзя использовать форму с -ing.
+What does the blue badge let visitors do?|The blue badge allows visitors to enter the archive.|Синий бейдж позволяет посетителям войти в архив.|entering
+How does the extension help students finish the draft?|It allows students to finish the draft over the weekend.|Продление срока позволяет студентам закончить черновик за выходные.|finishing
+Can the volunteers use the scanner in the evenings?|The new rules allow volunteers to use it after hours.|Новые правила позволяют волонтёрам пользоваться сканером в нерабочее время.|using
+Are the interns able to work from home now?|The revised policy allows interns to work from home.|Обновлённые правила позволяют стажёрам работать из дома.|working
+Why do you need those access codes for your team?|The codes allow the team to download the documents.|Коды позволяют команде скачать документы.|downloading
+How will the online form help first-year students?|It allows them to register without standing in line.|Она позволяет им зарегистрироваться без очереди.|registering
+Can the visitors take photos in that area?|The museum allows visitors to take photos near the entrance.|Музей разрешает посетителям фотографировать у входа.|taking
+How does the movable wall help us redesign the room?|It allows us to divide the room into two spaces.|Она позволяет разделить комнату на две зоны.|dividing
+What do student accounts make possible after the lab closes?|They allow students to submit their results from home.|Они позволяют студентам отправлять результаты из дома.|submitting
+Why did the clinic extend the booking window?|The change allows patients to book appointments a month ahead.|Изменение позволяет пациентам записываться на месяц вперёд.|booking
+
+# B1|present_perfect,adverbs|had|Use have or has plus a past participle to describe something already done with a result now.|Используйте have или has и причастие прошедшего времени, если результат завершённого действия важен сейчас.|Had would normally anchor the action to another point in the past.|Had обычно связывает действие с другой точкой в прошлом.
+Do I still need to send the revised schedule to Maya?|I have sent Maya the revised schedule for next week.|Я уже отправил Майе обновлённое расписание на следующую неделю.
+Does Nina still need to finish the registration form?|Nina has completed the registration form for the workshop.|Нина уже заполнила регистрационную форму на семинар.
+Are the library users still waiting for their new cards?|The library has sent new cards to all users.|Библиотека уже отправила новые карты всем читателям.
+Should we ask our neighbor to water the plants?|Our neighbor has watered the plants on the balcony.|Наш сосед уже полил растения на балконе.
+Does the project still need a backup copy online?|We have saved a backup copy in the shared folder.|Мы уже сохранили резервную копию в общей папке.
+Does anyone still need to collect the parcel from reception?|Our assistant has collected the parcel from the front desk.|Наш ассистент уже забрал посылку на стойке регистрации.
+Can I still choose seats for the whole group?|I have booked seats near the stage for everyone.|Я уже забронировал всем места рядом со сценой.
+Should I call the presenter to confirm the venue?|We have confirmed the venue with the main presenter.|Мы уже согласовали место проведения с основным докладчиком.
+Do you still need to sign the papers for the landlord?|My roommate has signed the papers for our landlord.|Мой сосед по квартире уже подписал бумаги для арендодателя.
+Are the workers still fixing the roof over the entrance?|The workers have repaired the roof over the main entrance.|Рабочие уже починили крышу над главным входом.
+
+# B1|modals|to|A modal such as should, can, or must comes before the base form of a verb.|После модального глагола, например should, can или must, нужна начальная форма глагола.|The base verb follows the modal without to.|После модального глагола не ставится to.
+How can I make sure I reach the right lab?|You should check the room number on your schedule.|Вам следует проверить номер аудитории в расписании.
+How do we find out whether the pool is open?|We can call the pool before we leave home.|Мы можем позвонить в бассейн перед выходом из дома.
+What is required before we use the chemistry lab?|We must wear safety glasses inside the chemistry lab.|В химической лаборатории мы обязаны носить защитные очки.
+What can I do to finish the draft on the train?|You could save a copy of the draft offline.|Вы могли бы сохранить копию черновика для работы без интернета.
+What do I need to do before using the rehearsal room?|You must reserve the rehearsal room in advance online.|Репетиционную комнату нужно заранее забронировать онлайн.
+How can I keep my university login secure?|You should choose a strong password for your account.|Вам следует выбрать надёжный пароль для аккаунта.
+Can you help before the students arrive at the lab?|I can clean the tables before the students arrive.|Я могу протереть столы до прихода студентов.
+How should we tell the interns about the new deadline?|We should email the new deadline to the interns.|Нам стоит отправить новый срок стажёрам по электронной почте.|emailing
+Is there somewhere the team can store the equipment overnight?|The team can leave the equipment in this cabinet.|Команда может оставить оборудование в этом шкафу.
+What could the cafe do to help its regular customers?|It could post the new opening hours on its door.|Оно могло бы вывесить новое расписание на двери.
+
+# B1|comparisons|that|Use than to introduce the person or thing you are comparing with.|После сравнительной степени ставьте than перед тем, с чем идёт сравнение.|That does not introduce the second part of a comparison.|That не вводит вторую часть сравнения.
+Why did you choose the train instead of the bus?|The train was faster than the bus this morning.|Сегодня утром поезд был быстрее автобуса.
+Which room gets more sunlight in the afternoon?|The corner room is brighter than the main office.|Угловая комната светлее основного офиса.
+Why did we book the small van for our trip?|The small van was cheaper than the other option.|Маленький фургон стоил дешевле другого варианта.
+Which route would you take when it snows?|The main road is safer than the uphill path.|Главная дорога безопаснее тропы, которая идёт в гору.
+Why is your team switching to the earlier bus?|The earlier bus is less crowded than the express.|В более раннем автобусе меньше людей, чем в экспрессе.
+What did you think of the second quiz compared with the first?|The second quiz was easier than the first one.|Второй тест был легче первого.
+Is the new locker big enough for our instruments?|The new locker is wider than the old one.|Новый шкафчик шире старого.
+Which workshop gave you more time for practice?|The weekend workshop was longer than the evening class.|Семинар выходного дня длился дольше вечернего занятия.
+Which package is easier to carry up the stairs?|The blue package is lighter than the red one.|Синяя коробка легче красной.
+Which office is quieter at lunchtime, the back or the front?|The back office is quieter than the front office.|Дальний офис тише переднего.
+
+# B1|articles,agreement|materials|Most of the material is natural when material means a body of content. Use a singular verb with it.|Most of the material — «бо́льшая часть материала». Когда material означает совокупность содержания, с ним нужно сказуемое в единственном числе.|Materials means separate sources or physical substances. The reply uses the uncountable sense of material.|Materials означает отдельные источники или виды веществ. В ответе material употреблено как неисчисляемое.
+Is the lesson mostly based on a book?|Most of the material comes from the course handbook.|Бо́льшая часть материала взята из учебного пособия.
+Do we need to buy a copy of these readings?|Most of the material is available on the course website.|Бо́льшая часть материала доступна на сайте курса.
+Do we have to take notes on all the background readings?|Most of the material is already in our study guide.|Бо́льшая часть материала уже есть в нашем пособии.
+Do I need to review the entire textbook for Friday?|Most of the material is from the first three chapters.|Бо́льшая часть материала — из первых трёх глав.
+Will the new staff have heard of any of this before?|Most of the material will be familiar to the staff.|Бо́льшая часть материала будет знакома сотрудникам.
+How much of the textbook did you read before the lecture?|I read most of the material before the lecture started.|Я прочитал бо́льшую часть материала до начала лекции.
+Does the exam mainly cover the last two lectures?|Most of the material comes from the last two lectures.|Бо́льшая часть материала взята из двух последних лекций.
+What proportion of the reading was difficult for your team?|Most of the material was easy for our team.|Бо́льшая часть материала оказалась лёгкой для нашей команды.
+Will the notes be included with the recording?|Most of the material appears in the recording itself.|Бо́льшая часть материала содержится в самой записи.
+Can you access the course content in the library?|We can find most of the material in the library.|Мы можем найти бо́льшую часть материала в библиотеке.
+
+# B1|agreement,objects|suits|Suit takes a direct object. Use suit or suits according to the subject and the rest of the verb phrase.|После suit дополнение идёт без предлога. Форма suit или suits зависит от подлежащего и глагольной конструкции.|After a modal or does, use suit. A singular subject alone usually takes suits.|После модального глагола или does используйте suit. С подлежащим в единственном числе без вспомогательного глагола обычно нужно suits.
+How can we schedule a meeting that works for everyone?|We can choose a time that will suit everyone.|Мы можем выбрать время, которое подойдёт всем.
+Do the course hours work for someone who starts work at noon?|I think the early class will suit her schedule.|Думаю, раннее занятие подойдёт под её график.
+What sort of part-time job are you looking for?|I'd like a job that will suit my schedule.|Я хотел бы найти работу, которая подойдёт мне по графику.
+Does the color of the new uniform look good on him?|The dark green color does suit him very well.|Тёмно-зелёный цвет ему действительно очень идёт.
+How can we plan a trip for both families?|We need a date that will suit both families.|Нам нужна дата, которая подойдёт обеим семьям.
+Would the evening tour work for the students with lab classes?|The evening tour should suit students with afternoon labs.|Вечерняя экскурсия должна подойти студентам с дневными лабораторными.
+Who will be comfortable with this faster course?|The faster course will suit students with some experience.|Более быстрый курс подойдёт студентам с некоторым опытом.
+Do you think a standing desk is right for this office?|A standing desk might suit our smaller office better.|Стол для работы стоя, возможно, лучше подойдёт нашему небольшому офису.
+What makes this workshop a good option for Alex?|The short workshop could suit her busy work schedule.|Короткий семинар мог бы подойти ей с её плотным графиком работы.
+Is the latest plan a good fit for the company?|The latest plan does suit our needs this year.|Последний вариант действительно подходит нам в этом году.
+
+# B2|embedded_questions,word_order|does|Use statement order inside an embedded question. Put the subject before its verb after the question word.|Во встроенном вопросе используется порядок слов утверждения. После вопросительного слова сначала идёт подлежащее, затем сказуемое.|Do not move does in front of the subject inside the embedded question.|Во встроенном вопросе не переносите does перед подлежащим.
+Can I pay for the workshop when I arrive?|I don't know how the workshop accepts late payments.|Я не знаю, как на семинаре принимают оплату после срока.
+What time does the guest lecture start today?|Can you tell me when the guest lecture starts?|Не могли бы вы сказать, когда начинается гостевая лекция?
+Where can we get replacement cards before class?|Do you know where the office keeps spare cards?|Вы знаете, где в офисе хранят запасные карты?
+Who should I contact to ask about my payment?|I can show you who handles payments for this course.|Я могу показать вам, кто занимается платежами по этому курсу.
+Why is the waiting room closed this morning?|I don't know why the waiting room is closed.|Я не знаю, почему зал ожидания закрыт.
+How much is the evening course per month?|Could you confirm what the evening course costs monthly?|Не могли бы вы подтвердить, сколько стоят вечерние занятия в месяц?
+Does anyone remember where the supervisor lives?|I remember where our supervisor lives during the week.|Я помню, где наш руководитель живёт в будни.
+Why are there fewer seats in the reading room?|Please explain why the reading room has fewer seats.|Пожалуйста, объясните, почему в читальном зале стало меньше мест.
+Which department issues replacement keys for the classrooms?|I need to find out which department issues replacement keys.|Мне нужно выяснить, какой отдел выдаёт запасные ключи.
+Where does Jon put the clean trays after lunch?|I can tell you where Jon puts the clean trays.|Я могу сказать вам, куда Джон ставит чистые подносы.
+
+# B2|whether_if,embedded_questions|that|Whether and if introduce an embedded yes-or-no question. Inside it, use subject–verb order.|Whether и if вводят встроенный общий вопрос. После них ставьте подлежащее перед сказуемым.|That introduces a statement. It does not express the open yes-or-no question intended here.|That вводит утверждение, а здесь требуется открытый вопрос с ответом да или нет.
+Can the interns use the equipment without a supervisor?|Please find out whether the interns need a supervisor.|Пожалуйста, выясните, нужен ли стажёрам руководитель.
+Is the library open after the game ends tonight?|Can you check if the library stays open late?|Можешь проверить, работает ли библиотека допоздна?
+Will they accept a paper copy of the form?|I need to ask whether they accept a paper copy.|Мне нужно спросить, принимают ли они печатную копию.
+Are the two projects still sharing the same workspace?|I'm not sure if both projects share the workspace.|Я не уверен, пользуются ли оба проекта одним рабочим пространством.
+Does the residence hall have storage for suitcases?|Could you find out whether the residence has storage?|Не могли бы вы выяснить, есть ли в общежитии место для хранения вещей?
+Can we bring guests to the graduation dinner?|I wonder if we can bring guests to dinner.|Интересно, можем ли мы привести гостей на ужин.
+Would it be a problem if we used the earlier bus?|Please ask whether our passes work on earlier buses.|Пожалуйста, спросите, действуют ли наши проездные на более ранние автобусы.
+Is the talk going ahead despite the weather?|We still need to check if the talk is on.|Нам ещё нужно проверить, состоится ли выступление.
+Will the coordinator move the start time or keep it?|Can you ask whether the coordinator will change the schedule?|Можете спросить, изменит ли координатор расписание?
+Does the department accept digital receipts or require originals?|I wonder whether the department accepts digital receipts now.|Интересно, принимает ли отдел теперь электронные чеки.
+
+# B2|relative_clauses|who|Use that or which to refer back to the thing being described. Place the relative clause next to that noun.|Используйте that или which со значением «который» для предмета. Ставьте придаточное рядом с существительным, которое оно описывает.|Who refers to people. The antecedent in this reply is a thing.|Who относится к людям. В этом ответе придаточное описывает предмет.
+Which folder should I open for the course readings?|Open the folder that contains the new reading list.|Откройте папку, в которой находится новый список литературы.
+Which monitor should we choose for the editing desk?|We need a monitor that displays colors more accurately.|Нам нужен монитор, который точнее отображает цвета.
+What was wrong with the article you reviewed?|The article that I reviewed ignores the main findings.|В статье, которую я рецензировал, не учитываются основные выводы.
+Is there anything I can eat without heating it?|The cafeteria sells a wrap that comes with salad.|В столовой продают ролл, к которому подают салат.
+Which bus do we need for the nature reserve?|We need the bus that stops at the reserve.|Нам нужен автобус, который останавливается у заповедника.
+Which poster won first place at the fair?|The poster that showed the river won first place.|Первое место занял плакат, на котором была изображена река.
+What equipment made the most noise during the presentation?|The fan that cools the projector made the noise.|Шум издавал вентилятор, который охлаждает проектор.
+Have you found the keys you lost yesterday?|I found the keys that open the practice studio.|Я нашёл ключи, которые открывают репетиционную студию.
+What made the latest newsletter more helpful?|The map that came with the newsletter was useful.|Полезной оказалась карта, которая прилагалась к рассылке.
+Which films should students watch for the history project?|They should watch films that cover the early period.|Им нужно посмотреть фильмы, которые охватывают ранний период.
+
+# B2|indirect_speech,that_clauses|is|Use said followed by a statement. A past reporting verb can backshift the embedded verb when retelling a past event.|После said поставьте придаточное с порядком слов утверждения. При пересказе прошлого события обычно употребляется согласование времён.|Is is present tense. Use the matching past form in the past-time context here.|Is — настоящее время. В данном контексте нужен соответствующий глагол прошедшего времени.
+What did the organizer say about the hall at yesterday's event?|She said the hall was full before noon yesterday.|Она сказала, что вчера зал заполнился ещё до полудня.
+What did Sam tell you about last week's food delivery?|Sam said that the delivery was late last week.|Сэм сказал, что на прошлой неделе доставка опоздала.
+What did your teammate tell you about the plan that got canceled?|My teammate said the old plan was too complicated.|Мой товарищ по команде сказал, что старый план был слишком сложным.
+What did the driver say when the road was closed?|The driver said that the road was closed for repairs.|Водитель сказал, что дорога была закрыта на ремонт.
+Why did the manager say that yesterday's briefing ended early?|She said there was another meeting in the room.|Она сказала, что в комнате было запланировано другое собрание.
+What did I miss about last month's draft?|They said the original draft was missing several sections.|Они сказали, что в первоначальном черновике не хватало нескольких разделов.
+What did Jo say about the equipment that we returned?|Jo said the equipment was damaged when it arrived.|Джо сказал, что оборудование уже было повреждено при доставке.
+What did the inspector say when the tour ended?|He said the emergency exit was clear during inspection.|Он сказал, что во время проверки аварийный выход был свободен.
+What exactly did the professor say about that canceled seminar?|She said the seminar was canceled because nobody registered.|Она сказала, что семинар отменили, потому что никто не зарегистрировался.
+Why did your coworker return the old desk?|He said that the old desk was too narrow.|Он сказал, что старый стол был слишком узким.
+
+# B2|past_perfect|has|Use had plus a past participle for an action that took place before another point in the past.|Используйте had и причастие прошедшего времени для действия, которое произошло до другого момента в прошлом.|Has plus a past participle links to the present. Here the reference point is in the past.|Has с причастием связывает действие с настоящим, а здесь точка отсчёта в прошлом.
+What had the technician prepared by the time the team arrived?|The technician had checked the cables before the team arrived.|Техник проверил кабели до прихода команды.
+Why was the paperwork already waiting when Nina got there?|The assistant had printed the paperwork before Nina arrived.|Ассистент распечатал документы до прихода Нины.
+Had the parcel been picked up when you rang reception?|The courier had collected the parcel before I called.|Курьер забрал посылку до того, как я позвонил.
+What had your roommates done by the time the landlord visited?|They had cleaned the kitchen before the landlord arrived.|Они убрали кухню до прихода арендодателя.
+What had Jon done before you asked him about a car?|Jon had booked a car before I asked him.|Джон забронировал машину до того, как я его спросил.
+Why couldn't the professor give Lea a seat in that class?|The department had filled the class before Lea applied.|Кафедра набрала группу до того, как Лея подала заявку.
+What had your team done by the time the app crashed?|We had saved our work before the app crashed.|Мы сохранили свою работу до сбоя приложения.
+Why weren't the keys at reception when you arrived?|The manager had moved the keys before I arrived.|Управляющий переложил ключи до моего прихода.
+Why didn't anyone need to pack after lunch yesterday?|We had packed all the boxes before lunch started.|Мы упаковали все коробки ещё до обеда.
+Why were you locked out after your evening lab?|The caretaker had locked the building before my lab ended.|Смотритель запер здание до конца моей лабораторной работы.
+
+# B2|passive|be|Use the correct form of be plus a past participle when the subject receives the action.|Используйте подходящую форму be и причастие прошедшего времени, если действие направлено на подлежащее.|The bare form be does not make a finite passive verb by itself.|Начальная форма be сама по себе не образует личную форму страдательного залога.
+Was the lab equipment inspected before anyone used it?|The lab equipment was checked before the students arrived.|Лабораторное оборудование проверили до прихода студентов.
+How are final reports reviewed in your program?|The final reports are reviewed by two different instructors.|Итоговые отчёты проверяют два разных преподавателя.
+When were the new signs outside the library put up?|The new signs were installed during the spring break.|Новые таблички установили во время весенних каникул.
+How are samples tracked in your research group?|Each sample is labeled with a unique tracking number.|На каждый образец наносят уникальный номер для отслеживания.
+How did the final poster reach the print shop?|The poster was sent to the shop by email.|Плакат отправили в типографию по электронной почте.
+Do they keep paper records in the main office?|The paper records are kept in a locked cabinet.|Бумажные документы хранятся в запертом шкафу.
+Who donated the computers in the student lounge?|The computers were donated by a group of graduates.|Компьютеры подарила группа выпускников.
+Why can't we use the study room right now?|The study room is reserved for a math class.|Учебная комната забронирована для занятия по математике.
+Where do you store equipment after the tour?|The equipment is stored next to the service entrance.|Оборудование хранят рядом со служебным входом.
+What happened to the broken stools in the lab?|The broken stools were removed from the lab yesterday.|Сломанные табуреты вчера убрали из лаборатории.
+
+# B2|clefts,that_clauses|who|In a what-cleft, the what-clause names the thing under discussion. The clause after is gives the focus.|В выделительной конструкции придаточное с what называет то, о чём идёт речь. После is стоит смысловой акцент.|Who asks about or refers to a person. The subject here refers to a thing or situation.|Who относится к людям. Здесь подлежащее обозначает обстоятельство или вещь.
+Does anything about our volunteers make you happy?|What makes me happy is that the volunteers feel welcome.|Меня радует то, что волонтёры чувствуют себя желанными гостями.
+Why do you like having recordings of every lecture?|What helps me most is that I can review each lecture.|Больше всего мне помогает то, что я могу пересматривать каждую лекцию.
+What makes you happy about how the classes are scheduled?|What makes me happy is that the classes start later.|Меня радует то, что занятия начинаются позже.
+Why did you decide to recommend this particular course?|What I like most is that the course includes practical work.|Больше всего мне нравится, что курс включает практическую работу.
+Why do you seem pleased about the revised bus schedule?|What makes me happy is that the bus stops near campus.|Меня радует то, что автобус останавливается возле кампуса.
+What makes the smaller classroom special to you?|What I value most is that everyone can join the discussion.|Больше всего я ценю то, что каждый может участвовать в обсуждении.
+What's the best part of running this study group?|What makes me happy is that people help each other.|Меня радует то, что люди помогают друг другу.
+Why use the same meeting room every week?|What helps us most is that the room has reliable equipment.|Нам больше всего помогает то, что в комнате надёжное оборудование.
+Is there a specific feature that made you choose this office?|What I like most is that the windows face the park.|Больше всего мне нравится, что окна выходят на парк.
+Why do you like the new registration process so much?|What makes me happy is that I can register from home.|Меня радует то, что я могу зарегистрироваться из дома.
+
+# B2|clefts,word_order|when|Use What I need most as the subject. After is, give the thing that you need.|Используйте What I need most как подлежащее. После is назовите то, что вам нужно.|When refers to time. What introduces the thing you need.|When указывает на время. What вводит то, что вам нужно.
+What would help you study in the next hour?|What I need most is a quiet place to study.|Больше всего мне нужно тихое место для учёбы.
+What would make it easier for you to finish your poster?|What I need most is a larger table to work on.|Больше всего мне нужен стол побольше для работы.
+What would you like the mentor to do this week?|What I need most is clear feedback on my draft.|Больше всего мне нужны понятные замечания к моему черновику.
+What would make the new lecture notes more useful to you?|What I need most is an example with actual numbers.|Больше всего мне нужен пример с реальными числами.
+What would help you study on the train tomorrow?|What I need most is a copy of the notes.|Больше всего мне нужна копия конспекта.
+What's the biggest obstacle to joining our weekend event?|What I need most is a ride to the event.|Больше всего мне нужно, чтобы меня подвезли на мероприятие.
+What should we get ready before you talk to the director?|What I need most is a list of the changes.|Больше всего мне нужен список изменений.
+What help do you need to learn the route before Monday?|What I need most is a map of the area.|Больше всего мне нужна карта района.
+What could our office provide for the new filing system?|What I need most is a cabinet with more shelves.|Больше всего мне нужен шкаф с большим количеством полок.
+What do you need to go over before taking questions?|What I need most is time to review the report.|Больше всего мне нужно время, чтобы просмотреть отчёт.
+
+# B2|that_clauses|what|After believe that, write a full statement with its subject before the verb.|После believe that поставьте полное утверждение, в котором подлежащее идёт перед сказуемым.|What introduces a question or takes the place of a noun. This reply states a belief.|What вводит вопрос или заменяет существительное. Здесь передаётся мнение.
+Do you think the new schedule will work for most interns?|I believe that the new schedule will help most interns.|Я считаю, что новое расписание поможет большинству стажёров.
+Are the locker keys still available from the office?|I believe that the office still has the locker keys.|Полагаю, что ключи от шкафчиков всё ещё в офисе.
+Do you think our team can finish the project before Monday?|I believe that our team can finish the project early.|Я считаю, что наша команда может закончить проект досрочно.
+What do you think will make the workshop clearer?|I believe that more examples would make the workshop clearer.|Думаю, что дополнительные примеры сделали бы семинар понятнее.
+Do you think the lecture will attract enough students?|I believe that many students will attend the lecture.|Думаю, на лекцию придёт много студентов.
+What convinced the panel to reconsider the proposal?|They believe that the proposal could benefit several departments.|Они считают, что предложение может пойти на пользу нескольким отделам.
+Is the new crossing suitable for people on foot?|I believe that the crossing will improve safety for pedestrians.|Думаю, новый переход повысит безопасность пешеходов.
+Are students likely to support a longer lunch break?|I believe that students would welcome a longer lunch break.|Я считаю, что студенты были бы рады более долгому обеденному перерыву.
+Are the results strong enough to change the schedule?|I believe that the results support a change in schedule.|Я считаю, что результаты говорят в пользу изменения расписания.
+What did the coach think of yesterday's training?|She believes that yesterday's training helped the whole team.|Она считает, что вчерашняя тренировка помогла всей команде.
+
+# B2|gerunds_infinitives,objects|easy|Make it easier for someone to do something uses it ahead of the adjective and for ahead of the person.|В конструкции make it easier for someone to do something после make идёт it, после easier — for и тот, кому стало легче.|Easier expresses the improvement. Easy alone does not express a comparison.|Easier передаёт изменение к лучшему. Easy само по себе не выражает сравнение.
+How does a clearer sign help first-time visitors?|It makes it easier for visitors to find reception.|Она помогает посетителям легче найти стойку регистрации.
+Why did the hall add an electric ramp?|The ramp makes it easier for everyone to enter.|Пандус облегчает вход всем посетителям.
+How will the shared calendar improve tutoring bookings?|It will make it easier for students to book tutorials.|Он упростит студентам запись на консультации.
+Why did your team put barcodes on the boxes?|Barcodes make it easier for staff to identify the boxes.|Штрихкоды помогают сотрудникам легче распознавать коробки.
+How will the new lighting improve the evening classes?|It will make it easier for students to read.|С новым освещением студентам будет легче читать.
+What does adding headings do for your readers?|Headings make it easier for readers to find key facts.|Заголовки помогают читателям легче находить ключевые сведения.
+How will the tutor's note help the technicians?|The note makes it easier for technicians to check repairs.|Записка помогает техникам легче проверять выполненный ремонт.
+How do the enlarged buttons improve the ticket machine?|They make it easier for customers to select tickets.|Они упрощают покупателям выбор билетов.
+Why does the study guide explain each step with a picture?|Pictures make it easier for beginners to follow the steps.|Иллюстрации помогают новичкам легче выполнять действия по порядку.
+How will the mobile pass help passengers board the train?|It will make it easier for passengers to board.|Благодаря ему пассажирам будет легче садиться на поезд.
+
+# B2|gerunds_infinitives|to|Some verbs, including avoid, consider, finish, and practice, take an -ing form as their object.|После некоторых глаголов, включая avoid, consider, finish и practice, дополнение выражается формой с -ing.|An infinitive with to does not fit after the main verb in this reply.|Инфинитив с to не подходит после основного глагола в этом ответе.
+What's one scheduling mistake we can prevent this term?|We should avoid scheduling two exams on the same day.|Нам следует избегать назначения двух экзаменов на один день.
+What's another way to share the report with the volunteers?|We could consider sending the report to each volunteer.|Можно рассмотреть вариант отправки отчёта каждому волонтёру.|send
+What can I do to feel more confident at the interview?|You can practice answering the interview questions out loud.|Можно потренироваться отвечать на вопросы собеседования вслух.
+When can we expect to have the survey results?|We'll finish checking the survey results by Friday afternoon.|Мы закончим проверять результаты опроса к пятнице после обеда.
+What would help me avoid problems with the old printer?|You should avoid printing long reports on that printer.|На этом принтере лучше не печатать длинные отчёты.
+How did you prepare for your presentation at noon?|I practiced speaking slowly in front of a mirror.|Я тренировался говорить медленно перед зеркалом.
+What did Maya suggest for the teams waiting outside?|She suggested moving the extra chairs into the hall.|Она предложила перенести лишние стулья в коридор.
+Are you done with the revised reading list yet?|I finished editing the reading list before the meeting.|Я закончил редактировать список литературы до собрания.
+What change did the homeowners consider for next winter?|They considered replacing the old doors before next winter.|Они рассматривали замену старых дверей до следующей зимы.
+What did the student keep doing to build confidence?|She kept asking short questions during the group discussion.|Во время группового обсуждения она продолжала задавать короткие вопросы.
+
+# B2|adverbs,word_order|ever|Use even before the part of a sentence it highlights. The context tells you which detail is surprising.|Ставьте even перед той частью предложения, которую хотите подчеркнуть. Контекст показывает, какая деталь неожиданна.|Even means «даже» in these replies. Ever is used for time or emphasis in different constructions.|Здесь even означает «даже». Ever связано со временем или служит усилителем в других конструкциях.
+Did beginners understand the safety instructions too?|Even the beginners understood the safety instructions without help.|Даже новички поняли инструкции по безопасности без помощи.
+Did they let outside volunteers come to the staff tour?|The staff tour was open even to outside volunteers.|Экскурсия для сотрудников была открыта даже для сторонних волонтёров.
+Do the residents have access to laundry on holidays?|The laundry room stays open even on public holidays.|Прачечная работает даже в праздничные дни.
+How durable is the equipment during the coldest weeks?|The equipment works outdoors even during the coldest weeks.|Оборудование работает на улице даже в самые холодные недели.
+Did any of the new students ask questions in class?|Even the quietest student asked a question in class.|Даже самый тихий студент задал вопрос на занятии.
+Does that thin jacket keep you warm in the rain?|This jacket keeps me warm even in heavy rain.|Эта куртка согревает меня даже в сильный дождь.
+Could visiting staff access the meeting without an account?|Even visiting staff joined the meeting without an account.|Даже приглашённые сотрудники подключились к встрече без аккаунта.
+Is it really possible to attend if I work late?|You can attend the workshop even after your shift ends.|Вы можете посетить семинар даже после окончания смены.
+Did the cafe change its opening hours during the renovation?|The cafe stayed open even while the kitchen was renovated.|Кафе работало даже во время ремонта кухни.
+Do I need a car to get to the hostel in bad weather?|The hostel is reachable on foot even in bad weather.|До хостела можно дойти пешком даже в плохую погоду.
+
+# B2|complex_sentences|despite|Although links a full clause to another statement and expresses a contrast.|Although присоединяет придаточное с подлежащим и сказуемым и выражает противопоставление.|Despite is followed by a noun or an -ing form. Although can be followed by a complete clause.|После despite ставят существительное или форму с -ing. После although может идти целое придаточное.
+Did you still wait for the technician after the office closed?|We waited for the technician although the office had closed.|Мы дождались техника, хотя офис уже закрылся.
+What surprised you about the team’s decision to continue?|The team continued working although it had already met its target.|Команда продолжила работу, хотя уже достигла цели.
+Why did you choose the later train despite its price?|We chose the later train although it cost more.|Мы выбрали более поздний поезд, хотя он стоил дороже.
+Was the outdoor event canceled when the weather changed?|The event continued outside although the wind picked up.|Мероприятие продолжилось на улице, хотя ветер усилился.
+Why are you attending the study group now?|I'm joining the study group although I've already passed the quiz.|Я присоединяюсь к учебной группе, хотя уже сдал тест.
+Did the longer workshop run as planned?|The workshop went ahead although several participants canceled late.|Семинар состоялся, хотя несколько участников отменили участие в последний момент.
+What happened when the printer ran out of paper?|We finished the handouts although the main printer failed.|Мы закончили готовить раздаточные материалы, хотя основной принтер вышел из строя.
+Is the study room still in use during the repairs?|Students use the room although its main lights are broken.|Студенты пользуются комнатой, хотя основное освещение сломано.
+Did the department keep the original dates after the feedback?|The department kept the dates although several students complained.|Кафедра сохранила даты, хотя несколько студентов пожаловались.
+Will the researchers publish the findings after losing some data?|The researchers will publish the findings although some records were lost.|Исследователи опубликуют результаты, хотя часть записей потеряна.
+
+# C1|adverbs,word_order|never|Only after a time phrase at the front triggers inversion in the main clause. Use did plus subject plus base verb.|Если предложение начинается с Only after и указания времени, в главной части нужна инверсия: did, подлежащее, начальная форма глагола.|Never changes the meaning. Here the speaker says the action happened only after a particular event.|Never меняет смысл. Здесь действие произошло только после конкретного события.
+When did you first understand where the extra fees came from?|Only after reviewing the invoices did I understand the fees.|Только после проверки счетов я понял, откуда взялись сборы.
+When did the team finally notice a problem with the readings?|Only after repeating the test did the team notice the error.|Только повторив эксперимент, команда заметила ошибку.
+When did you realize why the bus no longer stopped there?|Only after reading the notice did I understand the change.|Только прочитав объявление, я понял причину изменения.
+At what point did the tenant agree to reimburse the owner?|Only after seeing the photographs did the tenant agree to pay.|Только увидев фотографии, арендатор согласился заплатить.
+When did the department confirm that the timetable was wrong?|Only after checking the original records did the department confirm this.|Только проверив исходные записи, отдел подтвердил это.
+When did your colleague recognize the value of the old map?|Only after comparing the maps did my colleague appreciate its value.|Только сравнив карты, мой коллега оценил её ценность.
+When did the consultants understand the scale of the disruption?|Only after interviewing the staff did the consultants grasp the scale.|Только опросив сотрудников, консультанты поняли масштаб перебоев.
+Why did it take the committee so long to revisit the vote?|Only after receiving the petition did the committee revisit the vote.|Комитет вернулся к голосованию только после получения петиции.
+When did Noor decide to change the device settings?|Only after reading the manual did Noor change the settings.|Нур изменил настройки только после прочтения инструкции.
+What did it take for the library to revise its lending policy?|Only after surveying its users did the library revise its policy.|Библиотека пересмотрела правила выдачи книг только после опроса читателей.
+
+# C1|complex_sentences,past_perfect|has|Had plus a subject and past participle can begin a formal past counterfactual. The result uses would have plus a past participle.|В формальном условном предложении о прошлом возможен порядок had, подлежащее, причастие. В главной части ставьте would have и причастие.|Has does not open this past counterfactual construction.|Has не вводит такую конструкцию о нереальном прошлом.
+Could the team have prevented the overflow by inspecting the drain?|They would have prevented the overflow had they inspected the drain.|Если бы они проверили слив, то предотвратили бы перелив.
+Would you have made the train if the lecture had ended sooner?|I would have caught the train had the lecture ended sooner.|Если бы лекция закончилась раньше, я бы успел на поезд.
+Could you have saved room if you had used smaller boxes?|We would have saved space had we used smaller boxes.|Если бы мы взяли коробки поменьше, то сэкономили бы место.
+Would the lab have caught the defect by repeating the test?|The lab would have spotted the defect had it repeated the test.|Если бы лаборатория повторила проверку, она бы обнаружила дефект.
+Could they have noticed the duplicate bookings without that report?|They would have noticed the duplicates had they checked the calendar.|Если бы они сверились с календарём, они бы заметили повторные брони.
+Would you have visited the exhibition with more time?|I would have visited the exhibition had I stayed longer.|Если бы я остался подольше, то посетил бы выставку.
+Would you have purchased the insurance if you'd known about the storm?|I would have bought insurance had I known about the storm.|Если бы я знал о буре, то купил бы страховку.
+Would the guide have changed the route if warned about the closure?|The guide would have changed course had she received the warning.|Если бы экскурсовод получила предупреждение, она бы изменила маршрут.
+Would Lina have applied if she had known the deadline?|Lina would have applied earlier had she known the deadline.|Если бы Лина знала срок подачи заявок, она бы подала заявку раньше.
+Could we have kept the room if we had paid the deposit sooner?|We would have kept the room had we paid earlier.|Если бы мы заплатили раньше, комната бы осталась за нами.
+
+# C1|passive,gerunds_infinitives|having|Use a reporting passive such as is believed plus to have and a past participle for a reported event earlier than the report.|В конструкции is believed о более раннем событии используйте to have и причастие прошедшего времени.|Having cannot replace to have after this reporting passive.|В этом обороте после страдательного залога having не заменяет to have.
+What does the archive believe happened to the original chart?|The original chart is believed to have disappeared during a move.|Считается, что оригинал диаграммы пропал во время переезда.
+When do they think the conservation work began?|The conservation work is thought to have started last spring.|Предполагается, что реставрационные работы начались прошлой весной.
+Where do reporters think the equipment was shipped?|The equipment is believed to have been shipped to another campus.|Считается, что оборудование отправили в другой кампус.
+How long do the investigators think the leak went undetected?|The leak is thought to have continued for several weeks.|Предполагается, что утечка продолжалась несколько недель.
+When do local historians think the old bridge finally collapsed?|The bridge is believed to have collapsed during the winter floods.|Считается, что мост обрушился во время зимних паводков.
+How do researchers explain the change in animal numbers?|The animals are believed to have migrated during the drought.|Считается, что животные мигрировали во время засухи.
+Where do curators think the missing pages were found?|The missing pages are said to have surfaced in a warehouse.|Говорят, что пропавшие страницы обнаружили на складе.
+What do observers think happened to most of the shoreline markers?|Several markers are thought to have vanished during the storm.|Предполагается, что несколько меток исчезли во время шторма.
+Why is the office opening on a different site?|The previous site is said to have failed its safety inspection.|Говорят, что прежнее помещение не прошло проверку безопасности.
+Why are the dated figures absent from the latest report?|The figures are believed to have been removed during editing.|Считается, что устаревшие данные убрали при редактировании.
+
+# C1|comparisons,complex_sentences|more|Use the plus a comparative in each part to describe two quantities changing together.|Для описания двух взаимосвязанных изменений используйте the и сравнительную степень в каждой части конструкции.|Use the comparatives that state the direction of change given in the prompt.|Выбирайте сравнительные формы, которые передают указанное в вопросе направление изменения.
+Does being farther from the router make your connection worse?|The farther away you sit the weaker the signal becomes.|Чем дальше вы садитесь от роутера, тем слабее становится сигнал.
+If we start earlier can we finish faster?|The earlier we start the sooner we can finish.|Чем раньше мы начнём, тем скорее сможем закончить.
+How does shorter notice affect the size of the audience?|The shorter the notice the smaller the audience tends to be.|Чем меньше времени остаётся после объявления, тем меньше обычно аудитория.
+Why does practicing more often help during a busy week?|The more often you practice the easier the routine becomes.|Чем чаще вы практикуетесь, тем легче выполнять привычные действия.|easy
+What happens to the queues as the cafeteria gets busier?|The busier the cafeteria gets the longer the queues become.|Чем больше людей в столовой, тем длиннее очереди.
+Why do researchers pay extra attention to a very small sample?|The smaller the sample the wider the confidence interval usually is.|Чем меньше выборка, тем обычно шире доверительный интервал.
+What happens to comprehension when the lecturer slows down?|The slower she speaks the easier the material is to understand.|Чем медленнее она говорит, тем легче понять материал.
+How does waiting affect the price of a frequently booked train?|The longer you wait the higher the fare can get.|Чем дольше вы ждёте, тем выше может стать цена билета.
+What effect does a thicker window have on indoor noise?|The thicker the glass the quieter the room tends to be.|Чем толще стекло, тем тише обычно в помещении.
+Why did you measure that same distance several times?|The more measurements we take the more precise the estimate becomes.|Чем больше измерений мы выполняем, тем точнее становится оценка.|most
