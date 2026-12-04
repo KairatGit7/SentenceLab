@@ -11,6 +11,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
@@ -32,7 +33,6 @@ import org.sentencelab.LabViewModel
 import org.sentencelab.R
 import org.sentencelab.Ticket
 import org.sentencelab.domain.*
-import org.sentencelab.storage.Preferences
 
 @Composable
 fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progress: () -> Unit) {
@@ -51,8 +51,9 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
     val source = state.catalog.firstOrNull { it.id == draft.current.exerciseId } ?: return
     val item = source.item
     val puzzle = draft.current.puzzle
-    val evaluation = remember(item, puzzle.slots, puzzle.graded) {
-        if (puzzle.graded) SentenceEngine.evaluate(item, puzzle.slots) else null
+    val exam = draft.options.mode == Mode.EXAM
+    val evaluation = remember(item, puzzle.slots, puzzle.graded, exam) {
+        if (!exam && puzzle.graded) SentenceEngine.evaluate(item, puzzle.slots) else null
     }
     val correct = evaluation?.outcome == Outcome.CORRECT
     val haptic = LocalHapticFeedback.current
@@ -100,7 +101,7 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
                     }
                 }
             }
-            if (draft.options.mode != Mode.EXAM) {
+            if (!exam) {
                 val saved = source.id in state.bookmarks
                 val label = stringResource(if (saved) R.string.unbookmark else R.string.bookmark)
                 IconButton(onClick = { model.bookmark(source.id) }, modifier = Modifier.semantics {
@@ -122,14 +123,15 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
                         color = MaterialTheme.colorScheme.onSecondaryContainer)
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(stringResource(R.string.speaker_two), style = MaterialTheme.typography.labelLarge)
                     Text(stringResource(R.string.your_reply), style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.semantics { heading() })
-                    Text(pluralStringResource(R.plurals.filled, puzzle.slots.size, puzzle.filled, puzzle.slots.size),
+                    if (!exam) Text(pluralStringResource(R.plurals.filled, puzzle.slots.size, puzzle.filled, puzzle.slots.size),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 key(ticket) {
                     SentenceEditor(
-                        item, puzzle, evaluation,
+                        item, puzzle, evaluation, showHelp = !exam,
                         tapSlot = { at -> model.edit(ticket) { it.tapSlot(at) } },
                         tapToken = { token -> model.edit(ticket) { it.place(token) } },
                         dropToken = { token, at -> model.edit(ticket) { it.place(token, at) } },
@@ -152,16 +154,10 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
                         }
                     }
                 }
-                if (draft.options.instant && state.preferences.translation == "always" && evaluation == null &&
-                    item.sentencelab.translationRu.isNotBlank()) {
-                    ElevatedCard(Modifier.fillMaxWidth()) {
-                        Text(item.sentencelab.translationRu, Modifier.padding(14.dp))
-                    }
-                }
                 AnimatedVisibility(visible = evaluation != null) {
                     if (evaluation != null) {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Feedback(item, evaluation, state.preferences, Modifier.bringIntoViewRequester(feedbackAnchor))
+                            Feedback(item, evaluation, Modifier.bringIntoViewRequester(feedbackAnchor))
                             if (!correct) OutlinedButton(onClick = { model.retry(ticket) }, modifier = Modifier.fillMaxWidth()) {
                                 Text(stringResource(R.string.retry))
                             }
@@ -213,6 +209,7 @@ private fun SentenceEditor(
     item: Exercise,
     puzzle: Puzzle,
     result: Evaluation?,
+    showHelp: Boolean,
     tapSlot: (Int) -> Unit,
     tapToken: (Int) -> Unit,
     dropToken: (Int, Int) -> Unit,
@@ -252,7 +249,10 @@ private fun SentenceEditor(
     ) {
         for (part in remember(item.template) { SentenceEngine.parse(item.template) }) when (part) {
             is TemplatePart.Fixed -> if (part.text.isNotBlank()) {
-                Text(part.text.trim(), style = MaterialTheme.typography.titleMedium)
+                // Wrap fixed fragments at word boundaries, just as tiles wrap between blanks.
+                for (word in SentenceEngine.normalize(part.text).split(' ')) {
+                    Text(word, style = MaterialTheme.typography.titleMedium)
+                }
             }
             is TemplatePart.Blank -> {
                 val at = part.number - 1
@@ -310,7 +310,7 @@ private fun SentenceEditor(
         } else if (!puzzle.locked) {
             Text(stringResource(R.string.bank_empty), style = MaterialTheme.typography.bodyMedium)
         }
-        if (!puzzle.locked) Text(stringResource(R.string.bank_help), style = MaterialTheme.typography.bodySmall,
+        if (showHelp && !puzzle.locked) Text(stringResource(R.string.bank_help), style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
@@ -339,7 +339,7 @@ private fun WordTile(
 }
 
 @Composable
-fun Feedback(item: Exercise, evaluation: Evaluation, settings: Preferences, modifier: Modifier = Modifier) {
+fun Feedback(item: Exercise, evaluation: Evaluation, modifier: Modifier = Modifier) {
     val good = evaluation.outcome == Outcome.CORRECT
     val color = if (good) androidx.compose.ui.graphics.Color(0xFF176344) else MaterialTheme.colorScheme.error
     val successBackground = androidx.compose.ui.graphics.Color(0xFFD3EEDC)
@@ -355,17 +355,33 @@ fun Feedback(item: Exercise, evaluation: Evaluation, settings: Preferences, modi
                 modifier = Modifier.semantics { heading() })
         }
         val ink = if (good) androidx.compose.ui.graphics.Color(0xFF153525) else MaterialTheme.colorScheme.onErrorContainer
-        if (!good) Text(stringResource(R.string.your_sentence, evaluation.response), color = ink)
+        if (!good) {
+            Text(stringResource(R.string.your_answer), style = MaterialTheme.typography.labelLarge, color = ink)
+            Text(evaluation.response, color = ink)
+        }
+        Text(stringResource(R.string.correct_answer), style = MaterialTheme.typography.labelLarge, color = ink)
         Text(evaluation.correction, style = MaterialTheme.typography.titleMedium, color = ink)
-        val russian = settings.explanations == "ru" ||
-            (settings.explanations == "system" && android.content.res.Resources.getSystem().configuration.locales[0].language == "ru")
-        val explanation = if (russian) item.sentencelab.explanationRu.ifBlank { item.explanation }
-            else item.explanation.ifBlank { item.sentencelab.explanationRu }
-        if (explanation.isNotBlank()) Text(explanation, color = ink)
-        val distractors = if (russian) item.sentencelab.distractorsRu else item.sentencelab.distractorsEn
-        if (!good && distractors.isNotBlank()) Text(distractors, color = ink)
-        if (settings.translation != "never" && item.sentencelab.translationRu.isNotBlank()) {
-            Text(item.sentencelab.translationRu, style = MaterialTheme.typography.bodyMedium, color = ink)
+        if (item.explanation.isNotBlank()) Text(item.explanation, color = ink)
+        val teaching = item.sentencelab
+        val legacyNote = teaching.distractorsEn.takeIf { !good && it.isNotBlank() }
+        if (teaching.detail.isNotBlank() || teaching.examples.isNotEmpty() || evaluation.usedDistractorNotes.isNotEmpty() || legacyNote != null) {
+            var expanded by rememberSaveable(item.id, evaluation.response) { mutableStateOf(false) }
+            OutlinedButton(onClick = { expanded = !expanded }, modifier = Modifier.testTag("learnMore")) {
+                Text(stringResource(if (expanded) R.string.show_less else R.string.learn_more), color = ink)
+            }
+            AnimatedVisibility(expanded) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (teaching.detail.isNotBlank()) Text(teaching.detail, color = ink)
+                    evaluation.usedDistractorNotes.forEach { (token, note) ->
+                        Text(stringResource(R.string.distractor_note, token, note), color = ink)
+                    }
+                    if (legacyNote != null) Text(legacyNote, color = ink)
+                    if (teaching.examples.isNotEmpty()) {
+                        Text(stringResource(R.string.more_examples), style = MaterialTheme.typography.labelLarge, color = ink)
+                        teaching.examples.forEach { Text(stringResource(R.string.example_line, it), color = ink) }
+                    }
+                }
+            }
         }
     }
 }
@@ -398,7 +414,7 @@ private fun SessionResults(state: LabState, draft: SessionDraft, done: () -> Uni
         }
         items(entries.size) { index ->
             val (item, result) = entries[index]
-            Feedback(item, result, state.preferences)
+            Feedback(item, result)
         }
     }
 }

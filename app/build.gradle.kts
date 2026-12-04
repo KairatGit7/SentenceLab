@@ -16,6 +16,8 @@ android {
         versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+    androidResources { localeFilters += "en" }
+    sourceSets.getByName("androidTest").assets.directories.add(project(":storage").layout.projectDirectory.dir("schemas").asFile.path)
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

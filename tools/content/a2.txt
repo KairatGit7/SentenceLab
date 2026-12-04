@@ -1,0 +1,55 @@
+## topic | first speaker | movable chunks / {fixed text} | extra=reason
+# yes-no-be|direct_questions,present_simple,word_order|Put the form of be before the subject to ask a yes-or-no question.|Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.|Is the front gate open yet?~Are the blue chairs free?
+transit|The next bus is coming.|is / the back door / open / {on this} / bus / {?}|are=The subject the back door is singular.
+campus|We can set up in one of the study rooms.|are / the tables / in / that room / {already} / clean / {?}|is=Tables is plural and needs are.
+restaurants|There's a soup and a salad on the lunch menu.|is / the soup / served / with / bread / {?}
+music|I'm bringing a keyboard to practice.|is / there / room / {in the car} / for / your keyboard / {?}|are=Room means space here and takes is.
+shopping|The shop is having a sale.|are / those boots / still / {on sale} / in / my size / {?}|is=Those boots is plural.
+classes|I'm on my way to our first class.|is / our class / in / the same room / {as last week?}
+movies|There's a new movie at the theater downtown.|is / the movie / suitable / for / young children / {?}
+plans|We could have breakfast before the game.|are / you / free / before / the game / {?}|do=Free describes you, so the question needs be, not do.
+social|I'm inviting a few neighbors over.|is / your apartment / big enough / for / all of us / {?}
+
+# present-habits|agreement,present_simple|Name the subject first. In the simple present, a singular subject usually needs an ending like -s.|A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.|The cafe opens at seven on weekdays.~The trains stop here on Sundays.
+libraries|When can we pick up the reserved books?|{The library} / opens / at / eight / on weekdays / {.}|open=The library is one place, so use opens.
+campus|Where does the shuttle stop after lunch?|{It} / stops / by / the main gate / at noon / {.}|stop=Use stops after it in the present simple.
+shopping|Why do you bring a bag with you to that store?|{The store} / charges / a small fee / for / paper bags / {.}|charge=The store needs the singular form charges.
+sports|Where do the teams practice in winter?|the teams / use / the gym / next to / our school / {.}|uses=Teams is plural, so use does not take an -s.
+workplace|Who handles returns at your office?|Maya / handles / returns / at / the front desk / {.}|handle=Maya is one person, so handles agrees with her name.
+music|When does your band play at the cafe?|{Our band} / plays / there / {every Friday} / after / dinner / {.}|play=Here our band refers to one group, so use plays.
+transit|Why do you take the bus instead of driving?|{Parking} / costs / too much / near / my office / {.}|cost=Parking is a singular activity here, so use costs.
+personal|What do those kids do while their parents shop?|they / read / comic books / outside / the store / {.}|reads=Use read after they, not reads.
+technology|How do those lights turn on at night?|{The lights} / turn on / by themselves / {when} / it / gets dark / {.}
+
+# past-replies|past_simple,word_order|Put the subject before the past-tense verb, then add what happened and any necessary details.|Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.|He found his wallet under the seat.~I brought the tickets to class yesterday.
+travel|What did you do with the suitcase?|{I} / left / it / with / the hotel clerk / {.}|leave=Leave is the base form; left is the finished past action.
+assignments|Who found your missing draft?|{My partner} / found / it / under / a pile of papers / {.}|find=Found is the past form of find.
+shopping|How did you get those shelves home?|we / borrowed / a truck / from / our neighbor / {.}
+restaurants|Where did you put the receipt?|{I} / stuck / it / in / my coat pocket / {.}|stick=Stuck is the past form here.
+hobbies|Did you bring your camera on the walk?|I / brought / my camera / {but left it} / in / the car / {.}|bring=Use brought for a finished action without did.
+workplace|Who sent the notes from the meeting?|Avery / sent / them / to / the whole team / {.}|send=Sent is the past form of send.
+movies|How did you hear about that film?|{My cousin} / read / a review / in / the local paper / {.}
+personal|What happened to the extra cupcakes?|my neighbors / took / them / home / after lunch / {.}|take=Took is the past form of take.
+campus|Where's the umbrella I loaned you?|I / forgot / it / in / the lecture hall / {.}|forget=Forgot is the past form of forget.
+
+# articles-and-count|articles,objects|Use a or an before one countable thing when you are introducing it.|Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.|She ordered an iced tea with lunch.~I found a used bike online.
+restaurants|What did you get with your sandwich?|I / ordered / a / bowl of soup / {with it.}|an=Bowl begins with a consonant sound.
+travel|What did you bring back from your trip?|{I bought} / an / old map / at / a street market / {.}|a=Old begins with a vowel sound.
+technology|What do you need for that lamp?|I / need / an / extra battery / for / this lamp / {.}|a=Extra starts with a vowel sound.
+campus|What are you taking to the new student event?|{I'm bringing} / a / large box / of / name tags / {.}|an=Large starts with a consonant sound.
+shopping|What kind of bag did you find?|I / found / a / backpack / with / two pockets / {.}
+hobbies|What did Sam bring to the picnic?|Sam / brought / an / acoustic guitar / to / the picnic / {.}|a=Acoustic starts with a vowel sound.
+workplace|What did they give you at the front desk?|they / gave / me / a / visitor badge / {.}|an=Visitor starts with a consonant sound.
+personal|What did you write the directions on?|I / wrote them / on / an / index card / {.}|a=Index starts with a vowel sound.
+sports|What kind of bike does your brother have?|{He rides} / a / road bike / with / blue wheels / {.}
+
+# simple-modal|modals,direct_questions|Put the modal before the subject in a question. Use the base form of the next verb.|Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.|Can you close the window?~Should we bring our own towels?
+classes|I'm having trouble seeing the board.|can / I / move / to / the front row / {?}|to move=Can takes the base verb move without to.
+restaurants|We haven't decided what to order.|can / we / share / one of / these dishes / {?}
+plans|We're leaving for the beach early tomorrow.|should / I / bring / a towel / for you / {?}|bringing=After should, use bring, not bringing.
+music|I can't carry both speakers by myself.|can / I / help / you with / one of them / {?}|helps=Help must be in its base form after can.
+sports|The coach wants us there before seven.|can / we / meet / outside / the gym / {?}
+shopping|This sweater is a little too small.|can / I / try on / the next size / up / {?}|trying on=After can, use try on.
+technology|I left my charger at home.|can / I / borrow / your charger / {for } / a few minutes / {?}|borrows=Can needs the base form borrow.
+campus|The lecture hall is locked.|should / we / wait / {here or} / go / back / {?}
+social|I'm running a little late.|can / you / save / me / a seat / {?}|to save=Can does not take an infinitive with to.

@@ -1,15 +1,17 @@
 package org.sentencelab
 
+import android.content.Context
 import android.content.Intent
+import android.content.res.Configuration
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.LocaleList
 import androidx.activity.compose.setContent
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
-import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.rememberScrollState
@@ -22,7 +24,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.core.os.LocaleListCompat
 import androidx.lifecycle.compose.LifecycleStartEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation3.runtime.NavKey
@@ -30,6 +31,7 @@ import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
 import dagger.hilt.android.AndroidEntryPoint
+import java.util.Locale
 import kotlinx.serialization.Serializable
 import org.sentencelab.domain.Mode
 import org.sentencelab.domain.PracticeOptions
@@ -38,6 +40,13 @@ import org.sentencelab.ui.*
 @AndroidEntryPoint
 class MainActivity : AppCompatActivity() {
     private val model: LabViewModel by viewModels()
+
+    override fun attachBaseContext(newBase: Context) {
+        val english = Configuration(newBase.resources.configuration).apply {
+            setLocales(LocaleList(Locale.US))
+        }
+        super.attachBaseContext(newBase.createConfigurationContext(english))
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -53,12 +62,6 @@ class MainActivity : AppCompatActivity() {
             LaunchedEffect(dark) {
                 val bars = SystemBarStyle.auto(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT) { dark }
                 enableEdgeToEdge(statusBarStyle = bars, navigationBarStyle = bars)
-            }
-            LaunchedEffect(state.preferencesLoaded, state.preferences.language) {
-                if (!state.preferencesLoaded) return@LaunchedEffect
-                val tag = state.preferences.language
-                val desired = LocaleListCompat.forLanguageTags(if (tag == "system") "" else tag)
-                if (AppCompatDelegate.getApplicationLocales() != desired) AppCompatDelegate.setApplicationLocales(desired)
             }
             SentenceTheme(state.preferences) { LabNavigation(state, model) }
         }
@@ -101,6 +104,7 @@ private fun LabNavigation(state: LabState, model: LabViewModel) {
     val stack = rememberNavBackStack(Route.HOME)
     val route = stack.lastOrNull() as? Route ?: Route.HOME
     val rail = currentWindowAdaptiveInfoV2().windowSizeClass.isWidthAtLeastBreakpoint(600)
+    val catalogReady = state.ready && state.catalog.isNotEmpty()
     val navigate: (Route) -> Unit = { next ->
         if (next == Route.SESSION) {
             if (stack.lastOrNull() != next) stack.add(next)
@@ -129,7 +133,7 @@ private fun LabNavigation(state: LabState, model: LabViewModel) {
         modifier = Modifier.fillMaxSize(),
         contentWindowInsets = WindowInsets.safeDrawing,
         bottomBar = {
-            if (!rail && route != Route.SESSION && state.ready) {
+            if (!rail && route != Route.SESSION && catalogReady) {
                 NavigationBar {
                     destinations.forEach { destination ->
                         NavigationBarItem(
@@ -144,7 +148,7 @@ private fun LabNavigation(state: LabState, model: LabViewModel) {
             }
         },
     ) { padding ->
-        if (!state.ready || state.catalog.isEmpty()) {
+        if (!catalogReady) {
             Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
                 if (state.loadFailed) Button(onClick = model::initialize) { Text(stringResource(R.string.retry)) }
                 else CircularProgressIndicator()

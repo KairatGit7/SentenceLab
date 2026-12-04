@@ -1,37 +1,36 @@
 # Question schema
 
-Word packs use the original `toefl-2026.v1` JSON envelope. SentenceLab accepts a task drill, or a writing-only section that contains Build a Sentence tasks exclusively. A mixed or unsupported task produces an error with its JSON path. To bring exercises from a mixed upstream test, copy the Build a Sentence tasks into a task drill with a distinct pack ID.
+SentenceLab accepts the `toefl-2026.v1` JSON envelope from Free AI TOEFL Practice: a task drill or a writing-only section with Build a Sentence tasks. For a full or mixed test, extract its `build_a_sentence` tasks into a new task drill. Unsupported sections and task types produce validation errors with JSON paths.
 
 ```json
 {
   "meta": {
     "schema_version": "toefl-2026.v1",
-    "test_id": "campus-printing-1",
-    "title": "Campus printing",
+    "test_id": "campus-lab-1",
+    "title": "Lab hours",
     "scope": "task"
   },
   "writing": {
     "tasks": [{
-      "id": "printing",
+      "id": "lab-hours",
       "type": "build_a_sentence",
-      "instructions": "Complete the reply.",
+      "instructions": "Arrange the words and phrases to complete the reply.",
       "items": [{
         "id": "q1",
-        "prompt": "Do I still have to print the sign?",
-        "template": "We [[1]] [[2]] [[3]] [[4]] [[5]].",
-        "bank": ["printed", "sign", "yet", "already", "the", "have"],
-        "answers": [5, 3, 0, 4, 1],
-        "correct_sentence": "We have already printed the sign.",
-        "explanation": "Put already between have and the past participle.",
+        "prompt": "The building is open on Saturdays now.",
+        "template": "Could [[1]] [[2]] whether [[3]] [[4]] on Saturdays?",
+        "bank": ["is open", "you", "the computer lab", "are open", "tell me"],
+        "answers": [1, 4, 2, 0],
+        "correct_sentence": "Could you tell me whether the computer lab is open on Saturdays?",
+        "explanation": "After whether, put the computer lab before is open. Only the outer question starts with could you.",
         "sentencelab": {
+          "format": "MIXED",
           "level": "B1",
-          "tags": ["present_perfect", "adverbs"],
-          "translation_ru": "Мы уже распечатали объявление.",
-          "explanation_ru": "Already можно поставить между have и причастием printed.",
-          "alternatives": [{
-            "answers": [3, 5, 0, 4, 1],
-            "correct_sentence": "We already have printed the sign."
-          }]
+          "tags": ["embedded_questions", "whether_if"],
+          "topic": "campus",
+          "detail": "A question inside a sentence keeps statement order. Say whether the lab is open, not whether is the lab open.",
+          "examples": ["Can you tell me whether the shuttle is running?"],
+          "distractor_notes": {"are open": "The computer lab is one place, so use is open."}
         }
       }]
     }]
@@ -39,18 +38,23 @@ Word packs use the original `toefl-2026.v1` JSON envelope. SentenceLab accepts a
 }
 ```
 
-- Use `[[1]]` through `[[n]]` in order. In word mode use at least four blanks and at most one printed hint word. Each bank entry is a single bare word. Put final punctuation in the template.
-- The bank has one entry per blank plus one or two distractors. `answers` is a list of distinct zero-based bank indices. Use separate indices for repeated words. All answer keys must reconstruct their stated sentences, ignoring spacing and case during pack validation.
-- `prompt_speaker` and `explanation` are optional upstream fields. SentenceLab displays English or Russian explanations when available. It displays translations only when the learner allows them.
-- `total_seconds` in a writing task sets its shared timer. The upstream fallback is 39 seconds per item. A generic ten-question exam assembled from the library defaults to 390 seconds. A ten-question exam selected from a single imported task uses that task's timing.
-- Pack IDs are unique in the library. Task IDs are unique within the pack. Item IDs are unique within a task. SentenceLab additionally compares normalized prompts and correct replies to detect repeated content across packs.
-- Android metadata lives in the optional `sentencelab` object. `level` accepts A2, B1, B2, or C1. `tags` holds taxonomy IDs used for filtering. `translation_ru`, `explanation_ru`, `distractors_en`, and `distractors_ru` are optional. `alternatives` lists extra, explicitly authored answer keys. The original upstream grader recognizes the canonical `answers` field.
-- `format: "PHRASES"` is a SentenceLab extension for multi-word tokens. Phrase exercises go to Phrase Practice and have no upstream word-mode compatibility.
+## Authoring rules
 
-The bundled packs are generated from `tools/question_bank.txt`. A heading defines the shared grammar pattern, bilingual feedback, and a default distractor. Each row specifies a conversation prompt, reply, Russian translation, and optional distractor override or accepted alternatives. Run `python3 tools/build_question_bank.py` or `py tools/build_question_bank.py` to regenerate the JSON, then run `:domain:test`. The generator checks lengths and token structure. The JVM suite checks the full grammar taxonomy, all key reconstructions, all distractor counts, complete metadata, and exercise uniqueness.
+- For contemporary TOEFL iBT–style items, set `sentencelab.format` to `MIXED`. Aim for **4–7** blanks. The validator accepts 2–30. Each blank holds one choice: a single word or a short phrase. Fixed words can occur anywhere; use consecutive `[[1]]`, `[[2]]`, etc. Add spaces at word boundaries and put punctuation in `template`, ending with a period or question mark. Keep choices unpunctuated apart from word-internal marks such as apostrophes and hyphens.
+- Supply one choice per blank plus zero, one, or two distractors. Prefer zero or one. Shuffle choices and supply distinct zero-based indices in `answers`. Repeated words have separate indices; scoring treats identical labels interchangeably. SentenceLab capitalizes the opening character when rendering, but checks capitalization elsewhere in `MIXED` keys. Keys must reconstruct `correct_sentence`, including punctuation.
+- Use natural English in both turns, explanations, and all other displayed text. Optional `prompt_speaker` labels the first speaker. `explanation` is the short rule and rationale. `sentencelab.detail` and up to two `examples` supply the expanded lesson. Use `distractor_notes` to associate an unused choice with its reason; use the exact label from the bank.
+- `level` is the internal A2–C1 band. `topic` is a situation slug such as `transit` or `workplace`; `tags` are grammar taxonomy IDs. Explicit `alternatives` have their own `answers` and `correct_sentence`. The grader accepts only validated keys.
+- When absent, `format` defaults to legacy `WORDS`, which retains upstream single-word rules. Old SentenceLab `PHRASES` items also remain importable. The upstream application does not accept the new mixed-format rules. Legacy translation and non-English explanation metadata is ignored and not written on export.
+- Pack IDs are unique in the library. Task IDs are unique within a pack, and item IDs are unique within a task. `total_seconds`, if supplied, sets the shared timer for a ten-item session from one task. The default SentenceLab exam timer is 390 seconds.
 
-## Backup and progress formats
+## Bundled bank
 
-A `sentencelab.backup.v1` document contains imported packs, attempt records, session drafts, bookmarks, and due review records. The bundled packs are available from the installed app. Restore merges rows in one database transaction and preserves existing settings, progress, and active session. It rejects conflicting pack definitions and dangling exercise references. Version 1 accepts UTF-8 JSON up to 8 MiB through the Android file picker.
+`tools/content/{a2,b1,b2,c1}.txt` contains the authored dialogue and grammar notes. A heading defines a teaching pattern. Each row supplies a topic, first speaker, and `/`-separated pieces of the second speaker's reply. `{Braces}` mark fixed text. Optional fields list extra choices with individual reasons and explicit alternate orders.
 
-A `sentencelab.progress.v1` document contains attempts and sessions, including dates, response time, first-attempt or retry round, response text, and binary score. This export is intended for inspection. Use a backup for restore.
+Run `python3 tools/build_question_bank.py` to regenerate the JSON, `python3 tools/build_question_bank.py --check` to check exact reproducibility, and `./gradlew :domain:test` to validate every item with the app's parser and scoring engine. `--counts A2 B1 B2 C1` changes the authoring quota check. See [CONTENT_QUALITY_REPORT.md](CONTENT_QUALITY_REPORT.md) for the separate linguistic review.
+
+## Backups and progress
+
+- `sentencelab.backup.v2` contains imported packs, attempts, sessions, bookmarks, reviews, and archived built-in packs needed to resolve legacy exercise IDs. Current built-in packs are supplied by the app. Restore merges in one transaction and does not overwrite conflicting packs or an active session.
+- Version 1 backups remain readable. They did not embed the then-current built-in packs. When restoring such a backup on a fresh installation, attempts and review records are retained, but a draft referencing an unavailable old item cannot be resumed.
+- `sentencelab.progress.v1` is an inspection export of attempts and sessions. Use a backup for restore. Import and restore accept UTF-8 JSON files up to 8 MiB.

@@ -1,6 +1,7 @@
 package org.sentencelab.storage
 
 import android.content.Context
+import androidx.datastore.core.DataMigration
 import androidx.datastore.preferences.core.*
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.catch
@@ -8,13 +9,20 @@ import kotlinx.coroutines.flow.map
 import java.io.IOException
 import androidx.datastore.preferences.core.Preferences as PreferenceValues
 
-private val Context.labPreferences by preferencesDataStore("sentencelab")
+private val obsoleteKeys = listOf("language", "explanations", "translation").map(::stringPreferencesKey)
+
+private val Context.labPreferences by preferencesDataStore("sentencelab", produceMigrations = {
+    listOf(object : DataMigration<PreferenceValues> {
+        override suspend fun shouldMigrate(currentData: PreferenceValues) = obsoleteKeys.any { it in currentData }
+        override suspend fun migrate(currentData: PreferenceValues) = currentData.toMutablePreferences().apply {
+            obsoleteKeys.forEach { remove(it) }
+        }.toPreferences()
+        override suspend fun cleanUp() = Unit
+    })
+})
 
 data class Preferences(
     val theme: String = "system",
-    val language: String = "system",
-    val explanations: String = "system",
-    val translation: String = "after",
     val dynamic: Boolean = true,
     val haptic: Boolean = true,
     val advance: Boolean = false,
@@ -30,9 +38,6 @@ class PreferenceStore(context: Context) {
     private fun read(values: PreferenceValues) = with(values) {
         Preferences(
             theme = this[stringPreferencesKey("theme")] ?: "system",
-            language = this[stringPreferencesKey("language")] ?: "system",
-            explanations = this[stringPreferencesKey("explanations")] ?: "system",
-            translation = this[stringPreferencesKey("translation")] ?: "after",
             dynamic = this[booleanPreferencesKey("dynamic")] ?: true,
             haptic = this[booleanPreferencesKey("haptic")] ?: true,
             advance = this[booleanPreferencesKey("advance")] ?: false,
@@ -44,9 +49,6 @@ class PreferenceStore(context: Context) {
         store.edit {
             val settings = change(read(it))
             it[stringPreferencesKey("theme")] = settings.theme
-            it[stringPreferencesKey("language")] = settings.language
-            it[stringPreferencesKey("explanations")] = settings.explanations
-            it[stringPreferencesKey("translation")] = settings.translation
             it[booleanPreferencesKey("dynamic")] = settings.dynamic
             it[booleanPreferencesKey("haptic")] = settings.haptic
             it[booleanPreferencesKey("advance")] = settings.advance

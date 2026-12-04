@@ -6,6 +6,7 @@ data class Evaluation(
     val response: String,
     val correction: String,
     val mismatches: Set<Int>,
+    val usedDistractorNotes: Map<String, String> = emptyMap(),
 ) {
     val points get() = if (outcome == Outcome.CORRECT) 1 else 0
 }
@@ -19,10 +20,11 @@ sealed interface TemplatePart {
 object SentenceEngine {
     private val slot = Regex("""\[\[(\d+)]]""")
     private val whitespace = Regex("""\s+""")
-    private const val WORD = "[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*"
+    private const val WORD = "[\\p{sc=Latin}0-9]+(?:['’\\-][\\p{sc=Latin}0-9]+)*"
     private val word = Regex(WORD)
     private val phrase = Regex("$WORD(?: $WORD)*")
     private val interiorPunctuation = Regex("""[,;:!?.—–"“”()\[\]]""")
+    private val joinedBlank = Regex("""[\p{L}\p{N}]\[\[|]](?:\[\[|[\p{L}\p{N}])""")
 
     fun parse(template: String): List<TemplatePart> = buildList {
         var cursor = 0
@@ -49,6 +51,11 @@ object SentenceEngine {
 
     fun tokenLabel(item: Exercise, token: Int, position: Int? = null): String {
         val label = item.bank[token]
+        if (item.sentencelab.format == Format.MIXED) {
+            return if (position == 0 && item.template.trimStart().startsWith("[[")) {
+                label.replaceFirstChar { it.titlecase() }
+            } else label
+        }
         val firstWord = label.substringBefore(' ')
         val ownsCapital = firstWord == "I" || firstWord.startsWith("I'") || firstWord.startsWith("I’") ||
             (firstWord.length > 1 && firstWord.any { it.isLetter() } && firstWord == firstWord.uppercase()) ||
@@ -80,6 +87,9 @@ object SentenceEngine {
             render(item.template, List(count(item)) { i -> placed.getOrNull(i)?.takeIf { it in item.bank.indices }?.let { tokenLabel(item, it, i) } }),
             closest.sentence,
             mismatches,
+            if (outcome == Outcome.INCORRECT) {
+                item.sentencelab.distractorNotes.filterKeys { it in words }
+            } else emptyMap(),
         )
     }
 
@@ -87,20 +97,44 @@ object SentenceEngine {
         fun issue(field: String, reason: String) = add(Issue("$path.$field", reason))
         if (item.id.isBlank() || item.id.length > 160) issue("id", "Use a nonempty ID of at most 160 characters.")
         if (item.prompt.isBlank()) issue("prompt", "A conversation prompt is required.")
+        val education = item.sentencelab
+        for ((field, text) in mapOf(
+            "prompt" to item.prompt, "prompt_speaker" to item.speaker, "explanation" to item.explanation,
+            "sentencelab.detail" to education.detail, "sentencelab.examples" to education.examples.joinToString(" "),
+            "sentencelab.tags" to education.tags.joinToString(" "), "sentencelab.topic" to education.topic,
+            "sentencelab.distractors_en" to education.distractorsEn,
+            "sentencelab.distractor_notes" to education.distractorNotes.values.joinToString(" "),
+        )) if (hasNonLatinLetters(text)) issue(field, "Use English text.")
         val parts = parse(item.template)
         val slots = parts.filterIsInstance<TemplatePart.Blank>().map { it.number }
         val fixed = parts.filterIsInstance<TemplatePart.Fixed>().joinToString(" ") { it.text }
         if (fixed.any { it == '[' || it == ']' } || slots != (1..slots.size).toList()) {
             issue("template", "Use consecutive blanks [[1]], [[2]], and so on in order.")
         }
-        val wordMode = item.sentencelab.format == Format.WORDS
+        val wordMode = education.format == Format.WORDS
+        val mixed = education.format == Format.MIXED
         val minSlots = if (wordMode) 4 else 2
         if (slots.size !in minSlots..30) issue("template", "Use $minSlots to 30 blanks.")
         if (wordMode && word.findAll(fixed).count() > 1) issue("template", "Print at most one hint word.")
-        if (item.bank.size - slots.size !in 1..2) issue("bank", "Supply one token per blank plus one or two distractors.")
+        val minDistractors = if (mixed) 0 else 1
+        if (item.bank.size - slots.size !in minDistractors..2) {
+            issue("bank", "Supply one token per blank plus $minDistractors to 2 distractors.")
+        }
+        if (mixed && (joinedBlank.containsMatchIn(item.template) || item.template.trim().lastOrNull() !in listOf('.', '?'))) {
+            issue("template", "Separate word boundaries with spaces and end the template with a period or question mark.")
+        }
         item.bank.forEachIndexed { i, token ->
             if (token.length > 80 || !(if (wordMode) word else phrase).matches(token)) {
                 issue("bank[$i]", if (wordMode) "Expected a bare single word." else "Expected a word or phrase without punctuation.")
+            }
+        }
+        if (education.examples.size > 2 || education.examples.any(String::isBlank)) {
+            issue("sentencelab.examples", "Supply up to two complete, nonempty examples.")
+        }
+        val usedLabels = item.possibleTokens.mapNotNull(item.bank::getOrNull).map { it.lowercase() }.toSet()
+        for ((token, note) in education.distractorNotes) {
+            if (token !in item.bank || token.lowercase() in usedLabels || note.isBlank()) {
+                issue("sentencelab.distractor_notes", "Only give notes for unused bank entries.")
             }
         }
         item.keys.forEachIndexed { i, key ->
@@ -113,8 +147,8 @@ object SentenceEngine {
             key.answers.forEachIndexed { j, index ->
                 if (index !in item.bank.indices) issue(prefix + "answers[$j]", "Bank index is out of range.")
             }
-            if (key.sentence.isBlank() || (key.answers.all { it in item.bank.indices } &&
-                    !render(item.template, key.answers.map(item.bank::get)).equals(normalize(key.sentence), ignoreCase = true))) {
+            if (key.sentence.isBlank() || hasNonLatinLetters(key.sentence) || (key.answers.all { it in item.bank.indices } &&
+                    !render(item.template, key.answers.map(item.bank::get)).equals(normalize(key.sentence), ignoreCase = !mixed))) {
                 issue(prefix + "correct_sentence", "The template and answer indices must rebuild the exact sentence.")
             }
         }

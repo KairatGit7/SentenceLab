@@ -6,6 +6,36 @@ import kotlinx.serialization.Serializable
 @Serializable
 enum class Mode { QUICK, EXAM, GRAMMAR, REVIEW, CUSTOM, PHRASES }
 
+const val DEFAULT_EXAM_SECONDS = 390
+
+/** Internal simulation mix based on public samples. Input order breaks ties (normally randomized). */
+fun examOrder(pool: List<Exercise>): List<Int> {
+    data class Shape(val level: Level, val slots: Int, val question: Boolean, val spare: Boolean)
+    val plan = listOf(
+        Shape(Level.A2, 4, true, false), Shape(Level.B2, 7, true, false),
+        Shape(Level.B1, 6, false, true), Shape(Level.B2, 6, true, false),
+        Shape(Level.B1, 5, true, false), Shape(Level.B2, 7, false, true),
+        Shape(Level.A2, 5, false, true), Shape(Level.C1, 7, false, true),
+        Shape(Level.B1, 6, true, false), Shape(Level.B2, 6, false, true),
+    )
+    val available = pool.indices.toMutableList()
+    val seenGrammar = mutableMapOf<String?, Int>()
+    return plan.mapNotNull { target ->
+        val index = available.minByOrNull { i ->
+            val item = pool[i]
+            (if (item.sentencelab.level == target.level) 0 else 25) +
+                4 * kotlin.math.abs(item.answers.size - target.slots) +
+                (if (item.sentence.endsWith('?') == target.question) 0 else 5) +
+                (if ((item.bank.size > item.answers.size) == target.spare) 0 else 4) +
+                2 * seenGrammar.getOrDefault(item.sentencelab.tags.firstOrNull(), 0)
+        } ?: return@mapNotNull null
+        available.remove(index)
+        val tag = pool[index].sentencelab.tags.firstOrNull()
+        seenGrammar[tag] = seenGrammar.getOrDefault(tag, 0) + 1
+        index
+    }
+}
+
 @Serializable
 data class PracticeOptions(
     val mode: Mode = Mode.QUICK,

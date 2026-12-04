@@ -52,6 +52,9 @@ fun topicName(id: String): String {
         "clefts" -> R.string.topic_clefts
         "that_clauses" -> R.string.topic_that
         "whether_if" -> R.string.topic_whether
+        "direct_questions" -> R.string.topic_direct_questions
+        "noun_clauses" -> R.string.topic_noun_clauses
+        "conditionals" -> R.string.topic_conditionals
         else -> return id
     }
     return stringResource(resource)
@@ -66,7 +69,8 @@ fun HomeScreen(
 ) {
     val stats = remember(state.records, state.today) { calculateStatistics(state.records, state.today) }
     val overall = remember(state.records) { Totals(state.records.size, state.records.count { it.correct }) }
-    val due = state.reviews.count { it.due <= state.today.toString() }
+    val availableIds = remember(state.catalog) { state.catalog.mapTo(mutableSetOf()) { it.id } }
+    val due = state.reviews.count { it.exerciseId in availableIds && it.due <= state.today.toString() }
     val recommended = stats.topics.entries
         .filter { it.value.count >= 2 && it.value.correct < it.value.count }
         .sortedBy { it.value.percentage }.take(3).map { it.key }
@@ -93,7 +97,7 @@ fun HomeScreen(
                 Spacer(Modifier.width(10.dp))
                 LabIcon(Mark.ARROW, Modifier.size(18.dp))
             }
-            if (active) OutlinedButton(onClick = { start(PracticeOptions()) }, modifier = Modifier.fillMaxWidth()) {
+            if (active) OutlinedButton(onClick = { start(PracticeOptions()) }, modifier = Modifier.fillMaxWidth().testTag("quickStart")) {
                 Text(stringResource(R.string.quick_start))
             }
         }
@@ -154,9 +158,6 @@ fun ModeScreen(state: LabState, start: (PracticeOptions) -> Unit, resume: () -> 
         ModeCard(Mode.QUICK, R.string.quick_detail, Mark.PRACTICE) { start(PracticeOptions()) }
         ModeCard(Mode.EXAM, R.string.exam_detail, Mark.CLOCK) { start(PracticeOptions(mode = Mode.EXAM)) }
         ModeCard(Mode.REVIEW, R.string.review_detail, Mark.REVIEW) { start(PracticeOptions(mode = Mode.REVIEW)) }
-        if (state.catalog.any { it.item.sentencelab.format == Format.PHRASES }) {
-            ModeCard(Mode.PHRASES, R.string.phrase_detail, Mark.PRACTICE) { start(PracticeOptions(mode = Mode.PHRASES, length = 10)) }
-        }
         Section(stringResource(R.string.grammar))
         LabCard {
             Text(stringResource(R.string.grammar_detail))

@@ -1,0 +1,4846 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "toefl-b2-v2",
+    "title": "TOEFL iBT · B2",
+    "scope": "task",
+    "created": "2026-12-04"
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "indirect-choice",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "indirect-choice-01",
+            "prompt": "They might drop the early lab section.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "do",
+              "signed up",
+              "have",
+              "enough students",
+              "you",
+              "know",
+              "whether"
+            ],
+            "answers": [
+              0,
+              4,
+              5,
+              6,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "Do you know whether enough students have signed up?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "registration",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "indirect-choice-02",
+            "prompt": "They don't take bookings online.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "they still have",
+              "you",
+              "ask",
+              "if",
+              "could",
+              "a table outside"
+            ],
+            "answers": [
+              4,
+              1,
+              2,
+              3,
+              0,
+              5
+            ],
+            "correct_sentence": "Could you ask if they still have a table outside?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "restaurants",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "indirect-choice-03",
+            "prompt": "My passport expires in five months.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] for this trip.",
+            "bank": [
+              "I",
+              "need",
+              "problem",
+              "to check",
+              "a",
+              "whether",
+              "that's"
+            ],
+            "answers": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              4,
+              2
+            ],
+            "correct_sentence": "I need to check whether that's a problem for this trip.",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "travel",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "indirect-choice-04",
+            "prompt": "The schedule only shows weekday stops.",
+            "template": "Could you check [[1]] [[2]] [[3]] [[4]] on Sundays?",
+            "bank": [
+              "also stops",
+              "by the hospital",
+              "if",
+              "the bus"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "Could you check if the bus also stops by the hospital on Sundays?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "transit",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "indirect-choice-05",
+            "prompt": "The key card stopped working yesterday.",
+            "template": "Can you find out [[1]] [[2]] [[3]] [[4]] on the side door?",
+            "bank": [
+              "works",
+              "my card",
+              "still",
+              "whether",
+              "does my card"
+            ],
+            "answers": [
+              3,
+              1,
+              2,
+              0
+            ],
+            "correct_sentence": "Can you find out whether my card still works on the side door?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "workplace",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {
+                "does my card": "Use the ordinary subject–verb order after whether."
+              }
+            }
+          },
+          {
+            "id": "indirect-choice-06",
+            "prompt": "A table by the library might work for the club fair.",
+            "template": "I'm not sure [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "there",
+              "allowed",
+              "are we",
+              "to",
+              "we're",
+              "set up",
+              "whether"
+            ],
+            "answers": [
+              6,
+              4,
+              1,
+              3,
+              5,
+              0
+            ],
+            "correct_sentence": "I'm not sure whether we're allowed to set up there.",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "campus",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {
+                "are we": "This would be direct question order."
+              }
+            }
+          },
+          {
+            "id": "indirect-choice-07",
+            "prompt": "The label is missing from these jeans.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "are on sale",
+              "you",
+              "can",
+              "if",
+              "these jeans",
+              "check"
+            ],
+            "answers": [
+              2,
+              1,
+              5,
+              3,
+              4,
+              0
+            ],
+            "correct_sentence": "Can you check if these jeans are on sale?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "shopping",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "indirect-choice-08",
+            "prompt": "The film is almost three hours long.",
+            "template": "I wonder [[1]] [[2]] [[3]] [[4]] for this one.",
+            "bank": [
+              "has",
+              "an intermission",
+              "does the theater",
+              "if",
+              "the theater"
+            ],
+            "answers": [
+              3,
+              4,
+              0,
+              1
+            ],
+            "correct_sentence": "I wonder if the theater has an intermission for this one.",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "movies",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {
+                "does the theater": "The embedded question keeps the subject first."
+              }
+            }
+          },
+          {
+            "id": "indirect-choice-09",
+            "prompt": "The sound check starts at five.",
+            "template": "I asked [[1]] [[2]] [[3]] [[4]] before then.",
+            "bank": [
+              "would any equipment",
+              "whether",
+              "would be",
+              "available",
+              "any equipment"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "I asked whether any equipment would be available before then.",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "music",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {
+                "would any equipment": "That's direct-question order rather than embedded order."
+              }
+            }
+          },
+          {
+            "id": "indirect-choice-10",
+            "prompt": "We can book another room if this one is too noisy.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "the room next door",
+              "if",
+              "could",
+              "is free",
+              "see",
+              "is the room",
+              "you"
+            ],
+            "answers": [
+              2,
+              6,
+              4,
+              1,
+              0,
+              3
+            ],
+            "correct_sentence": "Could you see if the room next door is free?",
+            "explanation": "Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "whether_if",
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "study_groups",
+              "detail": "The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.",
+              "examples": [
+                "Could you check whether the seats are numbered?",
+                "I asked if the clinic was open."
+              ],
+              "distractor_notes": {
+                "is the room": "After if, put the room before is."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "embedded-infinitives",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "embedded-infinitives-01",
+            "prompt": "Have you picked your electives for next term?",
+            "template": "I haven't decided [[1]] [[2]] [[3]] [[4]] yet.",
+            "bank": [
+              "which",
+              "take",
+              "art class",
+              "to",
+              "taking"
+            ],
+            "answers": [
+              0,
+              2,
+              3,
+              1
+            ],
+            "correct_sentence": "I haven't decided which art class to take yet.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "registration",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {
+                "taking": "In this pattern, use to take after which art class."
+              }
+            }
+          },
+          {
+            "id": "embedded-infinitives-02",
+            "prompt": "Why haven't you shared the spreadsheet?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "sure",
+              "everyone access",
+              "how",
+              "give",
+              "wasn't",
+              "to",
+              "I"
+            ],
+            "answers": [
+              6,
+              4,
+              0,
+              2,
+              5,
+              3,
+              1
+            ],
+            "correct_sentence": "I wasn't sure how to give everyone access.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "technology",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-03",
+            "prompt": "Have you figured out the best route between buildings?",
+            "template": "I still need to work out [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "the street",
+              "where",
+              "to",
+              "cross"
+            ],
+            "answers": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "correct_sentence": "I still need to work out where to cross the street.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "campus",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-04",
+            "prompt": "Can you help me choose a backpack?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "which",
+              "I",
+              "to buy",
+              "buying",
+              "don't know",
+              "size"
+            ],
+            "answers": [
+              1,
+              4,
+              0,
+              5,
+              2
+            ],
+            "correct_sentence": "I don't know which size to buy.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "shopping",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {
+                "buying": "Use to buy after which size."
+              }
+            }
+          },
+          {
+            "id": "embedded-infinitives-05",
+            "prompt": "My report has three empty pages at the end.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "them",
+              "you",
+              "remove",
+              "could",
+              "to",
+              "how",
+              "show me"
+            ],
+            "answers": [
+              3,
+              1,
+              6,
+              5,
+              4,
+              2,
+              0
+            ],
+            "correct_sentence": "Could you show me how to remove them?",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "assignments",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-06",
+            "prompt": "Why did you miss the start of practice?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "gate",
+              "I",
+              "didn't know",
+              "which",
+              "to go through"
+            ],
+            "answers": [
+              1,
+              2,
+              3,
+              0,
+              4
+            ],
+            "correct_sentence": "I didn't know which gate to go through.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "sports",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-07",
+            "prompt": "They gave us two menus.",
+            "template": "I'm not sure [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "from",
+              "order",
+              "to",
+              "menu",
+              "ordering from",
+              "which"
+            ],
+            "answers": [
+              5,
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "I'm not sure which menu to order from.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "restaurants",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {
+                "ordering from": "Use to order from after which menu."
+              }
+            }
+          },
+          {
+            "id": "embedded-infinitives-08",
+            "prompt": "I want to join the sewing club.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "to",
+              "bring",
+              "do",
+              "you",
+              "to the first meeting",
+              "what",
+              "know"
+            ],
+            "answers": [
+              2,
+              3,
+              6,
+              5,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "Do you know what to bring to the first meeting?",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "hobbies",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-09",
+            "prompt": "Why are you calling the rental desk?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "where",
+              "to ask",
+              "to",
+              "I",
+              "the car",
+              "need",
+              "drop off"
+            ],
+            "answers": [
+              3,
+              5,
+              1,
+              0,
+              2,
+              6,
+              4
+            ],
+            "correct_sentence": "I need to ask where to drop off the car.",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "travel",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-infinitives-10",
+            "prompt": "I'm putting together the guest list.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "who",
+              "me",
+              "tell",
+              "you",
+              "invite",
+              "can",
+              "to",
+              "inviting"
+            ],
+            "answers": [
+              5,
+              3,
+              2,
+              1,
+              0,
+              6,
+              4
+            ],
+            "correct_sentence": "Can you tell me who to invite?",
+            "explanation": "A question word can be followed by to plus the base verb when someone is deciding what action to take.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "embedded_questions",
+                "gerunds_infinitives"
+              ],
+              "topic": "workplace",
+              "detail": "A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.",
+              "examples": [
+                "I can't decide which bus to take.",
+                "Can you show me where to park?"
+              ],
+              "distractor_notes": {
+                "inviting": "Use to invite after who; who is the person invited."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "relative-long-subject",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "relative-long-subject-01",
+            "prompt": "How did the new hires do in orientation?",
+            "template": "The interns [[1]] [[2]] [[3]] [[4]] [[5]] well prepared.",
+            "bank": [
+              "group activities",
+              "who",
+              "was",
+              "led",
+              "were",
+              "the"
+            ],
+            "answers": [
+              1,
+              3,
+              5,
+              0,
+              4
+            ],
+            "correct_sentence": "The interns who led the group activities were well prepared.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "internships",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "was": "The subject of the main clause is the interns."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-02",
+            "prompt": "Which entrance can I use after six?",
+            "template": "The door [[1]] [[2]] [[3]] [[4]] open late.",
+            "bank": [
+              "that",
+              "faces",
+              "the tennis courts",
+              "are",
+              "is"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "correct_sentence": "The door that faces the tennis courts is open late.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "campus",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "are": "The verb agrees with door, not courts."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-03",
+            "prompt": "Can we move the shelves with the reference books?",
+            "template": "The shelves [[1]] [[2]] [[3]] [[4]] [[5]] attached to the wall.",
+            "bank": [
+              "books",
+              "hold",
+              "is",
+              "are",
+              "those",
+              "that"
+            ],
+            "answers": [
+              5,
+              1,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "The shelves that hold those books are attached to the wall.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "libraries",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "is": "The shelves is plural."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-04",
+            "prompt": "How were the dishes you shared?",
+            "template": "The noodles [[1]] [[2]] [[3]] [[4]] excellent.",
+            "bank": [
+              "were",
+              "came",
+              "was",
+              "with the vegetables",
+              "that"
+            ],
+            "answers": [
+              4,
+              1,
+              3,
+              0
+            ],
+            "correct_sentence": "The noodles that came with the vegetables were excellent.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "restaurants",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "was": "The main subject is noodles."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-05",
+            "prompt": "Are any of our old uniforms still usable?",
+            "template": "The jerseys [[1]] [[2]] [[3]] [[4]] still in good shape.",
+            "bank": [
+              "are",
+              "we",
+              "during practice",
+              "is",
+              "wore"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              0
+            ],
+            "correct_sentence": "The jerseys we wore during practice are still in good shape.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "sports",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "is": "Jerseys is the plural subject of are."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-06",
+            "prompt": "What did you think of the ride to the lake?",
+            "template": "The ferry [[1]] [[2]] [[3]] [[4]] [[5]] surprisingly quiet.",
+            "bank": [
+              "across",
+              "that",
+              "visitors",
+              "is",
+              "takes"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "The ferry that takes visitors across is surprisingly quiet.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "travel",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "relative-long-subject-07",
+            "prompt": "Will that box fit in your car?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]] too wide.",
+            "bank": [
+              "is",
+              "dishes",
+              "contains",
+              "that",
+              "box",
+              "the",
+              "the",
+              "are"
+            ],
+            "answers": [
+              5,
+              4,
+              3,
+              2,
+              6,
+              1,
+              0
+            ],
+            "correct_sentence": "The box that contains the dishes is too wide.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "shopping",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "are": "The head of the subject is box, not dishes."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-08",
+            "prompt": "How did the sound equipment perform?",
+            "template": "The speakers [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] loud enough.",
+            "bank": [
+              "borrowed",
+              "we",
+              "were",
+              "the school",
+              "from",
+              "that"
+            ],
+            "answers": [
+              5,
+              1,
+              0,
+              4,
+              3,
+              2
+            ],
+            "correct_sentence": "The speakers that we borrowed from the school were loud enough.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "music",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "relative-long-subject-09",
+            "prompt": "Where did the visitors go?",
+            "template": "The group [[1]] [[2]] [[3]] [[4]] in the lobby now.",
+            "bank": [
+              "are",
+              "that",
+              "toured",
+              "the offices",
+              "is"
+            ],
+            "answers": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "correct_sentence": "The group that toured the offices is in the lobby now.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "workplace",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "are": "In American English this group is treated as one unit here."
+              }
+            }
+          },
+          {
+            "id": "relative-long-subject-10",
+            "prompt": "Why is the study group moving online?",
+            "template": "The room [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] being painted.",
+            "bank": [
+              "our",
+              "are",
+              "meetings",
+              "where",
+              "we",
+              "hold",
+              "is"
+            ],
+            "answers": [
+              3,
+              4,
+              5,
+              0,
+              2,
+              6
+            ],
+            "correct_sentence": "The room where we hold our meetings is being painted.",
+            "explanation": "A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "study_groups",
+              "detail": "Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.",
+              "examples": [
+                "The boxes that hold the old photos are heavy.",
+                "The chair that has loose wheels is mine."
+              ],
+              "distractor_notes": {
+                "are": "Room is singular even though meetings is plural."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "passive-in-progress",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "passive-in-progress-01",
+            "prompt": "A lot of the classrooms are closed this week.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "the",
+              "near the elevator",
+              "classrooms",
+              "are",
+              "being",
+              "repainted"
+            ],
+            "answers": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5
+            ],
+            "correct_sentence": "The classrooms near the elevator are being repainted.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "campus",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "passive-in-progress-02",
+            "prompt": "They've moved this afternoon's training.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "where",
+              "does",
+              "could",
+              "being held",
+              "you",
+              "is",
+              "the training",
+              "tell me",
+              "is the training"
+            ],
+            "answers": [
+              2,
+              4,
+              7,
+              0,
+              6,
+              5,
+              3
+            ],
+            "correct_sentence": "Could you tell me where the training is being held?",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "workplace",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "does": "This passive form uses is.",
+                "is the training": "The subject comes first in the embedded question."
+              }
+            }
+          },
+          {
+            "id": "passive-in-progress-03",
+            "prompt": "Why are we getting off at a different stop?",
+            "template": "The main stop [[1]] [[2]] [[3]] [[4]] [[5]] of the street.",
+            "bank": [
+              "is",
+              "moved",
+              "the other side",
+              "to",
+              "being",
+              "moving"
+            ],
+            "answers": [
+              0,
+              4,
+              1,
+              3,
+              2
+            ],
+            "correct_sentence": "The main stop is being moved to the other side of the street.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "transit",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "moving": "Is being needs the participle moved here."
+              }
+            }
+          },
+          {
+            "id": "passive-in-progress-04",
+            "prompt": "When will this lane be open again?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "it",
+              "being",
+              "for cracks",
+              "checking",
+              "checked",
+              "is"
+            ],
+            "answers": [
+              0,
+              5,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "It is being checked for cracks.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "sports",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "checking": "The lane receives the action, so use checked."
+              }
+            }
+          },
+          {
+            "id": "passive-in-progress-05",
+            "prompt": "Can we sit outside for lunch?",
+            "template": "The patio [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "at the moment",
+              "is",
+              "being",
+              "cleaned"
+            ],
+            "answers": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "correct_sentence": "The patio is being cleaned at the moment.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "restaurants",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "passive-in-progress-06",
+            "prompt": "Why can't I open the file right now?",
+            "template": "It [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "is",
+              "copied",
+              "copy",
+              "being",
+              "to another drive"
+            ],
+            "answers": [
+              0,
+              3,
+              1,
+              4
+            ],
+            "correct_sentence": "It is being copied to another drive.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "technology",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "copy": "Use copied after is being."
+              }
+            }
+          },
+          {
+            "id": "passive-in-progress-07",
+            "prompt": "They closed the study room this morning.",
+            "template": "Do you know [[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "the study room",
+              "why",
+              "being",
+              "is",
+              "inspected"
+            ],
+            "answers": [
+              1,
+              0,
+              3,
+              2,
+              4
+            ],
+            "correct_sentence": "Do you know why the study room is being inspected?",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "libraries",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "passive-in-progress-08",
+            "prompt": "Why are there cameras outside the store?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "being",
+              "a",
+              "is",
+              "out there",
+              "filmed",
+              "scene"
+            ],
+            "answers": [
+              1,
+              5,
+              2,
+              0,
+              4,
+              3
+            ],
+            "correct_sentence": "A scene is being filmed out there.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "movies",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "passive-in-progress-09",
+            "prompt": "Do we need to pick up our bags upstairs?",
+            "template": "Our bags [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "are",
+              "is",
+              "to the lobby",
+              "brought",
+              "being"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              2
+            ],
+            "correct_sentence": "Our bags are being brought to the lobby.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "travel",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "is": "Bags is plural."
+              }
+            }
+          },
+          {
+            "id": "passive-in-progress-10",
+            "prompt": "Where can we see the other groups' posters?",
+            "template": "The posters [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "displayed",
+              "being",
+              "in the main hall",
+              "displaying",
+              "are"
+            ],
+            "answers": [
+              4,
+              1,
+              0,
+              2
+            ],
+            "correct_sentence": "The posters are being displayed in the main hall.",
+            "explanation": "For an action in progress, use is or are plus being and the past participle in the passive.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "passive",
+                "embedded_questions"
+              ],
+              "topic": "assignments",
+              "detail": "In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.",
+              "examples": [
+                "The lobby is being painted.",
+                "Do you know where the boxes are being stored?"
+              ],
+              "distractor_notes": {
+                "displaying": "The posters receive the action, so use displayed."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "reported-questions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "reported-questions-01",
+            "prompt": "What did the new hire want to know?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] on Mondays.",
+            "bank": [
+              "asked",
+              "she",
+              "met",
+              "the",
+              "where",
+              "team"
+            ],
+            "answers": [
+              1,
+              0,
+              4,
+              3,
+              5,
+              2
+            ],
+            "correct_sentence": "She asked where the team met on Mondays.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "workplace",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "reported-questions-02",
+            "prompt": "What did the hotel clerk ask when you checked in late?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "flight",
+              "our",
+              "wanted",
+              "to know",
+              "he",
+              "arrived",
+              "when",
+              "did our flight"
+            ],
+            "answers": [
+              4,
+              2,
+              3,
+              6,
+              1,
+              0,
+              5
+            ],
+            "correct_sentence": "He wanted to know when our flight arrived.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "travel",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "did our flight": "This is not a direct question."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-03",
+            "prompt": "What did Ren want to know about the outline?",
+            "template": "Ren asked [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "had our group",
+              "how much",
+              "had",
+              "left to write",
+              "our group"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "Ren asked how much our group had left to write.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "study_groups",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "had our group": "Keep our group before had in reported speech."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-04",
+            "prompt": "What did she ask about the invitation?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "she",
+              "I",
+              "planning",
+              "was",
+              "asked",
+              "to come",
+              "whether"
+            ],
+            "answers": [
+              0,
+              4,
+              6,
+              1,
+              3,
+              2,
+              5
+            ],
+            "correct_sentence": "She asked whether I was planning to come.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "social",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "reported-questions-05",
+            "prompt": "What did your brother say about the tickets?",
+            "template": "He asked [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "where",
+              "did we buy",
+              "the tickets",
+              "we",
+              "bought"
+            ],
+            "answers": [
+              0,
+              3,
+              4,
+              2
+            ],
+            "correct_sentence": "He asked where we bought the tickets.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "movies",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "did we buy": "That is direct question order."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-06",
+            "prompt": "What did the student ask about the lesson?",
+            "template": "He wanted to know [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "was",
+              "the video",
+              "how long",
+              "was the video",
+              "supposed to be"
+            ],
+            "answers": [
+              2,
+              1,
+              0,
+              4
+            ],
+            "correct_sentence": "He wanted to know how long the video was supposed to be.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "classes",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "was the video": "Subject first: the video was supposed to be."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-07",
+            "prompt": "What did the visitor at the desk want to know?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "the",
+              "time",
+              "they",
+              "asked",
+              "left",
+              "what",
+              "evening shuttle"
+            ],
+            "answers": [
+              2,
+              3,
+              5,
+              1,
+              0,
+              6,
+              4
+            ],
+            "correct_sentence": "They asked what time the evening shuttle left.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "campus",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "reported-questions-08",
+            "prompt": "What did your neighbor ask about the garden?",
+            "template": "She asked [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "which",
+              "the shade",
+              "in",
+              "did we grow",
+              "grew",
+              "we",
+              "plants"
+            ],
+            "answers": [
+              0,
+              6,
+              5,
+              4,
+              2,
+              1
+            ],
+            "correct_sentence": "She asked which plants we grew in the shade.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "hobbies",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "did we grow": "Don't use did to report the question inside a sentence."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-09",
+            "prompt": "What did the technician ask about your phone?",
+            "template": "He wanted to know [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "had",
+              "stopped working",
+              "when",
+              "the screen",
+              "had the screen"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "He wanted to know when the screen had stopped working.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "technology",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {
+                "had the screen": "The subject the screen comes before had."
+              }
+            }
+          },
+          {
+            "id": "reported-questions-10",
+            "prompt": "What did your supervisor ask before you left?",
+            "template": "She asked [[1]] [[2]] [[3]] [[4]] to the station.",
+            "bank": [
+              "needed",
+              "a ride",
+              "whether",
+              "I"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "She asked whether I needed a ride to the station.",
+            "explanation": "When you report a question, keep the question word but put the subject before the verb inside the reported question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "indirect_speech",
+                "embedded_questions",
+                "past_simple"
+              ],
+              "topic": "internships",
+              "detail": "Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.",
+              "examples": [
+                "He asked where the washrooms were.",
+                "She wanted to know when the show started."
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "earlier-past",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "earlier-past-01",
+            "prompt": "Why didn't you get to see the waterfall?",
+            "template": "By the time we arrived, [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "the",
+              "park",
+              "already",
+              "closed",
+              "close",
+              "had"
+            ],
+            "answers": [
+              0,
+              1,
+              5,
+              2,
+              3
+            ],
+            "correct_sentence": "By the time we arrived, the park had already closed.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "travel",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "close": "Had needs the participle closed."
+              },
+              "alternatives": [
+                {
+                  "answers": [
+                    0,
+                    1,
+                    5,
+                    3,
+                    2
+                  ],
+                  "correct_sentence": "By the time we arrived, the park had closed already."
+                }
+              ]
+            }
+          },
+          {
+            "id": "earlier-past-02",
+            "prompt": "Were there any seats when you got to the lecture?",
+            "template": "When I got there, [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "all",
+              "had",
+              "the",
+              "filled up",
+              "front rows"
+            ],
+            "answers": [
+              2,
+              4,
+              1,
+              0,
+              3
+            ],
+            "correct_sentence": "When I got there, the front rows had all filled up.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "campus",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "earlier-past-03",
+            "prompt": "Why did you send a second attachment?",
+            "template": "I realized [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "had",
+              "attached",
+              "I",
+              "the wrong version",
+              "attach"
+            ],
+            "answers": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "correct_sentence": "I realized I had attached the wrong version.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "assignments",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "attach": "Use attached after had."
+              }
+            }
+          },
+          {
+            "id": "earlier-past-04",
+            "prompt": "Did you catch the last shuttle?",
+            "template": "By the time [[1]] [[2]] [[3]], the shuttle [[4]] [[5]] [[6]].",
+            "bank": [
+              "left",
+              "already",
+              "reached",
+              "I",
+              "had",
+              "leave",
+              "the stop"
+            ],
+            "answers": [
+              3,
+              2,
+              6,
+              4,
+              1,
+              0
+            ],
+            "correct_sentence": "By the time I reached the stop, the shuttle had already left.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "transit",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "leave": "Use left as the participle."
+              },
+              "alternatives": [
+                {
+                  "answers": [
+                    3,
+                    2,
+                    6,
+                    4,
+                    0,
+                    1
+                  ],
+                  "correct_sentence": "By the time I reached the stop, the shuttle had left already."
+                }
+              ]
+            }
+          },
+          {
+            "id": "earlier-past-05",
+            "prompt": "Were you surprised at the song choice?",
+            "template": "[[1]] [[2]] [[3]] [[4]] the day before.",
+            "bank": [
+              "had",
+              "hear",
+              "them rehearse it",
+              "heard",
+              "I"
+            ],
+            "answers": [
+              4,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "I had heard them rehearse it the day before.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "music",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "hear": "Had needs heard here."
+              }
+            }
+          },
+          {
+            "id": "earlier-past-06",
+            "prompt": "Why wasn't Amy on the call?",
+            "template": "She [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] began.",
+            "bank": [
+              "before",
+              "call",
+              "the",
+              "gone",
+              "had",
+              "home"
+            ],
+            "answers": [
+              4,
+              3,
+              5,
+              0,
+              2,
+              1
+            ],
+            "correct_sentence": "She had gone home before the call began.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "workplace",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "earlier-past-07",
+            "prompt": "Why was the cashier confused about the return?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "the receipt",
+              "threw away",
+              "thrown away",
+              "I came in",
+              "I",
+              "before",
+              "had"
+            ],
+            "answers": [
+              4,
+              6,
+              2,
+              0,
+              5,
+              3
+            ],
+            "correct_sentence": "I had thrown away the receipt before I came in.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "shopping",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "threw away": "Thrown away goes with had."
+              }
+            }
+          },
+          {
+            "id": "earlier-past-08",
+            "prompt": "How did everyone know the plans had changed?",
+            "template": "By the time I called, [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "group",
+              "texted",
+              "had",
+              "the",
+              "already",
+              "the host"
+            ],
+            "answers": [
+              5,
+              2,
+              4,
+              1,
+              3,
+              0
+            ],
+            "correct_sentence": "By the time I called, the host had already texted the group.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "social",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    5,
+                    2,
+                    1,
+                    3,
+                    0,
+                    4
+                  ],
+                  "correct_sentence": "By the time I called, the host had texted the group already."
+                }
+              ]
+            }
+          },
+          {
+            "id": "earlier-past-09",
+            "prompt": "Why did restoring the laptop take so little time?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] before [[6]] [[7]].",
+            "bank": [
+              "had",
+              "I",
+              "crashed",
+              "it",
+              "my",
+              "backed up",
+              "files"
+            ],
+            "answers": [
+              1,
+              0,
+              5,
+              4,
+              6,
+              3,
+              2
+            ],
+            "correct_sentence": "I had backed up my files before it crashed.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "technology",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "earlier-past-10",
+            "prompt": "How come Mia didn't meet the new neighbors?",
+            "template": "They [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "before",
+              "she",
+              "had moved",
+              "has moved",
+              "got back",
+              "out"
+            ],
+            "answers": [
+              2,
+              5,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "They had moved out before she got back.",
+            "explanation": "Use had with a past participle to mark an action completed before another past event.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "past_perfect",
+                "complex_sentences"
+              ],
+              "topic": "personal",
+              "detail": "Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.",
+              "examples": [
+                "The meeting had ended by the time we arrived.",
+                "I had already paid when she offered to help."
+              ],
+              "distractor_notes": {
+                "has moved": "This action took place before a past event, got back; use had."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "express-a-view",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "express-a-view-01",
+            "prompt": "Do you think the new deadline is realistic?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "I",
+              "most students",
+              "can",
+              "finish",
+              "believe",
+              "on time",
+              "that"
+            ],
+            "answers": [
+              0,
+              4,
+              6,
+              1,
+              2,
+              3,
+              5
+            ],
+            "correct_sentence": "I believe that most students can finish on time.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "classes",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "express-a-view-02",
+            "prompt": "Should we move the meeting online?",
+            "template": "I think [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "would work",
+              "better",
+              "that",
+              "a video call"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "I think that a video call would work better.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "workplace",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "express-a-view-03",
+            "prompt": "Why has the cafe stopped serving lunch?",
+            "template": "I heard [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "that",
+              "staff",
+              "the owner",
+              "can't",
+              "find",
+              "what",
+              "enough"
+            ],
+            "answers": [
+              0,
+              2,
+              3,
+              4,
+              6,
+              1
+            ],
+            "correct_sentence": "I heard that the owner can't find enough staff.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "restaurants",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {
+                "what": "Heard that introduces the information you heard."
+              }
+            }
+          },
+          {
+            "id": "express-a-view-04",
+            "prompt": "Why did you suggest that we eat outside?",
+            "template": "I thought [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "that",
+              "the fresh air",
+              "would enjoy",
+              "everyone"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "I thought that everyone would enjoy the fresh air.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "social",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "express-a-view-05",
+            "prompt": "Why hasn't the new course appeared on the list?",
+            "template": "I suspect [[1]] [[2]] [[3]] [[4]] for [[5]].",
+            "bank": [
+              "waiting",
+              "it's",
+              "still",
+              "approval",
+              "that"
+            ],
+            "answers": [
+              4,
+              1,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "I suspect that it's still waiting for approval.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "registration",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    4,
+                    1,
+                    0,
+                    2,
+                    3
+                  ],
+                  "correct_sentence": "I suspect that it's waiting still for approval."
+                }
+              ]
+            }
+          },
+          {
+            "id": "express-a-view-06",
+            "prompt": "What's your impression of the first chapter?",
+            "template": "I think [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "the first few pages",
+              "the main idea",
+              "explain",
+              "that",
+              "explains"
+            ],
+            "answers": [
+              3,
+              0,
+              2,
+              1
+            ],
+            "correct_sentence": "I think that the first few pages explain the main idea.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "study_groups",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {
+                "explains": "Pages is plural and takes explain."
+              }
+            }
+          },
+          {
+            "id": "express-a-view-07",
+            "prompt": "Should we post the link in the group chat?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "posting it there",
+              "that",
+              "I",
+              "would save",
+              "everyone time",
+              "think"
+            ],
+            "answers": [
+              2,
+              5,
+              1,
+              0,
+              3,
+              4
+            ],
+            "correct_sentence": "I think that posting it there would save everyone time.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "technology",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "express-a-view-08",
+            "prompt": "Do you think the internship can run past August?",
+            "template": "The coordinator said [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "a week",
+              "could we",
+              "it",
+              "that",
+              "could",
+              "extend",
+              "we",
+              "by"
+            ],
+            "answers": [
+              3,
+              6,
+              4,
+              5,
+              2,
+              7,
+              0
+            ],
+            "correct_sentence": "The coordinator said that we could extend it by a week.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "internships",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {
+                "could we": "This is a statement inside the sentence, not a question."
+              }
+            }
+          },
+          {
+            "id": "express-a-view-09",
+            "prompt": "Why can't we put up our posters today?",
+            "template": "They told us [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "were",
+              "was",
+              "that",
+              "already",
+              "the notice board",
+              "full"
+            ],
+            "answers": [
+              2,
+              4,
+              1,
+              3,
+              5
+            ],
+            "correct_sentence": "They told us that the notice board was already full.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "campus",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {
+                "were": "Notice board is singular."
+              }
+            }
+          },
+          {
+            "id": "express-a-view-10",
+            "prompt": "Why are you changing shoes before the game?",
+            "template": "I've noticed [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "grip",
+              "grips",
+              "my new shoes",
+              "the floor",
+              "that",
+              "better"
+            ],
+            "answers": [
+              4,
+              2,
+              0,
+              3,
+              5
+            ],
+            "correct_sentence": "I've noticed that my new shoes grip the floor better.",
+            "explanation": "After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "that_clauses",
+                "noun_clauses",
+                "agreement"
+              ],
+              "topic": "sports",
+              "detail": "In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.",
+              "examples": [
+                "We believe that the library should stay open later.",
+                "I think that your plan will work."
+              ],
+              "distractor_notes": {
+                "grips": "The subject shoes is plural."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "real-conditions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "real-conditions-01",
+            "prompt": "Can we go bike riding this afternoon?",
+            "template": "If [[1]] [[2]], we [[3]] [[4]] [[5]].",
+            "bank": [
+              "improves",
+              "ride",
+              "can",
+              "along the river",
+              "the weather",
+              "will improve"
+            ],
+            "answers": [
+              4,
+              0,
+              2,
+              1,
+              3
+            ],
+            "correct_sentence": "If the weather improves, we can ride along the river.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "plans",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will improve": "This possible future condition uses improves."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-02",
+            "prompt": "What should we do if the room's occupied?",
+            "template": "[[1]] [[2]] [[3]] if [[4]] [[5]].",
+            "bank": [
+              "the other group",
+              "can",
+              "stays late",
+              "will stay",
+              "we",
+              "meet upstairs"
+            ],
+            "answers": [
+              4,
+              1,
+              5,
+              0,
+              2
+            ],
+            "correct_sentence": "We can meet upstairs if the other group stays late.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "study_groups",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will stay": "Use stays in this if clause."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-03",
+            "prompt": "Do we need to order more paper now?",
+            "template": "If [[1]] [[2]] [[3]], we [[4]] [[5]].",
+            "bank": [
+              "there",
+              "another week",
+              "enough left",
+              "will be",
+              "can wait",
+              "is"
+            ],
+            "answers": [
+              0,
+              5,
+              2,
+              4,
+              1
+            ],
+            "correct_sentence": "If there is enough left, we can wait another week.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "workplace",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will be": "The condition uses is."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-04",
+            "prompt": "How can we get into town from the hotel?",
+            "template": "We can take the bus if [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "of",
+              "the",
+              "the",
+              "a copy",
+              "has",
+              "schedule",
+              "front desk"
+            ],
+            "answers": [
+              1,
+              6,
+              4,
+              3,
+              0,
+              2,
+              5
+            ],
+            "correct_sentence": "We can take the bus if the front desk has a copy of the schedule.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "travel",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "real-conditions-05",
+            "prompt": "Will you make it to class before noon?",
+            "template": "I'll be there [[1]] if [[2]] [[3]] [[4]].",
+            "bank": [
+              "the train",
+              "leaves",
+              "on time",
+              "will leave",
+              "on schedule"
+            ],
+            "answers": [
+              2,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "I'll be there on time if the train leaves on schedule.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "transit",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will leave": "Use leaves after if for this condition."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-06",
+            "prompt": "Are you still bringing dessert tomorrow?",
+            "template": "If [[1]] [[2]] [[3]], I'll bring [[4]] [[5]].",
+            "bank": [
+              "open",
+              "lemon cake",
+              "is",
+              "some",
+              "the bakery"
+            ],
+            "answers": [
+              4,
+              2,
+              0,
+              3,
+              1
+            ],
+            "correct_sentence": "If the bakery is open, I'll bring some lemon cake.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "restaurants",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "real-conditions-07",
+            "prompt": "What should I do if I can't connect?",
+            "template": "Try again later if [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "network",
+              "the",
+              "goes",
+              "will go",
+              "down"
+            ],
+            "answers": [
+              1,
+              0,
+              2,
+              4
+            ],
+            "correct_sentence": "Try again later if the network goes down.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "technology",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will go": "The if clause uses goes, not will go."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-08",
+            "prompt": "Should we pay for delivery?",
+            "template": "[[1]] [[2]] [[3]] if [[4]] [[5]] [[6]].",
+            "bank": [
+              "ourselves",
+              "we",
+              "fits",
+              "it",
+              "will fit",
+              "can pick it up",
+              "in the car"
+            ],
+            "answers": [
+              1,
+              5,
+              0,
+              3,
+              2,
+              6
+            ],
+            "correct_sentence": "We can pick it up ourselves if it fits in the car.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "shopping",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will fit": "Fit is the condition; use fits here."
+              }
+            }
+          },
+          {
+            "id": "real-conditions-09",
+            "prompt": "Can we play one more song at the end?",
+            "template": "If [[1]] [[2]], we [[3]] [[4]] [[5]].",
+            "bank": [
+              "there's",
+              "another one",
+              "play",
+              "can",
+              "enough time"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "If there's enough time, we can play another one.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "music",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "real-conditions-10",
+            "prompt": "Are you starting the second puzzle tonight?",
+            "template": "I'll start it if [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "dinner",
+              "will finish",
+              "before",
+              "finish",
+              "I",
+              "the first one"
+            ],
+            "answers": [
+              4,
+              3,
+              5,
+              2,
+              0
+            ],
+            "correct_sentence": "I'll start it if I finish the first one before dinner.",
+            "explanation": "Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "conditionals",
+                "complex_sentences"
+              ],
+              "topic": "hobbies",
+              "detail": "An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.",
+              "examples": [
+                "If the room is free, we can go in.",
+                "I'll call you if the shipment arrives."
+              ],
+              "distractor_notes": {
+                "will finish": "The condition uses finish without will."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "preposition-patterns",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "preposition-patterns-01",
+            "prompt": "What do we need to cover before everyone goes?",
+            "template": "We need to discuss [[1]] first, then [[2]] [[3]] [[4]].",
+            "bank": [
+              "about",
+              "decide",
+              "our notes",
+              "a topic",
+              "on"
+            ],
+            "answers": [
+              2,
+              1,
+              4,
+              3
+            ],
+            "correct_sentence": "We need to discuss our notes first, then decide on a topic.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "study_groups",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "about": "Discuss takes its object directly."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-02",
+            "prompt": "Are you checking in or waiting out here?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] in the lobby.",
+            "bank": [
+              "my",
+              "sister",
+              "for",
+              "to wait",
+              "need",
+              "I"
+            ],
+            "answers": [
+              5,
+              4,
+              3,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "I need to wait for my sister in the lobby.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "travel",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "preposition-patterns-03",
+            "prompt": "Why are you scrolling through our old message thread?",
+            "template": "I'm looking [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "for",
+              "our manager",
+              "the",
+              "to",
+              "requested",
+              "records",
+              "that"
+            ],
+            "answers": [
+              0,
+              2,
+              5,
+              6,
+              1,
+              4
+            ],
+            "correct_sentence": "I'm looking for the records that our manager requested.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "workplace",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "to": "Look for means try to find; look to doesn't introduce the thing you are searching for here."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-04",
+            "prompt": "What helped you learn the rhythm?",
+            "template": "I listened [[1]] [[2]] [[3]] again [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "at",
+              "the",
+              "to",
+              "on",
+              "with",
+              "my",
+              "recording",
+              "headphones"
+            ],
+            "answers": [
+              2,
+              1,
+              6,
+              4,
+              5,
+              7,
+              3
+            ],
+            "correct_sentence": "I listened to the recording again with my headphones on.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "music",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "at": "Use listen to for the sound you pay attention to."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-05",
+            "prompt": "Can I count on Lena to bring the plates?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "you",
+              "them",
+              "on",
+              "rely",
+              "can",
+              "to bring",
+              "her"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              2,
+              6,
+              5,
+              1
+            ],
+            "correct_sentence": "You can rely on her to bring them.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "social",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "preposition-patterns-06",
+            "prompt": "What exactly does the grade depend on?",
+            "template": "It depends [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "in",
+              "on",
+              "the last question",
+              "answer",
+              "how well",
+              "you"
+            ],
+            "answers": [
+              1,
+              4,
+              5,
+              3,
+              2
+            ],
+            "correct_sentence": "It depends on how well you answer the last question.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "classes",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "in": "Depend takes on in this sense."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-07",
+            "prompt": "Why did you give the jacket away?",
+            "template": "It [[1]] [[2]] [[3]] [[4]] after all.",
+            "bank": [
+              "my",
+              "didn't",
+              "suit",
+              "style",
+              "to my"
+            ],
+            "answers": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "It didn't suit my style after all.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "shopping",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "to my": "Suit takes its object directly; don't add to."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-08",
+            "prompt": "What did the event organizers complain about?",
+            "template": "They complained [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "about",
+              "the noise",
+              "the room next door",
+              "for",
+              "from"
+            ],
+            "answers": [
+              0,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "They complained about the noise from the room next door.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "campus",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "for": "Use complain about to name the problem."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-09",
+            "prompt": "When do you find out if you're on the team?",
+            "template": "I'm waiting [[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "email",
+              "for",
+              "coach",
+              "to send",
+              "an",
+              "at",
+              "the"
+            ],
+            "answers": [
+              1,
+              6,
+              2,
+              3,
+              4,
+              0
+            ],
+            "correct_sentence": "I'm waiting for the coach to send an email.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "sports",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "at": "Wait for introduces the person you are waiting to hear from."
+              }
+            }
+          },
+          {
+            "id": "preposition-patterns-10",
+            "prompt": "Why did you call the building office?",
+            "template": "I wanted to ask [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "for",
+              "about",
+              "the leak",
+              "my kitchen window",
+              "above"
+            ],
+            "answers": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "correct_sentence": "I wanted to ask about the leak above my kitchen window.",
+            "explanation": "Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "prepositions",
+                "objects"
+              ],
+              "topic": "personal",
+              "detail": "Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.",
+              "examples": [
+                "We discussed the changes with our advisor.",
+                "You can rely on Jade for a quick reply."
+              ],
+              "distractor_notes": {
+                "for": "Ask about requests information; ask for requests something itself."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "verbs-with-people",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "verbs-with-people-01",
+            "prompt": "How did you get a closer look at the archive?",
+            "template": "The librarian [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "touch",
+              "to touch",
+              "the old drawings",
+              "allowed",
+              "us"
+            ],
+            "answers": [
+              3,
+              4,
+              1,
+              2
+            ],
+            "correct_sentence": "The librarian allowed us to touch the old drawings.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "campus",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "touch": "Allow someone is followed by to touch."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-02",
+            "prompt": "What advice did your supervisor give you?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "meetings",
+              "speak up",
+              "she",
+              "I",
+              "to",
+              "during",
+              "encouraged",
+              "speaking up",
+              "me"
+            ],
+            "answers": [
+              2,
+              6,
+              8,
+              4,
+              1,
+              5,
+              0
+            ],
+            "correct_sentence": "She encouraged me to speak up during meetings.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "internships",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "speaking up": "Encourage someone to do something needs to.",
+                "I": "After encouraged, the person takes the object form me."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-03",
+            "prompt": "Why did you check that door twice?",
+            "template": "Our manager [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "check",
+              "the lock",
+              "me",
+              "made",
+              "again",
+              "to check"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "Our manager made me check the lock again.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "workplace",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "to check": "Active made someone takes check without to."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-04",
+            "prompt": "How did the tutor help you finish the outline?",
+            "template": "She helped [[1]] [[2]] [[3]] that fit [[4]] [[5]].",
+            "bank": [
+              "my",
+              "me",
+              "examples",
+              "choose",
+              "argument"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              0,
+              4
+            ],
+            "correct_sentence": "She helped me choose examples that fit my argument.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "study_groups",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verbs-with-people-05",
+            "prompt": "What did you do when the guests arrived early?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "to wait",
+              "them",
+              "in",
+              "the front room",
+              "wait",
+              "I",
+              "let"
+            ],
+            "answers": [
+              5,
+              6,
+              1,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "I let them wait in the front room.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "social",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "to wait": "Let them takes wait without to."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-06",
+            "prompt": "What did changing that setting do?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "to hear",
+              "the alerts",
+              "allowed",
+              "it",
+              "hear",
+              "me"
+            ],
+            "answers": [
+              3,
+              2,
+              5,
+              0,
+              1
+            ],
+            "correct_sentence": "It allowed me to hear the alerts.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "technology",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "hear": "After allowed me, use to hear."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-07",
+            "prompt": "How did you remember to weigh your suitcase?",
+            "template": "The airline [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "weigh it",
+              "in a text",
+              "me",
+              "to weigh it",
+              "reminded"
+            ],
+            "answers": [
+              4,
+              2,
+              3,
+              1
+            ],
+            "correct_sentence": "The airline reminded me to weigh it in a text.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "travel",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "weigh it": "Remind someone to do something needs to."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-08",
+            "prompt": "Why did you end up practicing indoors?",
+            "template": "The coach [[1]] [[2]] [[3]] [[4]] because of the heat.",
+            "bank": [
+              "to stay",
+              "us",
+              "inside",
+              "made",
+              "stay",
+              "we"
+            ],
+            "answers": [
+              3,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "The coach made us stay inside because of the heat.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "sports",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "to stay": "Made us stay does not take to.",
+                "we": "After made, the person takes the object form us."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-09",
+            "prompt": "What did the cashier tell you about your order?",
+            "template": "She told [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "to pick it up",
+              "the side window",
+              "pick it up",
+              "me",
+              "from"
+            ],
+            "answers": [
+              3,
+              0,
+              4,
+              1
+            ],
+            "correct_sentence": "She told me to pick it up from the side window.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "restaurants",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "pick it up": "Use to after told me to give an instruction."
+              }
+            }
+          },
+          {
+            "id": "verbs-with-people-10",
+            "prompt": "Why didn't you unpack your bags yet?",
+            "template": "My neighbor [[1]] [[2]] [[3]] [[4]] first.",
+            "bank": [
+              "my car",
+              "to move",
+              "me",
+              "asked",
+              "move"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "My neighbor asked me to move my car first.",
+            "explanation": "Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "gerunds_infinitives",
+                "objects",
+                "modals"
+              ],
+              "topic": "personal",
+              "detail": "Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.",
+              "examples": [
+                "The coach let us leave early.",
+                "My friend reminded me to bring the key."
+              ],
+              "distractor_notes": {
+                "move": "Ask someone to do something needs to."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "question-vs-clause",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "question-vs-clause-01",
+            "prompt": "That science club looks interesting.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "been",
+              "have",
+              "how long",
+              "a member",
+              "you",
+              "you have"
+            ],
+            "answers": [
+              2,
+              1,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "How long have you been a member?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "campus",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "you have": "This is a direct question, so have goes before you."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-02",
+            "prompt": "I didn't recognize that neighborhood name.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "before",
+              "you",
+              "where",
+              "have",
+              "it",
+              "you have",
+              "heard"
+            ],
+            "answers": [
+              2,
+              3,
+              1,
+              6,
+              4,
+              0
+            ],
+            "correct_sentence": "Where have you heard it before?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "travel",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "you have": "Have goes before you in a direct question."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-03",
+            "prompt": "I only know two songs on that album.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "you",
+              "have",
+              "to",
+              "which ones",
+              "listened",
+              "you have"
+            ],
+            "answers": [
+              3,
+              1,
+              0,
+              4,
+              2
+            ],
+            "correct_sentence": "Which ones have you listened to?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "music",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "you have": "The helping verb have moves before the subject in this question."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-04",
+            "prompt": "I think the printer is back online.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "a test page",
+              "you",
+              "been able",
+              "have",
+              "to print"
+            ],
+            "answers": [
+              3,
+              1,
+              2,
+              4,
+              0
+            ],
+            "correct_sentence": "Have you been able to print a test page?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "technology",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "question-vs-clause-05",
+            "prompt": "I'd like to renew these loans online.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "they",
+              "could",
+              "you",
+              "are they",
+              "tell me",
+              "when",
+              "are due"
+            ],
+            "answers": [
+              1,
+              2,
+              4,
+              5,
+              0,
+              6
+            ],
+            "correct_sentence": "Could you tell me when they are due?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "libraries",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "are they": "That is the order of a direct inner question, not the embedded when they are due."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-06",
+            "prompt": "Everyone is waiting for feedback on the quiz.",
+            "template": "[[1]] [[2]] [[3]] [[4]] yet?",
+            "bank": [
+              "posted",
+              "the grades",
+              "the instructor",
+              "have",
+              "has"
+            ],
+            "answers": [
+              4,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "Has the instructor posted the grades yet?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "classes",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "have": "The instructor is singular and takes has."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-07",
+            "prompt": "I've always wondered how they make this sauce.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "ever",
+              "at home",
+              "have",
+              "you",
+              "making it",
+              "tried"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              5,
+              4,
+              1
+            ],
+            "correct_sentence": "Have you ever tried making it at home?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "restaurants",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "question-vs-clause-08",
+            "prompt": "My brother just joined a basketball league.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "so far",
+              "his team has",
+              "practiced",
+              "how often",
+              "has",
+              "his team"
+            ],
+            "answers": [
+              3,
+              4,
+              5,
+              2,
+              0
+            ],
+            "correct_sentence": "How often has his team practiced so far?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "sports",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "his team has": "In a direct question move has ahead of his team."
+              }
+            }
+          },
+          {
+            "id": "question-vs-clause-09",
+            "prompt": "The store has some cameras marked down.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "has",
+              "this model",
+              "gone down",
+              "in price",
+              "how much"
+            ],
+            "answers": [
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "correct_sentence": "How much has this model gone down in price?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "shopping",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "question-vs-clause-10",
+            "prompt": "This number no longer works.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "when",
+              "your phone number",
+              "change",
+              "did",
+              "changed",
+              "you"
+            ],
+            "answers": [
+              0,
+              3,
+              5,
+              2,
+              1
+            ],
+            "correct_sentence": "When did you change your phone number?",
+            "explanation": "In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "direct_questions",
+                "embedded_questions",
+                "adverbs"
+              ],
+              "topic": "personal",
+              "detail": "In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.",
+              "examples": [
+                "How long have you lived here?",
+                "Could you tell me where the bus stops?"
+              ],
+              "distractor_notes": {
+                "changed": "Use change after did."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "locating-adverbs",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "locating-adverbs-01",
+            "prompt": "Should I buy tickets for you too?",
+            "template": "No, we've [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "online",
+              "already",
+              "ours",
+              "booked"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              0
+            ],
+            "correct_sentence": "No, we've already booked ours online.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "travel",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    3,
+                    2,
+                    0,
+                    1
+                  ],
+                  "correct_sentence": "No, we've booked ours online already."
+                }
+              ]
+            }
+          },
+          {
+            "id": "locating-adverbs-02",
+            "prompt": "How often is the ramp icy in the morning?",
+            "template": "The ramp [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "before dawn",
+              "icy",
+              "usually",
+              "is"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "The ramp is usually icy before dawn.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "campus",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "locating-adverbs-03",
+            "prompt": "How long does it take them to answer emails?",
+            "template": "They [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "within",
+              "a few hours",
+              "reply",
+              "usually"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "They usually reply within a few hours.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "workplace",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    2,
+                    0,
+                    1,
+                    3
+                  ],
+                  "correct_sentence": "They reply within a few hours usually."
+                }
+              ]
+            }
+          },
+          {
+            "id": "locating-adverbs-04",
+            "prompt": "Do you recommend the noodles here?",
+            "template": "I've [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "never",
+              "the noodles",
+              "ordered",
+              "here"
+            ],
+            "answers": [
+              0,
+              2,
+              1,
+              3
+            ],
+            "correct_sentence": "I've never ordered the noodles here.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "restaurants",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "locating-adverbs-05",
+            "prompt": "Did you already put away the cones?",
+            "template": "Yes, I've [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "them",
+              "in the shed",
+              "put",
+              "already"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "Yes, I've already put them in the shed.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "sports",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    2,
+                    0,
+                    1,
+                    3
+                  ],
+                  "correct_sentence": "Yes, I've put them in the shed already."
+                }
+              ]
+            }
+          },
+          {
+            "id": "locating-adverbs-06",
+            "prompt": "Is this store always this busy?",
+            "template": "It's [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "weekdays",
+              "a lot quieter",
+              "on",
+              "usually"
+            ],
+            "answers": [
+              3,
+              1,
+              2,
+              0
+            ],
+            "correct_sentence": "It's usually a lot quieter on weekdays.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "shopping",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "locating-adverbs-07",
+            "prompt": "Have you ever played this piece live?",
+            "template": "I've [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "played it",
+              "in public",
+              "only",
+              "once"
+            ],
+            "answers": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "correct_sentence": "I've only played it once in public.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "music",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "locating-adverbs-08",
+            "prompt": "Does the computer always do this when it starts up?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "sometimes",
+              "it",
+              "freezes",
+              "after",
+              "an update"
+            ],
+            "answers": [
+              1,
+              0,
+              2,
+              3,
+              4
+            ],
+            "correct_sentence": "It sometimes freezes after an update.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "technology",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ],
+                  "correct_sentence": "Sometimes it freezes after an update."
+                },
+                {
+                  "answers": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    0
+                  ],
+                  "correct_sentence": "It freezes after an update sometimes."
+                }
+              ]
+            }
+          },
+          {
+            "id": "locating-adverbs-09",
+            "prompt": "Have you used those study cards before?",
+            "template": "We've [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "reviewing",
+              "with flash cards",
+              "tried",
+              "never"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "We've never tried reviewing with flash cards.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "study_groups",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "locating-adverbs-10",
+            "prompt": "Has Casey been to your new apartment?",
+            "template": "Casey has [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "already",
+              "to see it",
+              "by",
+              "come"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "Casey has already come by to see it.",
+            "explanation": "Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B2",
+              "tags": [
+                "adverbs",
+                "word_order",
+                "present_perfect"
+              ],
+              "topic": "personal",
+              "detail": "We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.",
+              "examples": [
+                "We've never taken that route.",
+                "The door is usually locked after six."
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    3,
+                    2,
+                    1,
+                    0
+                  ],
+                  "correct_sentence": "Casey has come by to see it already."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

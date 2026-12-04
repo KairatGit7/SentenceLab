@@ -41,14 +41,13 @@ data class LabState(
     val reviews: List<ReviewRow> = emptyList(),
     val recent: List<RecentSession> = emptyList(),
     val preferences: Preferences = Preferences(),
-    val preferencesLoaded: Boolean = false,
     val session: SessionDraft? = null,
     val now: Long = System.currentTimeMillis(),
     val notice: Notice? = null,
     val sharedDocument: Boolean = false,
 ) {
     val today: LocalDate get() = LocalDate.parse(activityDate(now))
-    val topicIds: List<String> get() = catalog.flatMap { it.item.sentencelab.tags }.distinct()
+    val topicIds: List<String> get() = catalog.filterNot { it.archived }.flatMap { it.item.sentencelab.tags }.distinct()
 }
 
 enum class ExportKind { PACK, PROGRESS, BACKUP }
@@ -79,7 +78,7 @@ class LabViewModel @Inject constructor(
         observe(repository.attempts) { copy(records = it) }
         observe(repository.recent) { copy(recent = it) }
         observe(repository.bookmarks) { copy(bookmarks = it) }
-        observe(preferences.settings) { copy(preferences = it, preferencesLoaded = true) }
+        observe(preferences.settings) { copy(preferences = it) }
         viewModelScope.launch {
             while (true) {
                 delay(500)
@@ -133,11 +132,14 @@ class LabViewModel @Inject constructor(
         val reviewMap = current.reviews.associateBy { it.exerciseId }
         val today = current.today.toString()
         val candidates = current.catalog.filter {
-            it.item.sentencelab.format == (if (options.mode == Mode.PHRASES) Format.PHRASES else Format.WORDS) &&
-                (packId == null || it.packId == packId) && (exerciseId == null || it.id == exerciseId) &&
+            val eligible = when (options.mode) {
+                Mode.EXAM -> !it.archived && (packId != null || it.builtIn && it.item.sentencelab.format == Format.MIXED)
+                Mode.REVIEW -> reviewMap[it.id]?.due?.let { due -> due <= today } == true
+                else -> !it.archived || packId != null || exerciseId != null
+            }
+            eligible && (packId == null || it.packId == packId) && (exerciseId == null || it.id == exerciseId) &&
                 (options.level == null || options.level == it.item.sentencelab.level) &&
-                (options.topics.isEmpty() || it.item.sentencelab.tags.any(options.topics::contains)) &&
-                (options.mode != Mode.REVIEW || reviewMap[it.id]?.due?.let { due -> due <= today } == true)
+                (options.topics.isEmpty() || it.item.sentencelab.tags.any(options.topics::contains))
         }
         val length = if (options.mode == Mode.EXAM) 10 else options.length
         if (candidates.isEmpty() || (options.mode == Mode.EXAM && candidates.size < 10)) {
@@ -149,10 +151,16 @@ class LabViewModel @Inject constructor(
             options.randomized -> candidates.shuffled()
             else -> candidates
         }
-        val selected = ordered.take(length ?: if (options.mode in listOf(Mode.REVIEW, Mode.PHRASES)) ordered.size else 1)
+        val selected = if (options.mode == Mode.EXAM && packId == null && options.level == null) {
+            val order = examOrder(ordered.map { it.item })
+            order.map(ordered::get)
+        } else {
+            val pool = if (options.randomized && options.mode != Mode.REVIEW) mixedOrder(ordered) else ordered
+            pool.take(length ?: if (options.mode in listOf(Mode.REVIEW, Mode.PHRASES)) ordered.size else 1)
+        }
         val seconds = if (options.mode == Mode.EXAM) {
             val sameTask = selected.all { it.packId == selected.first().packId && it.taskId == selected.first().taskId }
-            if (packId != null && sameTask) selected.first().taskSeconds else 390
+            if (packId != null && sameTask) selected.first().taskSeconds else DEFAULT_EXAM_SECONDS
         } else options.seconds
         val now = System.currentTimeMillis()
         val draft = SessionDraft(
@@ -219,16 +227,36 @@ class LabViewModel @Inject constructor(
             return@forSession
         }
         val candidates = mutable.value.catalog.filter {
-            it.item.sentencelab.format == Format.WORDS &&
+            !it.archived &&
                 (draft.options.topics.isEmpty() || it.item.sentencelab.tags.any(draft.options.topics::contains)) &&
                 (draft.options.level == null || it.item.sentencelab.level == draft.options.level)
         }
         val rotation = candidates.filter { candidate ->
-            previous.queue.takeLast(candidates.size.coerceAtMost(20) - 1).none { it.exerciseId == candidate.id }
+            previous.queue.takeLast((candidates.size.coerceAtMost(20) - 1).coerceAtLeast(0)).none { it.exerciseId == candidate.id }
         }
-        val item = (rotation.ifEmpty { candidates }).randomOrNull() ?: return@forSession
+        val pool = rotation.ifEmpty { candidates }
+        val lastTag = byId[draft.current.exerciseId]?.item?.sentencelab?.tags?.firstOrNull()
+        val item = pool.filter { it.item.sentencelab.tags.firstOrNull() != lastTag }
+            .ifEmpty { pool }.randomOrNull() ?: return@forSession
         val next = QueuedItem(item.id, Puzzle.create(item.item, draft.options.distractors, draft.options.randomized))
         save(previous.copy(queue = previous.queue + next, index = draft.index + 1))
+    }
+
+    private fun mixedOrder(pool: List<LibraryExercise>): List<LibraryExercise> {
+        val buckets = pool.groupBy { it.item.sentencelab.tags.firstOrNull() }
+            .mapValues { ArrayDeque(it.value) }.toMutableMap()
+        return buildList(pool.size) {
+            var previousTag: String? = null
+            while (buckets.isNotEmpty()) {
+                val tag = buckets.keys.firstOrNull { it != previousTag } ?: buckets.keys.first()
+                val bucket = buckets.getValue(tag)
+                add(bucket.removeFirst())
+                if (bucket.isEmpty()) buckets.remove(tag)
+                previousTag = tag
+                // Rotate nonempty groups so the next pick doesn't oscillate between two tags.
+                if (tag in buckets) buckets[tag] = buckets.remove(tag)!!
+            }
+        }
     }
 
     fun submit(ticket: Ticket, timeout: Boolean = false) = operation {

@@ -1,0 +1,128 @@
+# do-questions|direct_questions,present_simple|In a present-tense question with do or does, put the subject next and use the base form of the main verb.|Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.|When does the bookstore close?~Do these keys open both doors?
+music|I got us tickets for the evening show.|what time / does / the opening act / go on / {?}|goes on=Does already carries the present-tense ending.
+registration|I'm trying to switch to another lab section.|does / this / form / need / my advisor's / signature / {?}
+travel|The hotel says breakfast is downstairs.|where / do / we / get / our / breakfast vouchers / {?}
+shopping|The fitting rooms are at the back of the store.|do / these pants / come / in / a shorter length / {?}|does=These pants is plural and takes do.
+classes|Our instructor posted a new reading list.|which book / do / we / need / {for} / tomorrow's class / {?}|does=We takes do in a direct question.
+
+# subject-questions|direct_questions,agreement,word_order|When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.|Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.|Who takes care of the plants?~Which key opens the side door?
+restaurants|We need somewhere that opens before eight.|which / cafe / serves / breakfast / the earliest / {?}|do=Which cafe is already the subject, so no do is needed.~serve=Here which cafe asks for one place, so use serves.
+transit|The express bus isn't running this evening.|which / other bus / goes / straight / to / campus / {?}
+sports|I want to join one of the leagues.|which / team / has / the most / players / under eighteen / {?}
+campus|The bike rack has a broken lock.|who / takes care of / repairs / around / this building / {?}|do=Who is the subject of takes care of.
+technology|I need to stop getting those pop-ups.|which / setting / turns / these alerts / off / {?}||which / setting / turns / off / these alerts
+
+# position-in-past-questions|direct_questions,past_simple|Use did before the subject in a past-tense question. Put the main verb in its base form.|Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.|Where did you put the scissors?~Did your team finish the poster?
+assignments|I handed in our project folder this morning.|where / did / you / put / the extra copies / {?}
+movies|I went to that film festival last weekend.|which / film / did / you / see / {first?}
+personal|My sister took Leo to the airport.|when / did / she / leave / {for the airport?}|left=After did, use leave, not left.
+hobbies|I finally finished the puzzle you gave me.|how / long / did / it / take / you / {?}
+restaurants|We tried the new place on Oak Street last night.|what / did / you / order / {for dessert?}|ordered=Did is enough to show past time.
+workplace|I spoke to the building manager about the heater.|what / did / the manager / say / {about the heater?}|said=Say follows did in its base form.
+sports|Our team had a match on Saturday.|did / your team / win / the / first / set / {?}
+shopping|I returned the shoes yesterday.|did / you / get / a refund / {?}|got=Use get after did.
+social|Our neighbors had a party last night.|how / many / people / did / they / invite / {?}
+transit|I had to take a different train this morning.|which station / did / you / change trains / at / {?}
+
+# before-now|present_perfect,adverbs|Use have or has with the past participle to connect an earlier action to now.|The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.|I haven't finished the form yet.~Has she sent the file yet?
+assignments|Can we send our slides to the tutor now?|{We} / haven't / checked / the last slide / for errors / {yet.}|hasn't=We takes have or haven't.
+registration|Can you see your new schedule online?|{I} / haven't / received / my / login details / from / the office / {yet.}
+travel|The flight leaves early tomorrow.|have / you / printed / your / boarding pass / {yet?}
+workplace|Should I forward the agenda to Olivia?|she / hasn't / joined / the planning team / {yet.}|haven't=She takes has or hasn't.
+technology|The new version of the app is available.|have / they / fixed / the login problem / {yet?}
+personal|How's that shelf you're putting together?|{I} / haven't / found / the right screws / for it / {yet.}|find=Use the participle found after haven't.
+classes|I can't find the course website.|has / the / instructor / posted / the / link / {yet?}
+campus|We might need a bigger room for the event.|have / you / heard / back / from the campus office / {yet?}|hear=Use the participle heard after have.
+movies|Can we talk about the ending now?|I / haven't / watched / the final scene / {yet.}
+libraries|Can I return this book using the outside slot?|{They} / haven't / opened / the / new / slot / {to the public yet.}
+
+# object-recipients|objects,prepositions|Give can put the person before the thing. With explain, put the thing first and use to before the person.|The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.|Send me a photo of the sign.~Could you explain the fee to me?
+internships|I don't understand how to send my weekly report.|could / you / explain / the process / to me / {?}|for me=Use to to name the person receiving the explanation.
+workplace|Where did you learn about the change in hours?|{Our manager} / explained / the / new hours / to / our team / {.}|for=To marks our team as the listener.
+campus|I can't find the building map.|could / you / show / me / the / map / on your phone / {?}
+personal|What did your neighbors bring when you moved in?|they / gave / us / a basket / of fresh fruit / {.}
+study_groups|How did everyone get a copy of the notes?|Orla / sent / the notes / to / everyone / in / the group / {.}
+restaurants|How did you know there was a lunch special?|she / told / us / about / the special / {.}|to us=Tell puts the listener directly after told in this pattern.
+travel|How did you find the right platform overseas?|{A station worker} / showed / me / the number / on my ticket / {.}
+social|I don't know what I need to do to host the event.|will / you / explain / my role / to me / {before Friday?}|for me=To me identifies the listener; for me would mean on my behalf.
+assignments|How did your partner understand the diagram?|{I} / described / the diagram / to / my partner / {.}|for=Use to for the person who heard the description.
+shopping|Did you find a gift for Mina?|I / bought / her / a scarf / {at} / the market / {.}
+
+# followed-by-ing|gerunds_infinitives,objects|Use a verb ending in -ing after verbs like enjoy, avoid, and finish.|The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.|We enjoy cooking together.~He finished painting the hallway.
+hobbies|What do you like about your photography club?|{I} / enjoy / taking / photos / {with} / other beginners / {.}|to take=Use taking after enjoy.
+assignments|Can you help me once you're free?|{I just} / finished / editing / my / last / paragraph / {.}
+workplace|How do you stay focused in meetings?|I / avoid / checking / my / messages / {during meetings.}|to check=Avoid takes checking.
+restaurants|Should we go out or have dinner here?|I / don't mind / making / sandwiches / {for everyone.}|to make=Use making after don't mind.
+libraries|What do you do during your lunch break?|I / enjoy / reading / in / the quiet room / {.}
+technology|What did you do when the screen froze again?|I / kept / pressing / the / same / button / {by mistake.}
+sports|Is the field ready for tonight's game?|{They} / finished / painting / the lines / this afternoon / {.}|to paint=Finish takes painting here.
+shopping|Why don't you go to the mall on Saturdays?|I / avoid / shopping / there / {when} / it gets crowded / {.}|to shop=Avoid is followed by shopping.
+study_groups|What helped you learn the new words?|we / practiced / using / them / in short conversations / {.}|to use=Use using after practiced.
+social|What will you do after the concert ends?|{We} / might / consider / getting / coffee / nearby / {.}|to get=Consider takes getting when it means think about doing something.
+
+# verb-plus-to|gerunds_infinitives,word_order|Use to plus the base verb after verbs like decide, plan, and promise.|The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.|They decided to stay another day.~I promised to call my aunt.
+travel|Why isn't Theo on the train with us?|{He decided} / to / take / an / earlier train / {from} / another / station / {.}
+plans|How are you getting to the farmers market?|{We plan} / to / ride / our bikes / along the river / {.}|riding=Plan takes to ride here.
+campus|The community garden needs volunteers.|I / offered / to / help / with the watering / {.}|helping=Offered takes to help for an action you volunteered to do.
+music|Why are you saving up?|I / hope / to / buy / a / used guitar / {.}
+social|What did you tell Jamie about the picnic?|I / promised / to / bring / something to drink / {.}|bringing=Use to bring after promised.
+classes|What are you doing after this course ends?|I / intend / to / take / the next class / {.}
+movies|Which movie did you end up picking?|{We agreed} / to / see / the / comedy / {instead of} / the / thriller / {.}
+personal|What were you going to do with the old table?|{I meant} / to / give / it / to my neighbor / {.}|giving=Use meant to give for an intended action.
+workplace|Who will pick up the catering order?|Mira / volunteered / to / get / it before noon / {.}
+registration|Are you keeping the same schedule next term?|I / expect / to / switch / to evening classes / {.}|switching=Use to switch after expect.
+
+# first-passive|passive,past_simple|Put the thing affected first. Then use be and the past participle to say what happened to it.|In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.|The tickets were printed yesterday.~The bridge was closed after the storm.
+transit|Why couldn't you take Central Avenue yesterday?|{The road} / was / blocked / by / a fallen tree / {.}|were=The road is singular.
+music|Why hasn't the concert begun?|the / opening act / was / delayed / by / a / thunderstorm / {.}|delay=After was, use the past participle delayed.
+libraries|Why are the books on a different floor now?|they / were / moved / during / the / renovation / {.}
+campus|What happened to the benches near the gym?|{They} / were / taken away / for / safety checks / {.}|took away=Use the past participle taken away after were.
+workplace|How did that chair get into the hall?|it / was / left there / by / the delivery team / {.}
+shopping|Why can't I order those boots today?|the last pair / was / sold / over / the weekend / {.}|were=The head of the subject is the singular pair.
+movies|Where did the crew film the final scene?|it / was / filmed / near / Lake Erie / {.}
+restaurants|Why isn't the patio open?|the chairs / were / moved / into / the dining room / {.}|was=The chairs is plural.
+internships|When did the company announce the changes?|the changes / were / announced / on / my first day / {.}|announce=Were needs the participle announced in the passive.
+assignments|Who drew the pictures for your poster?|{They} / were / drawn / by / one of my classmates / {.}|drew=Use drawn, the past participle, after were.
+
+# compare-things|comparisons,adverbs|Put the comparative form before than when you name what you are comparing it with.|Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.|The train is faster than the bus.~The second seat is more comfortable than the first.
+transit|Should we leave by bus or take the ferry?|{The ferry} / is / faster / than / the bus / {at this hour.}|then=Use than to introduce the other option.
+campus|Which hall is closer to the science building?|{West Hall} / is / much / closer / than / East Hall / {.}|more=Closer already carries the comparative ending.
+technology|What do you think of the new laptop?|it's / lighter / than / the one / I used before / {.}|more lighter=Don't add more to lighter.
+sports|Was this trail harder than the one last week?|this trail / was / steeper / than / last week's trail / {.}
+shopping|Which coat do you think I should buy?|{The blue one} / looks / warmer / than / the black one / {.}|warmest=Use warmer when comparing two coats with than.
+restaurants|Should I order the bean soup or the chili?|the bean soup / is / less spicy / than / the chili / {.}|then=Use than, not then, for the comparison.
+classes|How does online class compare with last term?|{It's} / more convenient / than / taking / the bus / to class / {.}|most convenient=Use the comparative more convenient with than.
+movies|Would you watch the second movie again?|{I thought} / it / was / funnier / than / the first one / {.}|more funnier=Funnier already means more funny.
+travel|Is it cheaper to stay near the airport?|the rooms / are / usually / cheaper / than / the ones downtown / {.}
+music|Did you like the second singer better?|her voice / was / much / clearer / than / the first singer's / {.}|most clear=Use clearer to compare two voices with than.
+
+# relative-people-things|relative_clauses,agreement|Put the description right after the person or thing it describes. Who usually points to a person.|A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.|The neighbor who found my keys called me.~The bag that has the red strap is mine.
+campus|Who's running the tour this morning?|{The student} / who / answered / our emails / is leading / the tour / {.}|which=Use who for the student.
+travel|How did you find your passport?|{The driver} / who / found / my passport / called / the hotel / {.}|he=Who is already the subject of found.
+music|Who's bringing the extra guitar?|{The neighbor} / who / lives / upstairs / is bringing / it / {.}|which=Use who to describe a person.
+shopping|Which bag did you say was yours?|the bag / that / has / the striped handle / is / mine / {.}|who=Use that for a bag, not who.
+workplace|Who can help me with the printer?|{The person} / who / fixed / it yesterday / works / on this floor / {.}
+classes|Which computer should I use?|{The computer} / that / has / a blue sticker / is / available / {.}|who=Use that for the computer.
+movies|Which actor did the audience seem to like best?|the / actor / who / played / the grandmother / got / the loudest applause / {.}|which=Use who for the actor.
+restaurants|Which dish did you order last time?|{I ordered} / the dish / that / comes / with / grilled vegetables / {.}|come=The dish is singular, so the description uses comes.
+social|Who's going to take photos at the party?|{The friend} / who / took / our team photos / will take / them / {.}
+personal|Who brought your phone back?|{The woman} / who / found / it / on the bus / brought it back / {.}|she=Who already acts as the subject of found.
+
+# embedded-wh-basics|embedded_questions,noun_clauses|After a phrase like do you know, use normal statement order inside the question: subject, then verb.|In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.|Do you know when the pool closes?~Can you tell me where the entrance is?
+libraries|I'm returning these books before class.|do / you / know / where / the return desk / is / {?}|does=Does doesn't belong in the embedded where clause.
+registration|The registration page won't load.|can / you / tell me / {when} / the system / opens / {?}|does open=Use the system opens in this embedded question.
+transit|They moved the airport shuttle stop.|could / you / tell me / where / the new stop / is / {?}
+sports|I want to get to the arena before warmups.|do / you / know / when / the doors / open / {?}|opens=The plural doors takes open.
+technology|I'd like to make a copy of this video.|can / you / show / me / how / this button / works / {?}|does work=Inside the question, use this button works.
+restaurants|We can still meet at the food truck tonight.|do / you / know / what time / it / closes / {?}|does close=Use it closes in the inner question.
+music|They're selling tickets for the school musical.|can / you / tell me / how much / a ticket / costs / {?}|cost=The singular a ticket takes costs here.
+workplace|I have to send the package before lunch.|{Do you know} / how / the courier / gets / into / this building / {?}
+campus|I haven't met the new club advisor.|do / you / know / where / her office / is / {?}|are=Her office is singular and takes is.
+travel|The train is running on a holiday schedule.|{Do you know} / when / the last train / leaves / for / Boston / {?}|leave=The last train takes leaves.
+
+# time-conjunctions|complex_sentences,prepositions|Use when, before, or after to link a time to a complete idea with a subject and verb.|A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.|We can talk when the movie ends.~I'll call you after I get home.
+plans|What time do you want to meet tomorrow?|{Let's meet} / right / after / your class / ends / {.}
+restaurants|Should I put the food away now?|{Wait} / until / the soup / cools / down / {.}|cool=The soup is singular and needs cools.
+campus|When can we look over the room?|{We can go in} / as soon as / the event / is / over / {.}
+personal|When will you send me the pictures?|{I'll send them} / when / I / get / home tonight / {.}|will get=After when, use get to talk about this future time.
+travel|What do you want me to do at the hotel?|{Text me} / when / the front desk / gives / you your key / {.}|will give=In this time clause, use gives, not will give.

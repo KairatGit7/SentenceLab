@@ -1,0 +1,1750 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "toefl-a2-v2",
+    "title": "TOEFL iBT · A2",
+    "scope": "task",
+    "created": "2026-12-04"
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "yes-no-be",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "yes-no-be-01",
+            "prompt": "The next bus is coming.",
+            "template": "[[1]] [[2]] [[3]] on this [[4]]?",
+            "bank": [
+              "is",
+              "bus",
+              "the back door",
+              "are",
+              "open"
+            ],
+            "answers": [
+              0,
+              2,
+              4,
+              1
+            ],
+            "correct_sentence": "Is the back door open on this bus?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "transit",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {
+                "are": "The subject the back door is singular."
+              }
+            }
+          },
+          {
+            "id": "yes-no-be-02",
+            "prompt": "We can set up in one of the study rooms.",
+            "template": "[[1]] [[2]] [[3]] [[4]] already [[5]]?",
+            "bank": [
+              "clean",
+              "that room",
+              "are",
+              "is",
+              "in",
+              "the tables"
+            ],
+            "answers": [
+              2,
+              5,
+              4,
+              1,
+              0
+            ],
+            "correct_sentence": "Are the tables in that room already clean?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "campus",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {
+                "is": "Tables is plural and needs are."
+              }
+            }
+          },
+          {
+            "id": "yes-no-be-03",
+            "prompt": "There's a soup and a salad on the lunch menu.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "is",
+              "with",
+              "served",
+              "bread",
+              "the soup"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              1,
+              3
+            ],
+            "correct_sentence": "Is the soup served with bread?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "restaurants",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "yes-no-be-04",
+            "prompt": "I'm bringing a keyboard to practice.",
+            "template": "[[1]] [[2]] [[3]] in the car [[4]] [[5]]?",
+            "bank": [
+              "room",
+              "there",
+              "for",
+              "is",
+              "are",
+              "your keyboard"
+            ],
+            "answers": [
+              3,
+              1,
+              0,
+              2,
+              5
+            ],
+            "correct_sentence": "Is there room in the car for your keyboard?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "music",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {
+                "are": "Room means space here and takes is."
+              }
+            }
+          },
+          {
+            "id": "yes-no-be-05",
+            "prompt": "The shop is having a sale.",
+            "template": "[[1]] [[2]] [[3]] on sale [[4]] [[5]]?",
+            "bank": [
+              "those boots",
+              "are",
+              "in",
+              "my size",
+              "is",
+              "still"
+            ],
+            "answers": [
+              1,
+              0,
+              5,
+              2,
+              3
+            ],
+            "correct_sentence": "Are those boots still on sale in my size?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "shopping",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {
+                "is": "Those boots is plural."
+              }
+            }
+          },
+          {
+            "id": "yes-no-be-06",
+            "prompt": "I'm on my way to our first class.",
+            "template": "[[1]] [[2]] [[3]] [[4]] as last week?",
+            "bank": [
+              "in",
+              "is",
+              "the same room",
+              "our class"
+            ],
+            "answers": [
+              1,
+              3,
+              0,
+              2
+            ],
+            "correct_sentence": "Is our class in the same room as last week?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "classes",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "yes-no-be-07",
+            "prompt": "There's a new movie at the theater downtown.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "for",
+              "suitable",
+              "the movie",
+              "is",
+              "young children"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0,
+              4
+            ],
+            "correct_sentence": "Is the movie suitable for young children?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "movies",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "yes-no-be-08",
+            "prompt": "We could have breakfast before the game.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "before",
+              "do",
+              "you",
+              "are",
+              "free",
+              "the game"
+            ],
+            "answers": [
+              3,
+              2,
+              4,
+              0,
+              5
+            ],
+            "correct_sentence": "Are you free before the game?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "plans",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {
+                "do": "Free describes you, so the question needs be, not do."
+              }
+            }
+          },
+          {
+            "id": "yes-no-be-09",
+            "prompt": "I'm inviting a few neighbors over.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "big enough",
+              "all of us",
+              "your apartment",
+              "is",
+              "for"
+            ],
+            "answers": [
+              3,
+              2,
+              0,
+              4,
+              1
+            ],
+            "correct_sentence": "Is your apartment big enough for all of us?",
+            "explanation": "Put the form of be before the subject to ask a yes-or-no question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "direct_questions",
+                "present_simple",
+                "word_order"
+              ],
+              "topic": "social",
+              "detail": "Start with is or are, name the person or thing, then add the rest of the question. Subject first usually makes a statement instead.",
+              "examples": [
+                "Is the front gate open yet?",
+                "Are the blue chairs free?"
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "present-habits",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "present-habits-01",
+            "prompt": "When can we pick up the reserved books?",
+            "template": "The library [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "eight",
+              "on weekdays",
+              "opens",
+              "at",
+              "open"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "The library opens at eight on weekdays.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "libraries",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "open": "The library is one place, so use opens."
+              }
+            }
+          },
+          {
+            "id": "present-habits-02",
+            "prompt": "Where does the shuttle stop after lunch?",
+            "template": "It [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "stops",
+              "stop",
+              "the main gate",
+              "at noon",
+              "by"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "It stops by the main gate at noon.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "campus",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "stop": "Use stops after it in the present simple."
+              }
+            }
+          },
+          {
+            "id": "present-habits-03",
+            "prompt": "Why do you bring a bag with you to that store?",
+            "template": "The store [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "charges",
+              "paper bags",
+              "for",
+              "charge",
+              "a small fee"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              1
+            ],
+            "correct_sentence": "The store charges a small fee for paper bags.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "shopping",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "charge": "The store needs the singular form charges."
+              }
+            }
+          },
+          {
+            "id": "present-habits-04",
+            "prompt": "Where do the teams practice in winter?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "uses",
+              "the gym",
+              "use",
+              "the teams",
+              "our school",
+              "next to"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              5,
+              4
+            ],
+            "correct_sentence": "The teams use the gym next to our school.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "sports",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "uses": "Teams is plural, so use does not take an -s."
+              }
+            }
+          },
+          {
+            "id": "present-habits-05",
+            "prompt": "Who handles returns at your office?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "handle",
+              "returns",
+              "at",
+              "Maya",
+              "the front desk",
+              "handles"
+            ],
+            "answers": [
+              3,
+              5,
+              1,
+              2,
+              4
+            ],
+            "correct_sentence": "Maya handles returns at the front desk.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "workplace",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "handle": "Maya is one person, so handles agrees with her name."
+              }
+            }
+          },
+          {
+            "id": "present-habits-06",
+            "prompt": "When does your band play at the cafe?",
+            "template": "Our band [[1]] [[2]] every Friday [[3]] [[4]].",
+            "bank": [
+              "plays",
+              "there",
+              "after",
+              "play",
+              "dinner"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "correct_sentence": "Our band plays there every Friday after dinner.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "music",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "play": "Here our band refers to one group, so use plays."
+              }
+            }
+          },
+          {
+            "id": "present-habits-07",
+            "prompt": "Why do you take the bus instead of driving?",
+            "template": "Parking [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "costs",
+              "my office",
+              "cost",
+              "near",
+              "too much"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              1
+            ],
+            "correct_sentence": "Parking costs too much near my office.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "transit",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "cost": "Parking is a singular activity here, so use costs."
+              }
+            }
+          },
+          {
+            "id": "present-habits-08",
+            "prompt": "What do those kids do while their parents shop?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "reads",
+              "comic books",
+              "they",
+              "the store",
+              "outside",
+              "read"
+            ],
+            "answers": [
+              2,
+              5,
+              1,
+              4,
+              3
+            ],
+            "correct_sentence": "They read comic books outside the store.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "personal",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {
+                "reads": "Use read after they, not reads."
+              }
+            }
+          },
+          {
+            "id": "present-habits-09",
+            "prompt": "How do those lights turn on at night?",
+            "template": "The lights [[1]] [[2]] when [[3]] [[4]].",
+            "bank": [
+              "by themselves",
+              "it",
+              "turn on",
+              "gets dark"
+            ],
+            "answers": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "correct_sentence": "The lights turn on by themselves when it gets dark.",
+            "explanation": "Name the subject first. In the simple present, a singular subject usually needs an ending like -s.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "agreement",
+                "present_simple"
+              ],
+              "topic": "technology",
+              "detail": "A habit or schedule often uses the simple present. One person or thing takes a form like opens; a plural subject takes the base form, like open.",
+              "examples": [
+                "The cafe opens at seven on weekdays.",
+                "The trains stop here on Sundays."
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "past-replies",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "past-replies-01",
+            "prompt": "What did you do with the suitcase?",
+            "template": "I [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "left",
+              "with",
+              "the hotel clerk",
+              "leave",
+              "it"
+            ],
+            "answers": [
+              0,
+              4,
+              1,
+              2
+            ],
+            "correct_sentence": "I left it with the hotel clerk.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "travel",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "leave": "Leave is the base form; left is the finished past action."
+              }
+            }
+          },
+          {
+            "id": "past-replies-02",
+            "prompt": "Who found your missing draft?",
+            "template": "My partner [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "a pile of papers",
+              "under",
+              "found",
+              "find",
+              "it"
+            ],
+            "answers": [
+              2,
+              4,
+              1,
+              0
+            ],
+            "correct_sentence": "My partner found it under a pile of papers.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "assignments",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "find": "Found is the past form of find."
+              }
+            }
+          },
+          {
+            "id": "past-replies-03",
+            "prompt": "How did you get those shelves home?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "from",
+              "our neighbor",
+              "borrowed",
+              "we",
+              "a truck"
+            ],
+            "answers": [
+              3,
+              2,
+              4,
+              0,
+              1
+            ],
+            "correct_sentence": "We borrowed a truck from our neighbor.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "shopping",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "past-replies-04",
+            "prompt": "Where did you put the receipt?",
+            "template": "I [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "in",
+              "stuck",
+              "it",
+              "my coat pocket",
+              "stick"
+            ],
+            "answers": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "I stuck it in my coat pocket.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "restaurants",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "stick": "Stuck is the past form here."
+              }
+            }
+          },
+          {
+            "id": "past-replies-05",
+            "prompt": "Did you bring your camera on the walk?",
+            "template": "[[1]] [[2]] [[3]] but left it [[4]] [[5]].",
+            "bank": [
+              "the car",
+              "brought",
+              "in",
+              "I",
+              "my camera",
+              "bring"
+            ],
+            "answers": [
+              3,
+              1,
+              4,
+              2,
+              0
+            ],
+            "correct_sentence": "I brought my camera but left it in the car.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "hobbies",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "bring": "Use brought for a finished action without did."
+              }
+            }
+          },
+          {
+            "id": "past-replies-06",
+            "prompt": "Who sent the notes from the meeting?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "sent",
+              "send",
+              "them",
+              "to",
+              "the whole team",
+              "Avery"
+            ],
+            "answers": [
+              5,
+              0,
+              2,
+              3,
+              4
+            ],
+            "correct_sentence": "Avery sent them to the whole team.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "workplace",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "send": "Sent is the past form of send."
+              }
+            }
+          },
+          {
+            "id": "past-replies-07",
+            "prompt": "How did you hear about that film?",
+            "template": "My cousin [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "in",
+              "the local paper",
+              "read",
+              "a review"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              1
+            ],
+            "correct_sentence": "My cousin read a review in the local paper.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "movies",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "past-replies-08",
+            "prompt": "What happened to the extra cupcakes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "them",
+              "home",
+              "after lunch",
+              "my neighbors",
+              "take",
+              "took"
+            ],
+            "answers": [
+              3,
+              5,
+              0,
+              1,
+              2
+            ],
+            "correct_sentence": "My neighbors took them home after lunch.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "personal",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "take": "Took is the past form of take."
+              }
+            }
+          },
+          {
+            "id": "past-replies-09",
+            "prompt": "Where's the umbrella I loaned you?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "it",
+              "the lecture hall",
+              "forget",
+              "forgot",
+              "I",
+              "in"
+            ],
+            "answers": [
+              4,
+              3,
+              0,
+              5,
+              1
+            ],
+            "correct_sentence": "I forgot it in the lecture hall.",
+            "explanation": "Put the subject before the past-tense verb, then add what happened and any necessary details.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "past_simple",
+                "word_order"
+              ],
+              "topic": "campus",
+              "detail": "Use the past form for a finished action. An irregular verb changes form: leave becomes left and bring becomes brought. A simple statement does not need did before a past verb.",
+              "examples": [
+                "He found his wallet under the seat.",
+                "I brought the tickets to class yesterday."
+              ],
+              "distractor_notes": {
+                "forget": "Forgot is the past form of forget."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "articles-and-count",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "articles-and-count-01",
+            "prompt": "What did you get with your sandwich?",
+            "template": "[[1]] [[2]] [[3]] [[4]] with it.",
+            "bank": [
+              "an",
+              "I",
+              "ordered",
+              "bowl of soup",
+              "a"
+            ],
+            "answers": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "correct_sentence": "I ordered a bowl of soup with it.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "restaurants",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "an": "Bowl begins with a consonant sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-02",
+            "prompt": "What did you bring back from your trip?",
+            "template": "I bought [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "at",
+              "a",
+              "an",
+              "old map",
+              "a street market"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              4
+            ],
+            "correct_sentence": "I bought an old map at a street market.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "travel",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "a": "Old begins with a vowel sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-03",
+            "prompt": "What do you need for that lamp?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "an",
+              "this lamp",
+              "a",
+              "extra battery",
+              "need",
+              "I",
+              "for"
+            ],
+            "answers": [
+              5,
+              4,
+              0,
+              3,
+              6,
+              1
+            ],
+            "correct_sentence": "I need an extra battery for this lamp.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "technology",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "a": "Extra starts with a vowel sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-04",
+            "prompt": "What are you taking to the new student event?",
+            "template": "I'm bringing [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "an",
+              "large box",
+              "name tags",
+              "of",
+              "a"
+            ],
+            "answers": [
+              4,
+              1,
+              3,
+              2
+            ],
+            "correct_sentence": "I'm bringing a large box of name tags.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "campus",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "an": "Large starts with a consonant sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-05",
+            "prompt": "What kind of bag did you find?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "with",
+              "I",
+              "a",
+              "backpack",
+              "two pockets",
+              "found"
+            ],
+            "answers": [
+              1,
+              5,
+              2,
+              3,
+              0,
+              4
+            ],
+            "correct_sentence": "I found a backpack with two pockets.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "shopping",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "articles-and-count-06",
+            "prompt": "What did Sam bring to the picnic?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "acoustic guitar",
+              "to",
+              "brought",
+              "Sam",
+              "the picnic",
+              "an",
+              "a"
+            ],
+            "answers": [
+              3,
+              2,
+              5,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "Sam brought an acoustic guitar to the picnic.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "hobbies",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "a": "Acoustic starts with a vowel sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-07",
+            "prompt": "What did they give you at the front desk?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "an",
+              "visitor badge",
+              "me",
+              "gave",
+              "a",
+              "they"
+            ],
+            "answers": [
+              5,
+              3,
+              2,
+              4,
+              1
+            ],
+            "correct_sentence": "They gave me a visitor badge.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "workplace",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "an": "Visitor starts with a consonant sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-08",
+            "prompt": "What did you write the directions on?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "an",
+              "a",
+              "index card",
+              "wrote them",
+              "I",
+              "on"
+            ],
+            "answers": [
+              4,
+              3,
+              5,
+              0,
+              2
+            ],
+            "correct_sentence": "I wrote them on an index card.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "personal",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {
+                "a": "Index starts with a vowel sound."
+              }
+            }
+          },
+          {
+            "id": "articles-and-count-09",
+            "prompt": "What kind of bike does your brother have?",
+            "template": "He rides [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "blue wheels",
+              "with",
+              "road bike",
+              "a"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "He rides a road bike with blue wheels.",
+            "explanation": "Use a or an before one countable thing when you are introducing it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "articles",
+                "objects"
+              ],
+              "topic": "sports",
+              "detail": "Choose a before a consonant sound and an before a vowel sound. Listen to the first sound, including the sound of any adjective before the thing.",
+              "examples": [
+                "She ordered an iced tea with lunch.",
+                "I found a used bike online."
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "simple-modal",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "simple-modal-01",
+            "prompt": "I'm having trouble seeing the board.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "to",
+              "I",
+              "can",
+              "to move",
+              "the front row",
+              "move"
+            ],
+            "answers": [
+              2,
+              1,
+              5,
+              0,
+              4
+            ],
+            "correct_sentence": "Can I move to the front row?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "classes",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "to move": "Can takes the base verb move without to."
+              }
+            }
+          },
+          {
+            "id": "simple-modal-02",
+            "prompt": "We haven't decided what to order.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "one of",
+              "we",
+              "these dishes",
+              "share",
+              "can"
+            ],
+            "answers": [
+              4,
+              1,
+              3,
+              0,
+              2
+            ],
+            "correct_sentence": "Can we share one of these dishes?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "restaurants",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "simple-modal-03",
+            "prompt": "We're leaving for the beach early tomorrow.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "should",
+              "a towel",
+              "I",
+              "for you",
+              "bring",
+              "bringing"
+            ],
+            "answers": [
+              0,
+              2,
+              4,
+              1,
+              3
+            ],
+            "correct_sentence": "Should I bring a towel for you?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "plans",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "bringing": "After should, use bring, not bringing."
+              }
+            }
+          },
+          {
+            "id": "simple-modal-04",
+            "prompt": "I can't carry both speakers by myself.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "helps",
+              "you with",
+              "I",
+              "can",
+              "one of them",
+              "help"
+            ],
+            "answers": [
+              3,
+              2,
+              5,
+              1,
+              4
+            ],
+            "correct_sentence": "Can I help you with one of them?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "music",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "helps": "Help must be in its base form after can."
+              }
+            }
+          },
+          {
+            "id": "simple-modal-05",
+            "prompt": "The coach wants us there before seven.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "can",
+              "outside",
+              "meet",
+              "we",
+              "the gym"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "correct_sentence": "Can we meet outside the gym?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "sports",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "simple-modal-06",
+            "prompt": "This sweater is a little too small.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "up",
+              "can",
+              "the next size",
+              "try on",
+              "trying on",
+              "I"
+            ],
+            "answers": [
+              1,
+              5,
+              3,
+              2,
+              0
+            ],
+            "correct_sentence": "Can I try on the next size up?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "shopping",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "trying on": "After can, use try on."
+              }
+            }
+          },
+          {
+            "id": "simple-modal-07",
+            "prompt": "I left my charger at home.",
+            "template": "[[1]] [[2]] [[3]] [[4]] for  [[5]]?",
+            "bank": [
+              "borrows",
+              "a few minutes",
+              "can",
+              "I",
+              "your charger",
+              "borrow"
+            ],
+            "answers": [
+              2,
+              3,
+              5,
+              4,
+              1
+            ],
+            "correct_sentence": "Can I borrow your charger for  a few minutes?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "technology",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "borrows": "Can needs the base form borrow."
+              }
+            }
+          },
+          {
+            "id": "simple-modal-08",
+            "prompt": "The lecture hall is locked.",
+            "template": "[[1]] [[2]] [[3]] here or [[4]] [[5]]?",
+            "bank": [
+              "back",
+              "should",
+              "wait",
+              "go",
+              "we"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              3,
+              0
+            ],
+            "correct_sentence": "Should we wait here or go back?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "campus",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "simple-modal-09",
+            "prompt": "I'm running a little late.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "me",
+              "to save",
+              "can",
+              "a seat",
+              "save",
+              "you"
+            ],
+            "answers": [
+              2,
+              5,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "Can you save me a seat?",
+            "explanation": "Put the modal before the subject in a question. Use the base form of the next verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "A2",
+              "tags": [
+                "modals",
+                "direct_questions"
+              ],
+              "topic": "social",
+              "detail": "Words like can and should express ability, permission, or advice. You don't add do to make this question. Use can open, not can opens or can to open.",
+              "examples": [
+                "Can you close the window?",
+                "Should we bring our own towels?"
+              ],
+              "distractor_notes": {
+                "to save": "Can does not take an infinitive with to."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

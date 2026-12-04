@@ -1,0 +1,143 @@
+# indirect-choice|whether_if,embedded_questions,noun_clauses|Use if or whether to introduce a yes-or-no question inside a sentence. Keep the subject before its verb.|The first part tells us who wants the information. The second part is the question being asked. In I don't know whether the pool is open, don't switch is and the pool as you would in a direct question.|Could you check whether the seats are numbered?~I asked if the clinic was open.
+registration|They might drop the early lab section.|do / you / know / whether / enough students / have / signed up / {?}
+restaurants|They don't take bookings online.|could / you / ask / if / they still have / a table outside / {?}
+travel|My passport expires in five months.|I / need / to check / whether / that's / a / problem / {for this trip.}
+transit|The schedule only shows weekday stops.|{Could you check} / if / the bus / also stops / by the hospital / {on Sundays?}
+workplace|The key card stopped working yesterday.|{Can you find out} / whether / my card / still / works / {on the side door?}|does my card=Use the ordinary subject–verb order after whether.
+campus|A table by the library might work for the club fair.|{I'm not sure} / whether / we're / allowed / to / set up / there / {.}|are we=This would be direct question order.
+shopping|The label is missing from these jeans.|can / you / check / if / these jeans / are on sale / {?}
+movies|The film is almost three hours long.|{I wonder} / if / the theater / has / an intermission / {for this one.}|does the theater=The embedded question keeps the subject first.
+music|The sound check starts at five.|{I asked} / whether / any equipment / would be / available / {before then.}|would any equipment=That's direct-question order rather than embedded order.
+study_groups|We can book another room if this one is too noisy.|could / you / see / if / the room next door / is free / {?}|is the room=After if, put the room before is.
+
+# embedded-infinitives|embedded_questions,gerunds_infinitives|A question word can be followed by to plus the base verb when someone is deciding what action to take.|A reply like I don't know which door to use asks for a choice. Put the object of which next to which. Then use to and the verb. Which to use door separates words that belong together.|I can't decide which bus to take.~Can you show me where to park?
+registration|Have you picked your electives for next term?|{I haven't decided} / which / art class / to / take / {yet.}|taking=In this pattern, use to take after which art class.
+technology|Why haven't you shared the spreadsheet?|I / wasn't / sure / how / to / give / everyone access / {.}
+campus|Have you figured out the best route between buildings?|{I still need to work out} / where / to / cross / the street / {.}
+shopping|Can you help me choose a backpack?|I / don't know / which / size / to buy / {.}|buying=Use to buy after which size.
+assignments|My report has three empty pages at the end.|could / you / show me / how / to / remove / them / {?}
+sports|Why did you miss the start of practice?|I / didn't know / which / gate / to go through / {.}
+restaurants|They gave us two menus.|{I'm not sure} / which / menu / to / order / from / {.}|ordering from=Use to order from after which menu.
+hobbies|I want to join the sewing club.|do / you / know / what / to / bring / to the first meeting / {?}
+travel|Why are you calling the rental desk?|I / need / to ask / where / to / drop off / the car / {.}
+workplace|I'm putting together the guest list.|can / you / tell / me / who / to / invite / {?}|inviting=Use to invite after who; who is the person invited.
+
+# relative-long-subject|relative_clauses,agreement|A description can come between the subject and its main verb. Make the main verb agree with the subject, not the nearest noun.|Read the main sentence without the description first. In the desks that lean against the wall are heavy, the subject is desks, not wall. Then put the description back after desks.|The boxes that hold the old photos are heavy.~The chair that has loose wheels is mine.
+internships|How did the new hires do in orientation?|{The interns} / who / led / the / group activities / were / {well prepared.}|was=The subject of the main clause is the interns.
+campus|Which entrance can I use after six?|{The door} / that / faces / the tennis courts / is / {open late.}|are=The verb agrees with door, not courts.
+libraries|Can we move the shelves with the reference books?|{The shelves} / that / hold / those / books / are / {attached to the wall.}|is=The shelves is plural.
+restaurants|How were the dishes you shared?|{The noodles} / that / came / with the vegetables / were / {excellent.}|was=The main subject is noodles.
+sports|Are any of our old uniforms still usable?|{The jerseys} / we / wore / during practice / are / {still in good shape.}|is=Jerseys is the plural subject of are.
+travel|What did you think of the ride to the lake?|{The ferry} / that / takes / visitors / across / is / {surprisingly quiet.}
+shopping|Will that box fit in your car?|the / box / that / contains / the / dishes / is / {too wide.}|are=The head of the subject is box, not dishes.
+music|How did the sound equipment perform?|{The speakers} / that / we / borrowed / from / the school / were / {loud enough.}
+workplace|Where did the visitors go?|{The group} / that / toured / the offices / is / {in the lobby now.}|are=In American English this group is treated as one unit here.
+study_groups|Why is the study group moving online?|{The room} / where / we / hold / our / meetings / is / {being painted.}|are=Room is singular even though meetings is plural.
+
+# passive-in-progress|passive,embedded_questions|For an action in progress, use is or are plus being and the past participle in the passive.|In is being repaired, being shows the work is going on and repaired shows the subject receives it. An embedded question keeps the subject before is or are.|The lobby is being painted.~Do you know where the boxes are being stored?
+campus|A lot of the classrooms are closed this week.|the / classrooms / near the elevator / are / being / repainted / {.}
+workplace|They've moved this afternoon's training.|could / you / tell me / where / the training / is / being held / {?}|does=This passive form uses is.~is the training=The subject comes first in the embedded question.
+transit|Why are we getting off at a different stop?|{The main stop} / is / being / moved / to / the other side / {of the street.}|moving=Is being needs the participle moved here.
+sports|When will this lane be open again?|it / is / being / checked / for cracks / {.}|checking=The lane receives the action, so use checked.
+restaurants|Can we sit outside for lunch?|{The patio} / is / being / cleaned / at the moment / {.}
+technology|Why can't I open the file right now?|{It} / is / being / copied / to another drive / {.}|copy=Use copied after is being.
+libraries|They closed the study room this morning.|{Do you know} / why / the study room / is / being / inspected / {?}
+movies|Why are there cameras outside the store?|a / scene / is / being / filmed / out there / {.}
+travel|Do we need to pick up our bags upstairs?|{Our bags} / are / being / brought / to the lobby / {.}|is=Bags is plural.
+assignments|Where can we see the other groups' posters?|{The posters} / are / being / displayed / in the main hall / {.}|displaying=The posters receive the action, so use displayed.
+
+# reported-questions|indirect_speech,embedded_questions,past_simple|When you report a question, keep the question word but put the subject before the verb inside the reported question.|Say she asked where I was, not she asked where was I. A past reporting verb often goes with a past form in the reported part when we describe the past scene.|He asked where the washrooms were.~She wanted to know when the show started.
+workplace|What did the new hire want to know?|she / asked / where / the / team / met / {on Mondays.}
+travel|What did the hotel clerk ask when you checked in late?|he / wanted / to know / when / our / flight / arrived / {.}|did our flight=This is not a direct question.
+study_groups|What did Ren want to know about the outline?|{Ren asked} / how much / our group / had / left to write / {.}|had our group=Keep our group before had in reported speech.
+social|What did she ask about the invitation?|she / asked / whether / I / was / planning / to come / {.}
+movies|What did your brother say about the tickets?|{He asked} / where / we / bought / the tickets / {.}|did we buy=That is direct question order.
+classes|What did the student ask about the lesson?|{He wanted to know} / how long / the video / was / supposed to be / {.}|was the video=Subject first: the video was supposed to be.
+campus|What did the visitor at the desk want to know?|they / asked / what / time / the / evening shuttle / left / {.}
+hobbies|What did your neighbor ask about the garden?|{She asked} / which / plants / we / grew / in / the shade / {.}|did we grow=Don't use did to report the question inside a sentence.
+technology|What did the technician ask about your phone?|{He wanted to know} / when / the screen / had / stopped working / {.}|had the screen=The subject the screen comes before had.
+internships|What did your supervisor ask before you left?|{She asked} / whether / I / needed / a ride / {to the station.}
+
+# earlier-past|past_perfect,complex_sentences|Use had with a past participle to mark an action completed before another past event.|Start by identifying the later past event. Use had plus the participle for the earlier event when you need to make that order clear. Say had left, not had leave or had went.|The meeting had ended by the time we arrived.~I had already paid when she offered to help.
+travel|Why didn't you get to see the waterfall?|{By the time we arrived,} / the / park / had / already / closed / {.}|close=Had needs the participle closed.|the / park / had / closed / already
+campus|Were there any seats when you got to the lecture?|{When I got there,} / the / front rows / had / all / filled up / {.}
+assignments|Why did you send a second attachment?|{I realized} / I / had / attached / the wrong version / {.}|attach=Use attached after had.
+transit|Did you catch the last shuttle?|{By the time} / I / reached / the stop / {, the shuttle} / had / already / left / {.}|leave=Use left as the participle.|I / reached / the stop / had / left / already
+music|Were you surprised at the song choice?|I / had / heard / them rehearse it / {the day before.}|hear=Had needs heard here.
+workplace|Why wasn't Amy on the call?|{She} / had / gone / home / before / the / call / {began.}
+shopping|Why was the cashier confused about the return?|I / had / thrown away / the receipt / before / I came in / {.}|threw away=Thrown away goes with had.
+social|How did everyone know the plans had changed?|{By the time I called,} / the host / had / already / texted / the / group / {.}||the host / had / texted / the / group / already
+technology|Why did restoring the laptop take so little time?|I / had / backed up / my / files / {before} / it / crashed / {.}
+personal|How come Mia didn't meet the new neighbors?|{They} / had moved / out / before / she / got back / {.}|has moved=This action took place before a past event, got back; use had.
+
+# express-a-view|that_clauses,noun_clauses,agreement|After a verb like think or believe, that can introduce a complete idea. Put the subject before the verb inside it.|In I think that the plan will work, the part after that is a whole idea: the plan will work. Don't reverse will and the plan the way you would in a direct question.|We believe that the library should stay open later.~I think that your plan will work.
+classes|Do you think the new deadline is realistic?|I / believe / that / most students / can / finish / on time / {.}
+workplace|Should we move the meeting online?|{I think} / that / a video call / would work / better / {.}
+restaurants|Why has the cafe stopped serving lunch?|{I heard} / that / the owner / can't / find / enough / staff / {.}|what=Heard that introduces the information you heard.
+social|Why did you suggest that we eat outside?|{I thought} / that / everyone / would enjoy / the fresh air / {.}
+registration|Why hasn't the new course appeared on the list?|{I suspect} / that / it's / still / waiting / {for} / approval / {.}||that / it's / waiting / still / approval
+study_groups|What's your impression of the first chapter?|{I think} / that / the first few pages / explain / the main idea / {.}|explains=Pages is plural and takes explain.
+technology|Should we post the link in the group chat?|I / think / that / posting it there / would save / everyone time / {.}
+internships|Do you think the internship can run past August?|{The coordinator said} / that / we / could / extend / it / by / a week / {.}|could we=This is a statement inside the sentence, not a question.
+campus|Why can't we put up our posters today?|{They told us} / that / the notice board / was / already / full / {.}|were=Notice board is singular.
+sports|Why are you changing shoes before the game?|{I've noticed} / that / my new shoes / grip / the floor / better / {.}|grips=The subject shoes is plural.
+
+# real-conditions|conditionals,complex_sentences|Use if with a present verb for a possible future situation. Put will or can in the part that gives the result or suggestion.|An if clause gives a condition: it says when the other event is possible. In we can leave if the rain stops, the condition uses stops, not will stop.|If the room is free, we can go in.~I'll call you if the shipment arrives.
+plans|Can we go bike riding this afternoon?|{If} / the weather / improves / {, we} / can / ride / along the river / {.}|will improve=This possible future condition uses improves.
+study_groups|What should we do if the room's occupied?|we / can / meet upstairs / {if} / the other group / stays late / {.}|will stay=Use stays in this if clause.
+workplace|Do we need to order more paper now?|{If} / there / is / enough left / {, we} / can wait / another week / {.}|will be=The condition uses is.
+travel|How can we get into town from the hotel?|{We can take the bus if} / the / front desk / has / a copy / of / the / schedule / {.}
+transit|Will you make it to class before noon?|{I'll be there} / on time / {if} / the train / leaves / on schedule / {.}|will leave=Use leaves after if for this condition.
+restaurants|Are you still bringing dessert tomorrow?|{If} / the bakery / is / open / {, I'll bring} / some / lemon cake / {.}
+technology|What should I do if I can't connect?|{Try again later if} / the / network / goes / down / {.}|will go=The if clause uses goes, not will go.
+shopping|Should we pay for delivery?|we / can pick it up / ourselves / {if} / it / fits / in the car / {.}|will fit=Fit is the condition; use fits here.
+music|Can we play one more song at the end?|{If} / there's / enough time / {, we} / can / play / another one / {.}
+hobbies|Are you starting the second puzzle tonight?|{I'll start it} / {if} / I / finish / the first one / before / dinner / {.}|will finish=The condition uses finish without will.
+
+# preposition-patterns|prepositions,objects|Use the preposition that belongs with the verb in this meaning. Some verbs take their object directly.|Wait for someone and listen to someone include a preposition. Discuss something does not take about before its subject matter; talk about something does. Check which verb the sentence uses.|We discussed the changes with our advisor.~You can rely on Jade for a quick reply.
+study_groups|What do we need to cover before everyone goes?|{We need to discuss} / our notes / {first, then} / decide / on / a topic / {.}|about=Discuss takes its object directly.
+travel|Are you checking in or waiting out here?|I / need / to wait / for / my / sister / {in the lobby.}
+workplace|Why are you scrolling through our old message thread?|{I'm looking} / for / the / records / that / our manager / requested / {.}|to=Look for means try to find; look to doesn't introduce the thing you are searching for here.
+music|What helped you learn the rhythm?|{I listened} / to / the / recording / {again} / with / my / headphones / on / {.}|at=Use listen to for the sound you pay attention to.
+social|Can I count on Lena to bring the plates?|you / can / rely / on / her / to bring / them / {.}
+classes|What exactly does the grade depend on?|{It depends} / on / how well / you / answer / the last question / {.}|in=Depend takes on in this sense.
+shopping|Why did you give the jacket away?|{It} / didn't / suit / my / style / {after all.}|to my=Suit takes its object directly; don't add to.
+campus|What did the event organizers complain about?|{They complained} / about / the noise / from / the room next door / {.}|for=Use complain about to name the problem.
+sports|When do you find out if you're on the team?|{I'm waiting} / for / the / coach / to send / an / email / {.}|at=Wait for introduces the person you are waiting to hear from.
+personal|Why did you call the building office?|{I wanted to ask} / about / the leak / above / my kitchen window / {.}|for=Ask about requests information; ask for requests something itself.
+
+# verbs-with-people|gerunds_infinitives,objects,modals|Some verbs put a person right after the verb, then add an action. Check whether that second action needs to.|Allow or remind someone to do something uses to. Let or make someone do something normally doesn't. The person between the verbs is the one who does the second action.|The coach let us leave early.~My friend reminded me to bring the key.
+campus|How did you get a closer look at the archive?|{The librarian} / allowed / us / to touch / the old drawings / {.}|touch=Allow someone is followed by to touch.
+internships|What advice did your supervisor give you?|she / encouraged / me / to / speak up / during / meetings / {.}|speaking up=Encourage someone to do something needs to.~I=After encouraged, the person takes the object form me.
+workplace|Why did you check that door twice?|{Our manager} / made / me / check / the lock / again / {.}|to check=Active made someone takes check without to.
+study_groups|How did the tutor help you finish the outline?|{She helped} / me / choose / examples / {that fit} / my / argument / {.}
+social|What did you do when the guests arrived early?|I / let / them / wait / in / the front room / {.}|to wait=Let them takes wait without to.
+technology|What did changing that setting do?|it / allowed / me / to hear / the alerts / {.}|hear=After allowed me, use to hear.
+travel|How did you remember to weigh your suitcase?|{The airline} / reminded / me / to weigh it / in a text / {.}|weigh it=Remind someone to do something needs to.
+sports|Why did you end up practicing indoors?|{The coach} / made / us / stay / inside / {because of the heat.}|to stay=Made us stay does not take to.~we=After made, the person takes the object form us.
+restaurants|What did the cashier tell you about your order?|{She told} / me / to pick it up / from / the side window / {.}|pick it up=Use to after told me to give an instruction.
+personal|Why didn't you unpack your bags yet?|{My neighbor} / asked / me / to move / my car / {first.}|move=Ask someone to do something needs to.
+
+# question-vs-clause|direct_questions,embedded_questions,adverbs|In a direct question, move the helping verb before the subject. Leave subject–verb order inside any question that is part of it.|In where have you been, have comes before you. In can you tell me where you have been, can comes before you in the outer question but have stays after you in the inner part.|How long have you lived here?~Could you tell me where the bus stops?
+campus|That science club looks interesting.|how long / have / you / been / a member / {?}|you have=This is a direct question, so have goes before you.
+travel|I didn't recognize that neighborhood name.|where / have / you / heard / it / before / {?}|you have=Have goes before you in a direct question.
+music|I only know two songs on that album.|which ones / have / you / listened / to / {?}|you have=The helping verb have moves before the subject in this question.
+technology|I think the printer is back online.|have / you / been able / to print / a test page / {?}
+libraries|I'd like to renew these loans online.|could / you / tell me / when / they / are due / {?}|are they=That is the order of a direct inner question, not the embedded when they are due.
+classes|Everyone is waiting for feedback on the quiz.|has / the instructor / posted / the grades / {yet?}|have=The instructor is singular and takes has.
+restaurants|I've always wondered how they make this sauce.|have / you / ever / tried / making it / at home / {?}
+sports|My brother just joined a basketball league.|how often / has / his team / practiced / so far / {?}|his team has=In a direct question move has ahead of his team.
+shopping|The store has some cameras marked down.|how much / has / this model / gone down / in price / {?}
+personal|This number no longer works.|when / did / you / change / your phone number / {?}|changed=Use change after did.
+
+# locating-adverbs|adverbs,word_order,present_perfect|Put an adverb such as already or never where it naturally modifies the action. With have plus a participle it often goes in the middle.|We've already paid puts already after have and before paid. With a simple action verb, say I usually walk. With be, say the door is usually open. Some adverbs allow more than one position.|We've never taken that route.~The door is usually locked after six.
+travel|Should I buy tickets for you too?|{No, we've} / already / booked / ours / online / {.}||booked / ours / online / already
+campus|How often is the ramp icy in the morning?|{The ramp} / is / usually / icy / before dawn / {.}
+workplace|How long does it take them to answer emails?|{They} / usually / reply / within / a few hours / {.}||reply / within / a few hours / usually
+restaurants|Do you recommend the noodles here?|{I've} / never / ordered / the noodles / here / {.}
+sports|Did you already put away the cones?|{Yes, I've} / already / put / them / in the shed / {.}||put / them / in the shed / already
+shopping|Is this store always this busy?|{It's} / usually / a lot quieter / on / weekdays / {.}
+music|Have you ever played this piece live?|{I've} / only / played it / once / in public / {.}
+technology|Does the computer always do this when it starts up?|it / sometimes / freezes / after / an update / {.}||sometimes / it / freezes / after / an update~it / freezes / after / an update / sometimes
+study_groups|Have you used those study cards before?|{We've} / never / tried / reviewing / with flash cards / {.}
+personal|Has Casey been to your new apartment?|{Casey has} / already / come / by / to see it / {.}||come / by / to see it / already

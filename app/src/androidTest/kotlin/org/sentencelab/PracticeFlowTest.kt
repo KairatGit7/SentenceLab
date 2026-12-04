@@ -1,9 +1,8 @@
 package org.sentencelab
 
-import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
-import androidx.core.os.LocaleListCompat
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
 import org.junit.Rule
@@ -16,7 +15,7 @@ class PracticeFlowTest {
     @get:Rule val ui = createAndroidComposeRule<MainActivity>()
 
     private val item by lazy {
-        ui.activity.assets.open("packs/core-a2-v1.json").bufferedReader().use { PackCodec.read(it.readText()) }
+        ui.activity.assets.open("packs/toefl-a2-v2.json").bufferedReader().use { PackCodec.read(it.readText()) }
             .writing.tasks.first().items.first()
     }
 
@@ -32,6 +31,9 @@ class PracticeFlowTest {
         ui.waitUntilAtLeastOneExists(hasText("Correct!"), 15_000)
         ui.onNodeWithText("Correct!").assertExists()
         ui.onNodeWithText(item.explanation).assertExists()
+        ui.onNodeWithText(item.sentencelab.detail).assertDoesNotExist()
+        ui.onNodeWithTag("learnMore").performScrollTo().performClick()
+        ui.waitUntilAtLeastOneExists(hasText(item.sentencelab.detail), 15_000)
         ui.onNodeWithTag("next").performScrollTo().performClick()
         ui.waitUntilAtLeastOneExists(hasText("Session results"), 15_000)
         ui.onNodeWithText("View progress").performScrollTo().performClick()
@@ -50,7 +52,7 @@ class PracticeFlowTest {
         wrongOrder.forEach { place(it) }
         ui.waitUntilAtLeastOneExists(hasText("Incorrect"), 15_000)
         ui.onNodeWithText(item.sentence).assertExists()
-        ui.onNodeWithText("Retry").performScrollTo().performClick()
+        ui.onNodeWithText("Try again").performScrollTo().performClick()
         ui.waitUntilAtLeastOneExists(hasTestTag("token-${item.answers.first()}"), 15_000)
         ui.onNodeWithTag("feedback").assertDoesNotExist()
         item.answers.forEach { place(it) }
@@ -59,33 +61,50 @@ class PracticeFlowTest {
 
     @Test
     fun quickStartOpensAnOfflineExerciseAndHidesPrimaryNavigation() {
-        ui.waitUntilAtLeastOneExists(hasTestTag("nav-practice"), 15_000)
-        val action = if (ui.onAllNodesWithTag("quickStart").fetchSemanticsNodes().isNotEmpty()) {
-            ui.onNodeWithTag("quickStart")
-        } else ui.onNodeWithText("Quick start")
-        action.performScrollTo().performClick()
+        ui.waitUntilAtLeastOneExists(hasTestTag("nav-home"), startupTimeout)
+        ui.onNodeWithTag("nav-home").performClick()
+        ui.waitUntilAtLeastOneExists(hasTestTag("quickStart"), startupTimeout)
+        ui.onNodeWithTag("quickStart").performScrollTo().performClick()
         ui.waitUntilAtLeastOneExists(hasTestTag("bank"), 15_000)
         ui.onNodeWithTag("nav-practice").assertDoesNotExist()
         ui.onNodeWithText("Submit session").assertDoesNotExist()
     }
 
     @Test
-    fun localizedResourcesIncludeAllThreeLanguages() {
+    fun englishResourcesAreUsedWithOtherLocaleConfigurations() {
         val context = ui.activity
-        val names = mapOf("en" to "Progress", "ru" to "Прогресс", "kk" to "Ілгерілеу")
-        names.forEach { (tag, title) ->
+        assertEquals("en", context.resources.configuration.locales[0].language)
+        listOf("ru", "kk", "ar").forEach { tag ->
             val config = android.content.res.Configuration(context.resources.configuration)
             config.setLocale(java.util.Locale.forLanguageTag(tag))
             val resources = context.createConfigurationContext(config).resources
-            assertEquals(title, resources.getString(R.string.nav_progress))
-            val count = resources.getQuantityString(R.plurals.days_count, 3, 3)
-            check(count.contains("3"))
+            assertEquals("Progress", resources.getString(R.string.nav_progress))
+            assertEquals("Try again", resources.getString(R.string.retry))
         }
     }
 
+    @Test
+    fun examWithholdsFeedbackUntilSubmission() {
+        ui.waitUntilAtLeastOneExists(hasTestTag("nav-practice"), startupTimeout)
+        ui.onNodeWithTag("nav-practice").performClick()
+        ui.onNodeWithText("Exam mode").performScrollTo().performClick()
+        ui.waitUntilAtLeastOneExists(hasTestTag("clock"), 20_000)
+        val slots = SemanticsMatcher("blank tile") { it.config.getOrElse(SemanticsProperties.TestTag) { "" }.startsWith("slot-") }
+        val tokens = SemanticsMatcher("bank tile") { it.config.getOrElse(SemanticsProperties.TestTag) { "" }.startsWith("token-") }
+        ui.waitUntilAtLeastOneExists(slots, 15_000)
+        val blanks = ui.onAllNodes(slots).fetchSemanticsNodes().size
+        repeat(blanks) { ui.onAllNodes(tokens).onFirst().performScrollTo().performClick() }
+        ui.onNodeWithTag("feedback").assertDoesNotExist()
+        ui.onNodeWithTag("learnMore").assertDoesNotExist()
+        ui.onNodeWithText(ui.activity.getString(R.string.bank_help)).assertDoesNotExist()
+        ui.onNodeWithText("Submit session").performClick()
+        ui.onAllNodesWithText("Submit session").onLast().performClick()
+        ui.waitUntilAtLeastOneExists(hasText("Session results"), 20_000)
+        ui.waitUntilAtLeastOneExists(hasTestTag("feedback"), 20_000)
+    }
+
     private fun openExercise() {
-        ui.runOnUiThread { AppCompatDelegate.setApplicationLocales(LocaleListCompat.getEmptyLocaleList()) }
-        ui.waitUntilAtLeastOneExists(hasTestTag("nav-library"), 15_000)
+        ui.waitUntilAtLeastOneExists(hasTestTag("nav-library"), startupTimeout)
         ui.onNodeWithTag("nav-library").performClick()
         ui.waitUntilAtLeastOneExists(hasText("Search prompts or tags"), 15_000)
         ui.onNodeWithText("Search prompts or tags").performTextInput(item.prompt)
@@ -98,5 +117,9 @@ class PracticeFlowTest {
         val id = "token-$token"
         ui.waitUntilAtLeastOneExists(hasTestTag(id), 15_000)
         ui.onNodeWithTag(id).performScrollTo().performClick()
+    }
+
+    private companion object {
+        const val startupTimeout = 45_000L
     }
 }

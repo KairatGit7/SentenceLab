@@ -8,17 +8,19 @@ SentenceLab uses three Gradle modules. Each feature has its own screen and depen
 | `:storage` | Room entities and DAO, transactional repository, bundled packs, DataStore preferences, and backup serialization |
 | `:app` | Hilt graph, AndroidX Navigation 3, adaptive Material 3 UI, localized resources, Android file pickers, and ViewModel |
 
-The Android app uses Jetpack Compose and switches between bottom navigation and a rail at 600 dp. Practice removes the primary navigation and wraps both blanks and available tokens. The root ViewModel accepts actions and exposes an immutable StateFlow. Navigation and lifecycle visibility are distinct from the persisted practice session.
+The Android app uses Jetpack Compose and switches between bottom navigation and a rail at 600 dp. Practice removes the primary navigation and wraps both blanks and available word or phrase choices. The root ViewModel accepts actions and exposes an immutable StateFlow. Navigation and lifecycle visibility are distinct from the persisted practice session. The activity uses an English resource configuration; UI copy stays in Android resources for future localization, and obsolete language settings are removed by a DataStore migration.
 
 ## Grading and persistence
 
-Each imported exercise is validated before saving. Answer slots hold unique bank indices. The engine compares the text behind those indices so identical copies are interchangeable. A complete reply is worth one point if it matches any validated key. Every other reply is worth zero. Feedback selects the accepted key with the fewest differing positions. A slot marker shows that difference and does not diagnose its cause.
+Each imported exercise is validated before saving. Answer slots hold unique bank indices. The engine compares the text behind those indices so identical copies are interchangeable. A complete reply is worth one point if it matches any validated key. Every other reply is worth zero. Feedback selects the accepted key with the fewest differing positions. A slot marker shows that difference and does not diagnose its cause. The expanded English explanation can give item-specific reasons for extra bank choices actually used; for other mistakes it teaches the relevant construction without guessing what the learner meant.
 
 The ViewModel serializes mutations. A transition from an incomplete to a complete reply grades in immediate practice. Each action targets a session ID, question index, and retry round. Room writes the draft, attempt, daily count, and review update in one transaction. The attempt key is `sessionId:questionIndex:round`. A repeated insert cannot increment the counts twice. A retry increments the round, so it cannot change first-attempt statistics.
 
 Room persists selected tokens, stable bank order, undo history, item position, and the shared deadline. A visible-item clock uses monotonic elapsed time for response duration. An exam uses a wall-clock deadline, so backgrounding or recreating the app does not restart the exam. When it expires, the attempt is finalized at the next timer check or foreground load. Its elapsed time can be affected by a manual device clock change.
 
-Database version 1 has an exported Room schema under `storage/schemas`. The database factory refuses unhandled version changes. For a future version, bump the schema version, supply a Room migration and register it, and add a migration test using the versioned schemas.
+Database version 2 has exported Room schemas under `storage/schemas`. The 1→2 migration keeps primary keys, bank indices, attempts, bookmarks, daily totals, review schedules, and drafts. It strips obsolete educational metadata from stored JSON and marks retired built-in packs archived. The new catalog is seeded in one transaction using versioned IDs; it does not replace existing rows in place. Retired items remain available through saved sessions, mistake review, and explicit Library selection. The database factory refuses unhandled version changes.
+
+The default exam sampler uses the current curated catalog and varies slot counts, questions and statements, distractor presence, grammar and difficulty. For a pack-specific session, imports can still be practiced under a shared timer. Exam mode never uses the immediate feedback renderer before completion.
 
 ## Spaced review and statistics
 

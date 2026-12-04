@@ -11,16 +11,17 @@ const val MAX_FILE_BYTES = 8 * 1024 * 1024
 @Serializable
 enum class Level { A2, B1, B2, C1 }
 @Serializable
-enum class Format { WORDS, PHRASES }
+enum class Format { WORDS, PHRASES, MIXED }
 
 @Serializable
 data class Education(
     val level: Level? = null,
     val tags: List<String> = emptyList(),
-    @SerialName("translation_ru") val translationRu: String = "",
-    @SerialName("explanation_ru") val explanationRu: String = "",
+    val topic: String = "",
+    val detail: String = "",
+    val examples: List<String> = emptyList(),
+    @SerialName("distractor_notes") val distractorNotes: Map<String, String> = emptyMap(),
     @SerialName("distractors_en") val distractorsEn: String = "",
-    @SerialName("distractors_ru") val distractorsRu: String = "",
     val alternatives: List<AnswerKey> = emptyList(),
     val format: Format = Format.WORDS,
 )
@@ -123,7 +124,9 @@ object PackCodec {
             }
             task?.copy(items = exercises)?.also {
                 if (it.id.isBlank() || !taskIds.add(it.id)) issues += Issue("$path.id", "Use a unique nonempty task ID.")
-                if (it.instructions.isBlank()) issues += Issue("$path.instructions", "Instructions are required.")
+                if (it.instructions.isBlank() || hasNonLatinLetters(it.instructions)) {
+                    issues += Issue("$path.instructions", "Provide instructions in English.")
+                }
                 if (it.totalSeconds != null && it.totalSeconds !in 1..86_400) {
                     issues += Issue("$path.total_seconds", "Use a positive timer of at most 86400 seconds.")
                 }
@@ -133,6 +136,7 @@ object PackCodec {
             if (meta.version != UPSTREAM_SCHEMA) issues += Issue("$.meta.schema_version", "Expected $UPSTREAM_SCHEMA.")
             if (meta.id.isBlank() || meta.id.length > 160) issues += Issue("$.meta.test_id", "Use a nonempty ID of at most 160 characters.")
             if (meta.title.isBlank()) issues += Issue("$.meta.title", "Title is required.")
+            if (hasNonLatinLetters(meta.title)) issues += Issue("$.meta.title", "Use English text.")
             if (meta.scope !in listOf("task", "section")) issues += Issue("$.meta.scope", "Use task or a writing-only section.")
         }
         if (issues.isNotEmpty() || meta == null) throw InvalidPack(issues.take(100))
@@ -152,4 +156,9 @@ object PackCodec {
             issues += Issue(path + suffix.ifEmpty { field?.let { ".$it" }.orEmpty() }, message)
             null
         }
+}
+
+/** Detect obvious non-English scripts while allowing accents in names and loanwords. */
+internal fun hasNonLatinLetters(text: String): Boolean = text.codePoints().anyMatch {
+    Character.isLetter(it) && Character.UnicodeScript.of(it) != Character.UnicodeScript.LATIN
 }

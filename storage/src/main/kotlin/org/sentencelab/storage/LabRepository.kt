@@ -18,9 +18,11 @@ data class LibraryExercise(
     val taskId: String,
     val taskSeconds: Int,
     val item: Exercise,
+    val builtIn: Boolean = false,
+    val archived: Boolean = false,
 )
 
-data class PackInfo(val id: String, val title: String, val builtIn: Boolean)
+data class PackInfo(val id: String, val title: String, val builtIn: Boolean, val archived: Boolean)
 data class RecentSession(val draft: SessionDraft, val ended: Long)
 
 @Serializable
@@ -34,6 +36,7 @@ private data class Backup(
     val bookmarks: List<BookmarkRow>,
     val reviews: List<ReviewRow>,
     val sessions: List<StoredSession> = emptyList(),
+    val archivedPacks: List<String> = emptyList(),
 )
 
 @Serializable
@@ -50,10 +53,12 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
     private val json = PackCodec.json
     val exercises = dao.exercises().map { rows ->
         withContext(Dispatchers.Default) {
-            rows.map { LibraryExercise(it.id, it.packId, it.taskId, it.taskSeconds, json.decodeFromString(it.json)) }
+            rows.map { (row, builtIn, archived) ->
+                LibraryExercise(row.id, row.packId, row.taskId, row.taskSeconds, json.decodeFromString(row.json), builtIn, archived)
+            }
         }
     }
-    val packs = dao.packs().map { rows -> rows.map { PackInfo(it.id, it.title, it.builtIn) } }
+    val packs = dao.packs().map { rows -> rows.map { PackInfo(it.id, it.title, it.builtIn, it.archived) } }
     val attempts = dao.attempts().map { rows -> rows.map { json.decodeFromString<AttemptRecord>(it.json) } }
     val reviews = dao.reviews()
     val bookmarks = dao.bookmarks().map { rows -> rows.mapTo(mutableSetOf()) { it.exerciseId } }
@@ -62,9 +67,17 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
     }
 
     suspend fun seed() = withContext(Dispatchers.IO) {
-        for (asset in context.assets.list("packs").orEmpty().sorted()) {
-            val pack = context.assets.open("packs/$asset").bufferedReader().use { PackCodec.read(it.readText()) }
-            db.withTransaction { if (dao.pack(pack.meta.id) == null) savePack(pack, builtIn = true) }
+        val installed = dao.packIds().toSet()
+        val missing = context.assets.list("packs").orEmpty().filter { it.endsWith(".json") }
+            .filterNot { it.removeSuffix(".json") in installed }.sorted()
+        if (missing.isNotEmpty()) {
+            val packs = missing.map { asset ->
+                context.assets.open("packs/$asset").bufferedReader().use { PackCodec.read(it.readText()) }
+                    .also { check(it.meta.id == asset.removeSuffix(".json")) }
+            }
+            db.withTransaction {
+                for (pack in packs) if (dao.pack(pack.meta.id) == null) savePack(pack, builtIn = true)
+            }
         }
     }
 
@@ -76,7 +89,7 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
     private fun digest(value: String): String = MessageDigest.getInstance("SHA-256")
         .digest(value.encodeToByteArray()).joinToString("") { "%02x".format(it.toInt() and 0xff) }
 
-    private suspend fun savePack(pack: QuestionPack, builtIn: Boolean = false): Int {
+    private suspend fun savePack(pack: QuestionPack, builtIn: Boolean = false, archived: Boolean = false): Int {
         if (dao.pack(pack.meta.id) != null) throw DuplicatePack(pack.meta.id)
         val fingerprints = dao.fingerprints().toMutableSet()
         val rows = pack.writing.tasks.flatMap { task ->
@@ -99,7 +112,7 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
                 )
             }
         }
-        dao.insertPack(PackRow(pack.meta.id, pack.meta.title, PackCodec.write(pack), builtIn))
+        dao.insertPack(PackRow(pack.meta.id, pack.meta.title, PackCodec.write(pack), builtIn, archived))
         dao.insertExercises(rows)
         dao.insertGrammar((grammarTopics + pack.writing.tasks.flatMap { t -> t.items.flatMap { it.sentencelab.tags } })
             .distinct().map(::GrammarRow))
@@ -138,20 +151,22 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
         if (after != null && after != before) dao.saveReview(ReviewRow(attempt.exerciseId, after.due.toString(), after.consecutiveCorrect))
     }
 
-    suspend fun exportPack(id: String): String = requireNotNull(dao.pack(id)).json
+    suspend fun exportPack(id: String): String = PackCodec.write(json.decodeFromString<QuestionPack>(requireNotNull(dao.pack(id)).json))
 
     suspend fun exportProgress(): String = db.withTransaction {
         json.encodeToString(ProgressExport("sentencelab.progress.v1", attemptsForExport(), sessionsForExport()))
     }
 
     suspend fun backup(): String = db.withTransaction {
+        val packs = dao.allPacks()
         json.encodeToString(Backup(
-            format = "sentencelab.backup.v1",
-            packs = dao.allPacks().filterNot { it.builtIn }.map { it.json },
+            format = "sentencelab.backup.v2",
+            packs = packs.filterNot { it.builtIn }.map { it.json },
             attempts = attemptsForExport(),
             bookmarks = dao.allBookmarks(),
             reviews = dao.allReviews(),
             sessions = sessionsForExport(),
+            archivedPacks = packs.filter { it.archived }.map { it.json },
         ))
     }
 
@@ -163,31 +178,37 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
 
     suspend fun restore(raw: String): Int = withContext(Dispatchers.Default) {
         val backup = json.decodeFromString<Backup>(raw)
-        require(backup.format == "sentencelab.backup.v1") { "Unsupported backup version." }
+        require(backup.format in setOf("sentencelab.backup.v1", "sentencelab.backup.v2")) { "Unsupported backup version." }
         val packs = backup.packs.map(PackCodec::read)
+        val archivedPacks = backup.archivedPacks.map(PackCodec::read)
         db.withTransaction {
-            for (pack in packs) {
+            for ((pack, archived) in packs.map { it to false } + archivedPacks.map { it to true }) {
                 val existing = dao.pack(pack.meta.id)
-                if (existing == null) savePack(pack)
-                else if (existing.json != PackCodec.write(pack)) throw DuplicatePack(pack.meta.id)
+                if (existing == null) savePack(pack, builtIn = archived, archived = archived)
+                else if (json.decodeFromString<QuestionPack>(existing.json) != pack) throw DuplicatePack(pack.meta.id)
             }
             val exerciseIds = (backup.attempts.map { it.exerciseId } + backup.bookmarks.map { it.exerciseId } +
                 backup.reviews.map { it.exerciseId } + backup.sessions.flatMap { it.draft.queue.map(QueuedItem::exerciseId) }).toSet()
             val sources = exerciseIds.associateWith { id ->
                 dao.exercise(id)?.let { json.decodeFromString<Exercise>(it.json) }
-                    ?: throw IllegalArgumentException("Backup references a missing exercise ($id).")
             }
             require(backup.sessions.count { it.active } <= 1)
             for ((draft, ended, active) in backup.sessions) {
                 require(draft.index in draft.queue.indices && draft.closed == (ended != null))
+                var resumable = true
                 draft.queue.forEach {
                     val item = sources.getValue(it.exerciseId)
                     val puzzle = it.puzzle
+                    if (item == null) {
+                        // Version 1 backups did not embed the old built-in packs.
+                        resumable = false
+                        return@forEach
+                    }
                     require(puzzle.slots.size == item.answers.size && puzzle.bankOrder.distinct() == puzzle.bankOrder)
                     require(puzzle.bankOrder.all { token -> token in item.bank.indices })
                     require(puzzle.slots.filterNotNull().all { token -> token in puzzle.bankOrder })
                 }
-                dao.importSession(row(draft, ended, active = active && dao.active() == null))
+                dao.importSession(row(draft, ended, active = active && resumable && dao.active() == null))
             }
             for (attempt in backup.attempts) {
                 if (attempt.id != "${attempt.sessionId}:${attempt.question}:${attempt.round}" ||

@@ -6,6 +6,9 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class SentenceEngineTest {
+    private fun bundled() = requireNotNull(File("../storage/src/main/assets/packs").listFiles())
+        .filter { it.extension == "json" }.flatMap { PackCodec.read(it.readText()).writing.tasks }.flatMap { it.items }
+
     private val item = Exercise(
         id = "test",
         prompt = "What did you read for class?",
@@ -76,26 +79,80 @@ class SentenceEngineTest {
     }
 
     @Test
-    fun everyBundledExerciseIsSolvableWithLocalizedTeachingContent() {
-        val dir = File("../storage/src/main/assets/packs")
-        val packs = requireNotNull(dir.listFiles()).filter { it.extension == "json" }.map { PackCodec.read(it.readText()) }
-        val exercises = packs.flatMap { it.writing.tasks }.flatMap { it.items }
-        val words = exercises.filter { it.sentencelab.format == Format.WORDS }
-        val counts = words.groupingBy { it.sentencelab.level }.eachCount()
-        assertTrue(words.size >= 300)
-        assertEquals(Level.entries.toSet(), counts.keys)
-        assertTrue(counts.getValue(Level.B1) + counts.getValue(Level.B2) > words.size / 2)
-        assertEquals(grammarTopics.toSet(), words.flatMap { it.sentencelab.tags }.toSet())
-        assertTrue(exercises.any { it.sentencelab.format == Format.PHRASES })
-        val fingerprints = exercises.map { Triple(it.sentencelab.format, it.prompt.lowercase(), it.sentence.lowercase()) }
-        assertEquals(fingerprints.size, fingerprints.distinct().size)
+    fun everyBundledExerciseIsSolvableWithEnglishTeachingContent() {
+        val exercises = bundled()
+        assertEquals(mapOf(Level.A2 to 45, Level.B1 to 105, Level.B2 to 120, Level.C1 to 30),
+            exercises.groupingBy { it.sentencelab.level }.eachCount())
+        assertEquals(grammarTopics.toSet(), exercises.flatMap { it.sentencelab.tags }.toSet())
+        assertEquals(20, exercises.map { it.sentencelab.topic }.distinct().size)
+        assertEquals(exercises.size, exercises.distinctBy { it.sentence.lowercase() }.size)
+        assertEquals((4..7).toSet(), exercises.map { it.answers.size }.toSet())
+        assertTrue(exercises.any { it.bank.size == it.answers.size })
+        assertTrue(exercises.any { it.bank.size > it.answers.size })
+        assertTrue(exercises.any { it.bank.any { token -> ' ' in token } })
+        assertTrue(exercises.any { it.bank.all { token -> ' ' !in token } })
         for (exercise in exercises) {
-            assertTrue(exercise.id, exercise.explanation.isNotBlank() && exercise.sentencelab.explanationRu.isNotBlank())
-            assertTrue(exercise.id, exercise.sentencelab.translationRu.any { it in 'а'..'я' })
-            assertTrue(exercise.id, exercise.sentencelab.distractorsRu.isNotBlank() && exercise.sentencelab.distractorsEn.isNotBlank())
+            assertEquals(Format.MIXED, exercise.sentencelab.format)
+            assertTrue(exercise.id, exercise.explanation.isNotBlank() && exercise.sentencelab.detail.isNotBlank())
+            assertTrue(exercise.id, exercise.sentencelab.examples.size in 1..2)
+            assertEquals(exercise.id, exercise.bank.filterIndexed { i, _ -> i !in exercise.possibleTokens }.toSet(),
+                exercise.sentencelab.distractorNotes.keys)
             for (key in exercise.keys) assertEquals(exercise.id, 1, SentenceEngine.evaluate(exercise, key.answers).points)
             assertEquals(exercise.id, 0, SentenceEngine.evaluate(exercise, exercise.answers.dropLast(1)).points)
         }
+    }
+
+    @Test
+    fun examSimulationSelectsTenDistinctItemsWithVariedStructures() {
+        val pool = bundled()
+        val selected = examOrder(pool).map(pool::get)
+        assertEquals(10, selected.distinctBy { it.id }.size)
+        assertEquals(mapOf(Level.A2 to 2, Level.B1 to 3, Level.B2 to 4, Level.C1 to 1),
+            selected.groupingBy { it.sentencelab.level }.eachCount())
+        assertTrue(selected.count { it.answers.size in 6..7 } >= 6)
+        assertTrue(selected.count { it.sentence.endsWith('?') } in 4..6)
+        assertTrue(selected.count { it.answers.size == it.bank.size } in 4..7)
+        assertTrue(selected.map { it.sentencelab.tags.first() }.distinct().size >= 5)
+    }
+
+    @Test
+    fun mixedReplyUsesPhrasesAndFixedMiddleAndFinalTextWithoutRequiringADistractor() {
+        val mixed = Exercise(id = "mixed", prompt = "The game is outdoors this weekend.",
+            template = "Could [[1]] [[2]] whether [[3]] [[4]] this Saturday?",
+            bank = listOf("is open", "you", "the ticket office", "tell me"), answers = listOf(1, 3, 2, 0),
+            sentence = "Could you tell me whether the ticket office is open this Saturday?",
+            sentencelab = Education(format = Format.MIXED))
+        assertTrue(SentenceEngine.validate(mixed).isEmpty())
+        assertEquals(mixed.sentence, SentenceEngine.evaluate(mixed, mixed.answers).response)
+        assertEquals(1, SentenceEngine.evaluate(mixed, mixed.answers).points)
+        assertEquals(0, SentenceEngine.evaluate(mixed, mixed.answers.dropLast(1)).points)
+        assertTrue(SentenceEngine.validate(mixed.copy(sentence = mixed.sentence.replace("office", "Office")))
+            .any { it.path.endsWith("correct_sentence") })
+        assertTrue(SentenceEngine.validate(mixed.copy(template = mixed.template.replace(" whether ", "whether ")))
+            .any { it.path.endsWith("template") })
+    }
+
+    @Test
+    fun targetedFeedbackOnlyNamesDistractorsActuallyUsed() {
+        val mixed = Exercise(id = "mixed", prompt = "How did the practice matches go?", template = "The teams [[1]] [[2]] [[3]] [[4]].",
+            bank = listOf("were", "not", "ready", "to play", "was", "playing"), answers = listOf(0, 1, 2, 3),
+            sentence = "The teams were not ready to play.", sentencelab = Education(format = Format.MIXED,
+                distractorNotes = mapOf("was" to "Teams is plural and takes were.", "playing" to "Use to play after ready.")))
+        assertTrue(SentenceEngine.validate(mixed).isEmpty())
+        assertEquals(setOf("was"), SentenceEngine.evaluate(mixed, listOf(4, 1, 2, 3)).usedDistractorNotes.keys)
+        assertTrue(SentenceEngine.evaluate(mixed, listOf(1, 0, 2, 3)).usedDistractorNotes.isEmpty())
+        assertTrue(SentenceEngine.evaluate(mixed, mixed.answers).usedDistractorNotes.isEmpty())
+    }
+
+    @Test
+    fun oldTranslationMetadataIsIgnoredAndNeverExported() {
+        val raw = requireNotNull(javaClass.getResource("/upstream-drill.json")).readText()
+        val pack = PackCodec.read(raw)
+        val extended = PackCodec.write(pack).replace("\"sentencelab\": {",
+            "\"sentencelab\": {\"translation_ru\":\"перевод\",\"explanation_ru\":\"пояснение\",\"distractors_ru\":\"слово\",")
+        assertEquals(pack, PackCodec.read(extended))
+        assertFalse(PackCodec.write(PackCodec.read(extended)).contains("translation_ru"))
+        assertTrue(SentenceEngine.validate(item.copy(prompt = "Привет!")).any { it.path.endsWith("prompt") })
     }
 
     @Test

@@ -1,0 +1,4100 @@
+{
+  "meta": {
+    "schema_version": "toefl-2026.v1",
+    "test_id": "toefl-b1-v2",
+    "title": "TOEFL iBT · B1",
+    "scope": "task",
+    "created": "2026-12-04"
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "do-questions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "do-questions-01",
+            "prompt": "I got us tickets for the evening show.",
+            "template": "[[1]] [[2]] [[3]] [[4]]?",
+            "bank": [
+              "does",
+              "what time",
+              "go on",
+              "the opening act",
+              "goes on"
+            ],
+            "answers": [
+              1,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "What time does the opening act go on?",
+            "explanation": "In a present-tense question with do or does, put the subject next and use the base form of the main verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "present_simple"
+              ],
+              "topic": "music",
+              "detail": "Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.",
+              "examples": [
+                "When does the bookstore close?",
+                "Do these keys open both doors?"
+              ],
+              "distractor_notes": {
+                "goes on": "Does already carries the present-tense ending."
+              }
+            }
+          },
+          {
+            "id": "do-questions-02",
+            "prompt": "I'm trying to switch to another lab section.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "this",
+              "need",
+              "signature",
+              "form",
+              "my advisor's",
+              "does"
+            ],
+            "answers": [
+              5,
+              0,
+              3,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "Does this form need my advisor's signature?",
+            "explanation": "In a present-tense question with do or does, put the subject next and use the base form of the main verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "present_simple"
+              ],
+              "topic": "registration",
+              "detail": "Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.",
+              "examples": [
+                "When does the bookstore close?",
+                "Do these keys open both doors?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "do-questions-03",
+            "prompt": "The hotel says breakfast is downstairs.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "get",
+              "we",
+              "breakfast vouchers",
+              "our",
+              "do",
+              "where"
+            ],
+            "answers": [
+              5,
+              4,
+              1,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "Where do we get our breakfast vouchers?",
+            "explanation": "In a present-tense question with do or does, put the subject next and use the base form of the main verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "present_simple"
+              ],
+              "topic": "travel",
+              "detail": "Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.",
+              "examples": [
+                "When does the bookstore close?",
+                "Do these keys open both doors?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "do-questions-04",
+            "prompt": "The fitting rooms are at the back of the store.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "a shorter length",
+              "these pants",
+              "do",
+              "does",
+              "come",
+              "in"
+            ],
+            "answers": [
+              2,
+              1,
+              4,
+              5,
+              0
+            ],
+            "correct_sentence": "Do these pants come in a shorter length?",
+            "explanation": "In a present-tense question with do or does, put the subject next and use the base form of the main verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "present_simple"
+              ],
+              "topic": "shopping",
+              "detail": "Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.",
+              "examples": [
+                "When does the bookstore close?",
+                "Do these keys open both doors?"
+              ],
+              "distractor_notes": {
+                "does": "These pants is plural and takes do."
+              }
+            }
+          },
+          {
+            "id": "do-questions-05",
+            "prompt": "Our instructor posted a new reading list.",
+            "template": "[[1]] [[2]] [[3]] [[4]] for [[5]]?",
+            "bank": [
+              "which book",
+              "tomorrow's class",
+              "need",
+              "do",
+              "we",
+              "does"
+            ],
+            "answers": [
+              0,
+              3,
+              4,
+              2,
+              1
+            ],
+            "correct_sentence": "Which book do we need for tomorrow's class?",
+            "explanation": "In a present-tense question with do or does, put the subject next and use the base form of the main verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "present_simple"
+              ],
+              "topic": "classes",
+              "detail": "Use does for one person or thing and do for you or several people or things. Does already carries the present-tense ending, so does it start is correct but does it starts is not.",
+              "examples": [
+                "When does the bookstore close?",
+                "Do these keys open both doors?"
+              ],
+              "distractor_notes": {
+                "does": "We takes do in a direct question."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "subject-questions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "subject-questions-01",
+            "prompt": "We need somewhere that opens before eight.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "serves",
+              "breakfast",
+              "the earliest",
+              "cafe",
+              "which",
+              "do",
+              "serve"
+            ],
+            "answers": [
+              4,
+              3,
+              0,
+              1,
+              2
+            ],
+            "correct_sentence": "Which cafe serves breakfast the earliest?",
+            "explanation": "When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "agreement",
+                "word_order"
+              ],
+              "topic": "restaurants",
+              "detail": "Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.",
+              "examples": [
+                "Who takes care of the plants?",
+                "Which key opens the side door?"
+              ],
+              "distractor_notes": {
+                "do": "Which cafe is already the subject, so no do is needed.",
+                "serve": "Here which cafe asks for one place, so use serves."
+              }
+            }
+          },
+          {
+            "id": "subject-questions-02",
+            "prompt": "The express bus isn't running this evening.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "other bus",
+              "straight",
+              "campus",
+              "which",
+              "to",
+              "goes"
+            ],
+            "answers": [
+              3,
+              0,
+              5,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "Which other bus goes straight to campus?",
+            "explanation": "When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "agreement",
+                "word_order"
+              ],
+              "topic": "transit",
+              "detail": "Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.",
+              "examples": [
+                "Who takes care of the plants?",
+                "Which key opens the side door?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "subject-questions-03",
+            "prompt": "I want to join one of the leagues.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "team",
+              "under eighteen",
+              "players",
+              "the most",
+              "which",
+              "has"
+            ],
+            "answers": [
+              4,
+              0,
+              5,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "Which team has the most players under eighteen?",
+            "explanation": "When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "agreement",
+                "word_order"
+              ],
+              "topic": "sports",
+              "detail": "Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.",
+              "examples": [
+                "Who takes care of the plants?",
+                "Which key opens the side door?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "subject-questions-04",
+            "prompt": "The bike rack has a broken lock.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "who",
+              "takes care of",
+              "do",
+              "repairs",
+              "this building",
+              "around"
+            ],
+            "answers": [
+              0,
+              1,
+              3,
+              5,
+              4
+            ],
+            "correct_sentence": "Who takes care of repairs around this building?",
+            "explanation": "When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "agreement",
+                "word_order"
+              ],
+              "topic": "campus",
+              "detail": "Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.",
+              "examples": [
+                "Who takes care of the plants?",
+                "Which key opens the side door?"
+              ],
+              "distractor_notes": {
+                "do": "Who is the subject of takes care of."
+              }
+            }
+          },
+          {
+            "id": "subject-questions-05",
+            "prompt": "I need to stop getting those pop-ups.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "which",
+              "these alerts",
+              "turns",
+              "setting",
+              "off"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "correct_sentence": "Which setting turns these alerts off?",
+            "explanation": "When who, what, or which thing is the subject, put the verb after it. You don't need do to form this question.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "agreement",
+                "word_order"
+              ],
+              "topic": "technology",
+              "detail": "Compare Who runs the club? with Who do you call? In the first, who does the action. In the second, you do the action and who is the person you call.",
+              "examples": [
+                "Who takes care of the plants?",
+                "Which key opens the side door?"
+              ],
+              "distractor_notes": {},
+              "alternatives": [
+                {
+                  "answers": [
+                    0,
+                    3,
+                    2,
+                    4,
+                    1
+                  ],
+                  "correct_sentence": "Which setting turns off these alerts?"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "position-in-past-questions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "position-in-past-questions-01",
+            "prompt": "I handed in our project folder this morning.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "the extra copies",
+              "where",
+              "you",
+              "did",
+              "put"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              4,
+              0
+            ],
+            "correct_sentence": "Where did you put the extra copies?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "assignments",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "position-in-past-questions-02",
+            "prompt": "I went to that film festival last weekend.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] first?",
+            "bank": [
+              "you",
+              "which",
+              "did",
+              "see",
+              "film"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "Which film did you see first?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "movies",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "position-in-past-questions-03",
+            "prompt": "My sister took Leo to the airport.",
+            "template": "[[1]] [[2]] [[3]] [[4]] for the airport?",
+            "bank": [
+              "when",
+              "leave",
+              "she",
+              "left",
+              "did"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              1
+            ],
+            "correct_sentence": "When did she leave for the airport?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "personal",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {
+                "left": "After did, use leave, not left."
+              }
+            }
+          },
+          {
+            "id": "position-in-past-questions-04",
+            "prompt": "I finally finished the puzzle you gave me.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "how",
+              "long",
+              "did",
+              "take",
+              "it",
+              "you"
+            ],
+            "answers": [
+              0,
+              1,
+              2,
+              4,
+              3,
+              5
+            ],
+            "correct_sentence": "How long did it take you?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "hobbies",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "position-in-past-questions-05",
+            "prompt": "We tried the new place on Oak Street last night.",
+            "template": "[[1]] [[2]] [[3]] [[4]] for dessert?",
+            "bank": [
+              "did",
+              "you",
+              "what",
+              "ordered",
+              "order"
+            ],
+            "answers": [
+              2,
+              0,
+              1,
+              4
+            ],
+            "correct_sentence": "What did you order for dessert?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "restaurants",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {
+                "ordered": "Did is enough to show past time."
+              }
+            }
+          },
+          {
+            "id": "position-in-past-questions-06",
+            "prompt": "I spoke to the building manager about the heater.",
+            "template": "[[1]] [[2]] [[3]] [[4]] about the heater?",
+            "bank": [
+              "the manager",
+              "say",
+              "said",
+              "what",
+              "did"
+            ],
+            "answers": [
+              3,
+              4,
+              0,
+              1
+            ],
+            "correct_sentence": "What did the manager say about the heater?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "workplace",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {
+                "said": "Say follows did in its base form."
+              }
+            }
+          },
+          {
+            "id": "position-in-past-questions-07",
+            "prompt": "Our team had a match on Saturday.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "win",
+              "first",
+              "did",
+              "set",
+              "your team",
+              "the"
+            ],
+            "answers": [
+              2,
+              4,
+              0,
+              5,
+              1,
+              3
+            ],
+            "correct_sentence": "Did your team win the first set?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "sports",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "position-in-past-questions-08",
+            "prompt": "I returned the shoes yesterday.",
+            "template": "[[1]] [[2]] [[3]] [[4]]?",
+            "bank": [
+              "did",
+              "get",
+              "you",
+              "got",
+              "a refund"
+            ],
+            "answers": [
+              0,
+              2,
+              1,
+              4
+            ],
+            "correct_sentence": "Did you get a refund?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "shopping",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {
+                "got": "Use get after did."
+              }
+            }
+          },
+          {
+            "id": "position-in-past-questions-09",
+            "prompt": "Our neighbors had a party last night.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "invite",
+              "many",
+              "how",
+              "did",
+              "people",
+              "they"
+            ],
+            "answers": [
+              2,
+              1,
+              4,
+              3,
+              5,
+              0
+            ],
+            "correct_sentence": "How many people did they invite?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "social",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "position-in-past-questions-10",
+            "prompt": "I had to take a different train this morning.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "change trains",
+              "did",
+              "you",
+              "which station",
+              "at"
+            ],
+            "answers": [
+              3,
+              1,
+              2,
+              0,
+              4
+            ],
+            "correct_sentence": "Which station did you change trains at?",
+            "explanation": "Use did before the subject in a past-tense question. Put the main verb in its base form.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "direct_questions",
+                "past_simple"
+              ],
+              "topic": "transit",
+              "detail": "Did marks the past by itself. A question word, when needed, goes first; then use did, the subject, and the action. Don't mark the same past action twice.",
+              "examples": [
+                "Where did you put the scissors?",
+                "Did your team finish the poster?"
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "before-now",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "before-now-01",
+            "prompt": "Can we send our slides to the tutor now?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] yet.",
+            "bank": [
+              "checked",
+              "haven't",
+              "the last slide",
+              "hasn't",
+              "for errors"
+            ],
+            "answers": [
+              1,
+              0,
+              2,
+              4
+            ],
+            "correct_sentence": "We haven't checked the last slide for errors yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "assignments",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {
+                "hasn't": "We takes have or haven't."
+              }
+            }
+          },
+          {
+            "id": "before-now-02",
+            "prompt": "Can you see your new schedule online?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] [[5]] [[6]] yet.",
+            "bank": [
+              "the office",
+              "received",
+              "haven't",
+              "login details",
+              "from",
+              "my"
+            ],
+            "answers": [
+              2,
+              1,
+              5,
+              3,
+              4,
+              0
+            ],
+            "correct_sentence": "I haven't received my login details from the office yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "registration",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "before-now-03",
+            "prompt": "The flight leaves early tomorrow.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] yet?",
+            "bank": [
+              "printed",
+              "your",
+              "boarding pass",
+              "you",
+              "have"
+            ],
+            "answers": [
+              4,
+              3,
+              0,
+              1,
+              2
+            ],
+            "correct_sentence": "Have you printed your boarding pass yet?",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "travel",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "before-now-04",
+            "prompt": "Should I forward the agenda to Olivia?",
+            "template": "[[1]] [[2]] [[3]] [[4]] yet.",
+            "bank": [
+              "she",
+              "haven't",
+              "joined",
+              "hasn't",
+              "the planning team"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              4
+            ],
+            "correct_sentence": "She hasn't joined the planning team yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "workplace",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {
+                "haven't": "She takes has or hasn't."
+              }
+            }
+          },
+          {
+            "id": "before-now-05",
+            "prompt": "The new version of the app is available.",
+            "template": "[[1]] [[2]] [[3]] [[4]] yet?",
+            "bank": [
+              "they",
+              "fixed",
+              "the login problem",
+              "have"
+            ],
+            "answers": [
+              3,
+              0,
+              1,
+              2
+            ],
+            "correct_sentence": "Have they fixed the login problem yet?",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "technology",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "before-now-06",
+            "prompt": "How's that shelf you're putting together?",
+            "template": "I [[1]] [[2]] [[3]] [[4]] yet.",
+            "bank": [
+              "find",
+              "haven't",
+              "the right screws",
+              "for it",
+              "found"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "I haven't found the right screws for it yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "personal",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {
+                "find": "Use the participle found after haven't."
+              }
+            }
+          },
+          {
+            "id": "before-now-07",
+            "prompt": "I can't find the course website.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] yet?",
+            "bank": [
+              "the",
+              "link",
+              "the",
+              "posted",
+              "has",
+              "instructor"
+            ],
+            "answers": [
+              4,
+              0,
+              5,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "Has the instructor posted the link yet?",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "classes",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "before-now-08",
+            "prompt": "We might need a bigger room for the event.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] yet?",
+            "bank": [
+              "from the campus office",
+              "have",
+              "heard",
+              "hear",
+              "you",
+              "back"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              5,
+              0
+            ],
+            "correct_sentence": "Have you heard back from the campus office yet?",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "campus",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {
+                "hear": "Use the participle heard after have."
+              }
+            }
+          },
+          {
+            "id": "before-now-09",
+            "prompt": "Can we talk about the ending now?",
+            "template": "[[1]] [[2]] [[3]] [[4]] yet.",
+            "bank": [
+              "watched",
+              "I",
+              "haven't",
+              "the final scene"
+            ],
+            "answers": [
+              1,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "I haven't watched the final scene yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "movies",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "before-now-10",
+            "prompt": "Can I return this book using the outside slot?",
+            "template": "They [[1]] [[2]] [[3]] [[4]] [[5]] to the public yet.",
+            "bank": [
+              "haven't",
+              "new",
+              "slot",
+              "the",
+              "opened"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              1,
+              2
+            ],
+            "correct_sentence": "They haven't opened the new slot to the public yet.",
+            "explanation": "Use have or has with the past participle to connect an earlier action to now.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "present_perfect",
+                "adverbs"
+              ],
+              "topic": "libraries",
+              "detail": "The participle is a verb form such as sent, seen, or finished. Yet often appears at the end of a negative sentence or question about an action we still expect. Don't use have went: the participle is gone.",
+              "examples": [
+                "I haven't finished the form yet.",
+                "Has she sent the file yet?"
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "object-recipients",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "object-recipients-01",
+            "prompt": "I don't understand how to send my weekly report.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "could",
+              "explain",
+              "the process",
+              "to me",
+              "for me",
+              "you"
+            ],
+            "answers": [
+              0,
+              5,
+              1,
+              2,
+              3
+            ],
+            "correct_sentence": "Could you explain the process to me?",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "internships",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {
+                "for me": "Use to to name the person receiving the explanation."
+              }
+            }
+          },
+          {
+            "id": "object-recipients-02",
+            "prompt": "Where did you learn about the change in hours?",
+            "template": "Our manager [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "new hours",
+              "for",
+              "our team",
+              "to",
+              "explained",
+              "the"
+            ],
+            "answers": [
+              4,
+              5,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "Our manager explained the new hours to our team.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "workplace",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {
+                "for": "To marks our team as the listener."
+              }
+            }
+          },
+          {
+            "id": "object-recipients-03",
+            "prompt": "I can't find the building map.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "you",
+              "me",
+              "show",
+              "map",
+              "on your phone",
+              "the",
+              "could"
+            ],
+            "answers": [
+              6,
+              0,
+              2,
+              1,
+              5,
+              3,
+              4
+            ],
+            "correct_sentence": "Could you show me the map on your phone?",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "campus",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "object-recipients-04",
+            "prompt": "What did your neighbors bring when you moved in?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "us",
+              "gave",
+              "of fresh fruit",
+              "a basket",
+              "they"
+            ],
+            "answers": [
+              4,
+              1,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "They gave us a basket of fresh fruit.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "personal",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "object-recipients-05",
+            "prompt": "How did everyone get a copy of the notes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "Orla",
+              "the notes",
+              "to",
+              "everyone",
+              "the group",
+              "sent",
+              "in"
+            ],
+            "answers": [
+              0,
+              5,
+              1,
+              2,
+              3,
+              6,
+              4
+            ],
+            "correct_sentence": "Orla sent the notes to everyone in the group.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "study_groups",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "object-recipients-06",
+            "prompt": "How did you know there was a lunch special?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "told",
+              "to us",
+              "she",
+              "us",
+              "the special",
+              "about"
+            ],
+            "answers": [
+              2,
+              0,
+              3,
+              5,
+              4
+            ],
+            "correct_sentence": "She told us about the special.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "restaurants",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {
+                "to us": "Tell puts the listener directly after told in this pattern."
+              }
+            }
+          },
+          {
+            "id": "object-recipients-07",
+            "prompt": "How did you find the right platform overseas?",
+            "template": "A station worker [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "me",
+              "on my ticket",
+              "the number",
+              "showed"
+            ],
+            "answers": [
+              3,
+              0,
+              2,
+              1
+            ],
+            "correct_sentence": "A station worker showed me the number on my ticket.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "travel",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "object-recipients-08",
+            "prompt": "I don't know what I need to do to host the event.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] before Friday?",
+            "bank": [
+              "my role",
+              "explain",
+              "you",
+              "to me",
+              "will",
+              "for me"
+            ],
+            "answers": [
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "correct_sentence": "Will you explain my role to me before Friday?",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "social",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {
+                "for me": "To me identifies the listener; for me would mean on my behalf."
+              }
+            }
+          },
+          {
+            "id": "object-recipients-09",
+            "prompt": "How did your partner understand the diagram?",
+            "template": "I [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "to",
+              "the diagram",
+              "my partner",
+              "described",
+              "for"
+            ],
+            "answers": [
+              3,
+              1,
+              0,
+              2
+            ],
+            "correct_sentence": "I described the diagram to my partner.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "assignments",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {
+                "for": "Use to for the person who heard the description."
+              }
+            }
+          },
+          {
+            "id": "object-recipients-10",
+            "prompt": "Did you find a gift for Mina?",
+            "template": "[[1]] [[2]] [[3]] [[4]] at [[5]].",
+            "bank": [
+              "a scarf",
+              "I",
+              "bought",
+              "the market",
+              "her"
+            ],
+            "answers": [
+              1,
+              2,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "I bought her a scarf at the market.",
+            "explanation": "Give can put the person before the thing. With explain, put the thing first and use to before the person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "objects",
+                "prepositions"
+              ],
+              "topic": "shopping",
+              "detail": "The person receives something. Say give me the key, but explain the rule to me. Not every verb can use both patterns, so pay attention to the verb in the reply.",
+              "examples": [
+                "Send me a photo of the sign.",
+                "Could you explain the fee to me?"
+              ],
+              "distractor_notes": {}
+            }
+          }
+        ]
+      },
+      {
+        "id": "followed-by-ing",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "followed-by-ing-01",
+            "prompt": "What do you like about your photography club?",
+            "template": "I [[1]] [[2]] [[3]] with [[4]].",
+            "bank": [
+              "taking",
+              "to take",
+              "other beginners",
+              "photos",
+              "enjoy"
+            ],
+            "answers": [
+              4,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "I enjoy taking photos with other beginners.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "hobbies",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to take": "Use taking after enjoy."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-02",
+            "prompt": "Can you help me once you're free?",
+            "template": "I just [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "finished",
+              "last",
+              "my",
+              "editing",
+              "paragraph"
+            ],
+            "answers": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "correct_sentence": "I just finished editing my last paragraph.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "assignments",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "followed-by-ing-03",
+            "prompt": "How do you stay focused in meetings?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] during meetings.",
+            "bank": [
+              "messages",
+              "I",
+              "to check",
+              "checking",
+              "avoid",
+              "my"
+            ],
+            "answers": [
+              1,
+              4,
+              3,
+              5,
+              0
+            ],
+            "correct_sentence": "I avoid checking my messages during meetings.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "workplace",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to check": "Avoid takes checking."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-04",
+            "prompt": "Should we go out or have dinner here?",
+            "template": "[[1]] [[2]] [[3]] [[4]] for everyone.",
+            "bank": [
+              "I",
+              "making",
+              "don't mind",
+              "to make",
+              "sandwiches"
+            ],
+            "answers": [
+              0,
+              2,
+              1,
+              4
+            ],
+            "correct_sentence": "I don't mind making sandwiches for everyone.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "restaurants",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to make": "Use making after don't mind."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-05",
+            "prompt": "What do you do during your lunch break?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "in",
+              "I",
+              "reading",
+              "the quiet room",
+              "enjoy"
+            ],
+            "answers": [
+              1,
+              4,
+              2,
+              0,
+              3
+            ],
+            "correct_sentence": "I enjoy reading in the quiet room.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "libraries",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "followed-by-ing-06",
+            "prompt": "What did you do when the screen froze again?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] by mistake.",
+            "bank": [
+              "the",
+              "kept",
+              "button",
+              "same",
+              "pressing",
+              "I"
+            ],
+            "answers": [
+              5,
+              1,
+              4,
+              0,
+              3,
+              2
+            ],
+            "correct_sentence": "I kept pressing the same button by mistake.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "technology",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "followed-by-ing-07",
+            "prompt": "Is the field ready for tonight's game?",
+            "template": "They [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "finished",
+              "painting",
+              "to paint",
+              "the lines",
+              "this afternoon"
+            ],
+            "answers": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "correct_sentence": "They finished painting the lines this afternoon.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "sports",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to paint": "Finish takes painting here."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-08",
+            "prompt": "Why don't you go to the mall on Saturdays?",
+            "template": "[[1]] [[2]] [[3]] [[4]] when [[5]].",
+            "bank": [
+              "to shop",
+              "avoid",
+              "shopping",
+              "it gets crowded",
+              "there",
+              "I"
+            ],
+            "answers": [
+              5,
+              1,
+              2,
+              4,
+              3
+            ],
+            "correct_sentence": "I avoid shopping there when it gets crowded.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "shopping",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to shop": "Avoid is followed by shopping."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-09",
+            "prompt": "What helped you learn the new words?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "practiced",
+              "we",
+              "them",
+              "to use",
+              "using",
+              "in short conversations"
+            ],
+            "answers": [
+              1,
+              0,
+              4,
+              2,
+              5
+            ],
+            "correct_sentence": "We practiced using them in short conversations.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "study_groups",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to use": "Use using after practiced."
+              }
+            }
+          },
+          {
+            "id": "followed-by-ing-10",
+            "prompt": "What will you do after the concert ends?",
+            "template": "We [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "getting",
+              "coffee",
+              "consider",
+              "to get",
+              "might",
+              "nearby"
+            ],
+            "answers": [
+              4,
+              2,
+              0,
+              1,
+              5
+            ],
+            "correct_sentence": "We might consider getting coffee nearby.",
+            "explanation": "Use a verb ending in -ing after verbs like enjoy, avoid, and finish.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "objects"
+              ],
+              "topic": "social",
+              "detail": "The -ing form names the activity. Say enjoy reading or finish cleaning. Enjoy to read and finish to clean don't fit these patterns.",
+              "examples": [
+                "We enjoy cooking together.",
+                "He finished painting the hallway."
+              ],
+              "distractor_notes": {
+                "to get": "Consider takes getting when it means think about doing something."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "verb-plus-to",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "verb-plus-to-01",
+            "prompt": "Why isn't Theo on the train with us?",
+            "template": "He decided [[1]] [[2]] [[3]] [[4]] from [[5]] [[6]].",
+            "bank": [
+              "station",
+              "earlier train",
+              "an",
+              "another",
+              "to",
+              "take"
+            ],
+            "answers": [
+              4,
+              5,
+              2,
+              1,
+              3,
+              0
+            ],
+            "correct_sentence": "He decided to take an earlier train from another station.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "travel",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verb-plus-to-02",
+            "prompt": "How are you getting to the farmers market?",
+            "template": "We plan [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "along the river",
+              "to",
+              "ride",
+              "riding",
+              "our bikes"
+            ],
+            "answers": [
+              1,
+              2,
+              4,
+              0
+            ],
+            "correct_sentence": "We plan to ride our bikes along the river.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "plans",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {
+                "riding": "Plan takes to ride here."
+              }
+            }
+          },
+          {
+            "id": "verb-plus-to-03",
+            "prompt": "The community garden needs volunteers.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "offered",
+              "to",
+              "helping",
+              "I",
+              "help",
+              "with the watering"
+            ],
+            "answers": [
+              3,
+              0,
+              1,
+              4,
+              5
+            ],
+            "correct_sentence": "I offered to help with the watering.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "campus",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {
+                "helping": "Offered takes to help for an action you volunteered to do."
+              }
+            }
+          },
+          {
+            "id": "verb-plus-to-04",
+            "prompt": "Why are you saving up?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "I",
+              "a",
+              "used guitar",
+              "to",
+              "hope",
+              "buy"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              5,
+              1,
+              2
+            ],
+            "correct_sentence": "I hope to buy a used guitar.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "music",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verb-plus-to-05",
+            "prompt": "What did you tell Jamie about the picnic?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "promised",
+              "I",
+              "bring",
+              "to",
+              "bringing",
+              "something to drink"
+            ],
+            "answers": [
+              1,
+              0,
+              3,
+              2,
+              5
+            ],
+            "correct_sentence": "I promised to bring something to drink.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "social",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {
+                "bringing": "Use to bring after promised."
+              }
+            }
+          },
+          {
+            "id": "verb-plus-to-06",
+            "prompt": "What are you doing after this course ends?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "take",
+              "to",
+              "intend",
+              "the next class",
+              "I"
+            ],
+            "answers": [
+              4,
+              2,
+              1,
+              0,
+              3
+            ],
+            "correct_sentence": "I intend to take the next class.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "classes",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verb-plus-to-07",
+            "prompt": "Which movie did you end up picking?",
+            "template": "We agreed [[1]] [[2]] [[3]] [[4]] instead of [[5]] [[6]].",
+            "bank": [
+              "thriller",
+              "comedy",
+              "to",
+              "see",
+              "the",
+              "the"
+            ],
+            "answers": [
+              2,
+              3,
+              4,
+              1,
+              5,
+              0
+            ],
+            "correct_sentence": "We agreed to see the comedy instead of the thriller.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "movies",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verb-plus-to-08",
+            "prompt": "What were you going to do with the old table?",
+            "template": "I meant [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "to my neighbor",
+              "it",
+              "give",
+              "to",
+              "giving"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "I meant to give it to my neighbor.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "personal",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {
+                "giving": "Use meant to give for an intended action."
+              }
+            }
+          },
+          {
+            "id": "verb-plus-to-09",
+            "prompt": "Who will pick up the catering order?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "Mira",
+              "get",
+              "it before noon",
+              "to",
+              "volunteered"
+            ],
+            "answers": [
+              0,
+              4,
+              3,
+              1,
+              2
+            ],
+            "correct_sentence": "Mira volunteered to get it before noon.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "workplace",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "verb-plus-to-10",
+            "prompt": "Are you keeping the same schedule next term?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "expect",
+              "to evening classes",
+              "to",
+              "I",
+              "switch",
+              "switching"
+            ],
+            "answers": [
+              3,
+              0,
+              2,
+              4,
+              1
+            ],
+            "correct_sentence": "I expect to switch to evening classes.",
+            "explanation": "Use to plus the base verb after verbs like decide, plan, and promise.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "gerunds_infinitives",
+                "word_order"
+              ],
+              "topic": "registration",
+              "detail": "The first verb tells us about a decision, plan, or promise. The to phrase tells us the action involved. For these verbs, decide to stay works but decide staying does not.",
+              "examples": [
+                "They decided to stay another day.",
+                "I promised to call my aunt."
+              ],
+              "distractor_notes": {
+                "switching": "Use to switch after expect."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "first-passive",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "first-passive-01",
+            "prompt": "Why couldn't you take Central Avenue yesterday?",
+            "template": "The road [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "a fallen tree",
+              "was",
+              "were",
+              "blocked",
+              "by"
+            ],
+            "answers": [
+              1,
+              3,
+              4,
+              0
+            ],
+            "correct_sentence": "The road was blocked by a fallen tree.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "transit",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "were": "The road is singular."
+              }
+            }
+          },
+          {
+            "id": "first-passive-02",
+            "prompt": "Why hasn't the concert begun?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "delay",
+              "delayed",
+              "thunderstorm",
+              "opening act",
+              "by",
+              "a",
+              "the",
+              "was"
+            ],
+            "answers": [
+              6,
+              3,
+              7,
+              1,
+              4,
+              5,
+              2
+            ],
+            "correct_sentence": "The opening act was delayed by a thunderstorm.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "music",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "delay": "After was, use the past participle delayed."
+              }
+            }
+          },
+          {
+            "id": "first-passive-03",
+            "prompt": "Why are the books on a different floor now?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "during",
+              "renovation",
+              "moved",
+              "were",
+              "the",
+              "they"
+            ],
+            "answers": [
+              5,
+              3,
+              2,
+              0,
+              4,
+              1
+            ],
+            "correct_sentence": "They were moved during the renovation.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "libraries",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "first-passive-04",
+            "prompt": "What happened to the benches near the gym?",
+            "template": "They [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "for",
+              "took away",
+              "were",
+              "safety checks",
+              "taken away"
+            ],
+            "answers": [
+              2,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "They were taken away for safety checks.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "campus",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "took away": "Use the past participle taken away after were."
+              }
+            }
+          },
+          {
+            "id": "first-passive-05",
+            "prompt": "How did that chair get into the hall?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "it",
+              "the delivery team",
+              "by",
+              "was",
+              "left there"
+            ],
+            "answers": [
+              0,
+              3,
+              4,
+              2,
+              1
+            ],
+            "correct_sentence": "It was left there by the delivery team.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "workplace",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "first-passive-06",
+            "prompt": "Why can't I order those boots today?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "was",
+              "sold",
+              "the weekend",
+              "were",
+              "over",
+              "the last pair"
+            ],
+            "answers": [
+              5,
+              0,
+              1,
+              4,
+              2
+            ],
+            "correct_sentence": "The last pair was sold over the weekend.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "shopping",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "were": "The head of the subject is the singular pair."
+              }
+            }
+          },
+          {
+            "id": "first-passive-07",
+            "prompt": "Where did the crew film the final scene?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "was",
+              "near",
+              "it",
+              "filmed",
+              "Lake Erie"
+            ],
+            "answers": [
+              2,
+              0,
+              3,
+              1,
+              4
+            ],
+            "correct_sentence": "It was filmed near Lake Erie.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "movies",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "first-passive-08",
+            "prompt": "Why isn't the patio open?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "was",
+              "were",
+              "moved",
+              "the dining room",
+              "the chairs",
+              "into"
+            ],
+            "answers": [
+              4,
+              1,
+              2,
+              5,
+              3
+            ],
+            "correct_sentence": "The chairs were moved into the dining room.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "restaurants",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "was": "The chairs is plural."
+              }
+            }
+          },
+          {
+            "id": "first-passive-09",
+            "prompt": "When did the company announce the changes?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "announce",
+              "announced",
+              "were",
+              "my first day",
+              "on",
+              "the changes"
+            ],
+            "answers": [
+              5,
+              2,
+              1,
+              4,
+              3
+            ],
+            "correct_sentence": "The changes were announced on my first day.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "internships",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "announce": "Were needs the participle announced in the passive."
+              }
+            }
+          },
+          {
+            "id": "first-passive-10",
+            "prompt": "Who drew the pictures for your poster?",
+            "template": "They [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "one of my classmates",
+              "drawn",
+              "drew",
+              "were",
+              "by"
+            ],
+            "answers": [
+              3,
+              1,
+              4,
+              0
+            ],
+            "correct_sentence": "They were drawn by one of my classmates.",
+            "explanation": "Put the thing affected first. Then use be and the past participle to say what happened to it.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "passive",
+                "past_simple"
+              ],
+              "topic": "assignments",
+              "detail": "In a passive sentence, the subject receives the action. Say the road was closed, not the road was close. You can add by to name who did it when that matters.",
+              "examples": [
+                "The tickets were printed yesterday.",
+                "The bridge was closed after the storm."
+              ],
+              "distractor_notes": {
+                "drew": "Use drawn, the past participle, after were."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "compare-things",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "compare-things-01",
+            "prompt": "Should we leave by bus or take the ferry?",
+            "template": "The ferry [[1]] [[2]] [[3]] [[4]] at this hour.",
+            "bank": [
+              "is",
+              "than",
+              "faster",
+              "the bus",
+              "then"
+            ],
+            "answers": [
+              0,
+              2,
+              1,
+              3
+            ],
+            "correct_sentence": "The ferry is faster than the bus at this hour.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "transit",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "then": "Use than to introduce the other option."
+              }
+            }
+          },
+          {
+            "id": "compare-things-02",
+            "prompt": "Which hall is closer to the science building?",
+            "template": "West Hall [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "East Hall",
+              "than",
+              "closer",
+              "is",
+              "much",
+              "more"
+            ],
+            "answers": [
+              3,
+              4,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "West Hall is much closer than East Hall.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "campus",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "more": "Closer already carries the comparative ending."
+              }
+            }
+          },
+          {
+            "id": "compare-things-03",
+            "prompt": "What do you think of the new laptop?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "lighter",
+              "I used before",
+              "the one",
+              "than",
+              "it's",
+              "more lighter"
+            ],
+            "answers": [
+              4,
+              0,
+              3,
+              2,
+              1
+            ],
+            "correct_sentence": "It's lighter than the one I used before.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "technology",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "more lighter": "Don't add more to lighter."
+              }
+            }
+          },
+          {
+            "id": "compare-things-04",
+            "prompt": "Was this trail harder than the one last week?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "last week's trail",
+              "than",
+              "steeper",
+              "this trail",
+              "was"
+            ],
+            "answers": [
+              3,
+              4,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "This trail was steeper than last week's trail.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "sports",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "compare-things-05",
+            "prompt": "Which coat do you think I should buy?",
+            "template": "The blue one [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "than",
+              "looks",
+              "warmer",
+              "warmest",
+              "the black one"
+            ],
+            "answers": [
+              1,
+              2,
+              0,
+              4
+            ],
+            "correct_sentence": "The blue one looks warmer than the black one.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "shopping",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "warmest": "Use warmer when comparing two coats with than."
+              }
+            }
+          },
+          {
+            "id": "compare-things-06",
+            "prompt": "Should I order the bean soup or the chili?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "than",
+              "is",
+              "the bean soup",
+              "the chili",
+              "less spicy",
+              "then"
+            ],
+            "answers": [
+              2,
+              1,
+              4,
+              0,
+              3
+            ],
+            "correct_sentence": "The bean soup is less spicy than the chili.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "restaurants",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "then": "Use than, not then, for the comparison."
+              }
+            }
+          },
+          {
+            "id": "compare-things-07",
+            "prompt": "How does online class compare with last term?",
+            "template": "It's [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "taking",
+              "most convenient",
+              "the bus",
+              "than",
+              "to class",
+              "more convenient"
+            ],
+            "answers": [
+              5,
+              3,
+              0,
+              2,
+              4
+            ],
+            "correct_sentence": "It's more convenient than taking the bus to class.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "classes",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "most convenient": "Use the comparative more convenient with than."
+              }
+            }
+          },
+          {
+            "id": "compare-things-08",
+            "prompt": "Would you watch the second movie again?",
+            "template": "I thought [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "was",
+              "the first one",
+              "more funnier",
+              "funnier",
+              "than",
+              "it"
+            ],
+            "answers": [
+              5,
+              0,
+              3,
+              4,
+              1
+            ],
+            "correct_sentence": "I thought it was funnier than the first one.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "movies",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "more funnier": "Funnier already means more funny."
+              }
+            }
+          },
+          {
+            "id": "compare-things-09",
+            "prompt": "Is it cheaper to stay near the airport?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "than",
+              "the ones downtown",
+              "cheaper",
+              "usually",
+              "are",
+              "the rooms"
+            ],
+            "answers": [
+              5,
+              4,
+              3,
+              2,
+              0,
+              1
+            ],
+            "correct_sentence": "The rooms are usually cheaper than the ones downtown.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "travel",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "compare-things-10",
+            "prompt": "Did you like the second singer better?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "much",
+              "her voice",
+              "most clear",
+              "the first singer's",
+              "clearer",
+              "than",
+              "was"
+            ],
+            "answers": [
+              1,
+              6,
+              0,
+              4,
+              5,
+              3
+            ],
+            "correct_sentence": "Her voice was much clearer than the first singer's.",
+            "explanation": "Put the comparative form before than when you name what you are comparing it with.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "comparisons",
+                "adverbs"
+              ],
+              "topic": "music",
+              "detail": "Use short forms like cheaper and longer. Some adjectives use more, as in more reliable than. Don't combine more with an -er form, or use then when you mean a comparison.",
+              "examples": [
+                "The train is faster than the bus.",
+                "The second seat is more comfortable than the first."
+              ],
+              "distractor_notes": {
+                "most clear": "Use clearer to compare two voices with than."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "relative-people-things",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "relative-people-things-01",
+            "prompt": "Who's running the tour this morning?",
+            "template": "The student [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "is leading",
+              "who",
+              "which",
+              "our emails",
+              "answered",
+              "the tour"
+            ],
+            "answers": [
+              1,
+              4,
+              3,
+              0,
+              5
+            ],
+            "correct_sentence": "The student who answered our emails is leading the tour.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "campus",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "which": "Use who for the student."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-02",
+            "prompt": "How did you find your passport?",
+            "template": "The driver [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "found",
+              "who",
+              "called",
+              "the hotel",
+              "he",
+              "my passport"
+            ],
+            "answers": [
+              1,
+              0,
+              5,
+              2,
+              3
+            ],
+            "correct_sentence": "The driver who found my passport called the hotel.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "travel",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "he": "Who is already the subject of found."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-03",
+            "prompt": "Who's bringing the extra guitar?",
+            "template": "The neighbor [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "who",
+              "which",
+              "upstairs",
+              "is bringing",
+              "it",
+              "lives"
+            ],
+            "answers": [
+              0,
+              5,
+              2,
+              3,
+              4
+            ],
+            "correct_sentence": "The neighbor who lives upstairs is bringing it.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "music",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "which": "Use who to describe a person."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-04",
+            "prompt": "Which bag did you say was yours?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]].",
+            "bank": [
+              "that",
+              "the striped handle",
+              "has",
+              "the bag",
+              "who",
+              "mine",
+              "is"
+            ],
+            "answers": [
+              3,
+              0,
+              2,
+              1,
+              6,
+              5
+            ],
+            "correct_sentence": "The bag that has the striped handle is mine.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "shopping",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "who": "Use that for a bag, not who."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-05",
+            "prompt": "Who can help me with the printer?",
+            "template": "The person [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "it yesterday",
+              "on this floor",
+              "who",
+              "fixed",
+              "works"
+            ],
+            "answers": [
+              2,
+              3,
+              0,
+              4,
+              1
+            ],
+            "correct_sentence": "The person who fixed it yesterday works on this floor.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "workplace",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "relative-people-things-06",
+            "prompt": "Which computer should I use?",
+            "template": "The computer [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "available",
+              "has",
+              "is",
+              "that",
+              "who",
+              "a blue sticker"
+            ],
+            "answers": [
+              3,
+              1,
+              5,
+              2,
+              0
+            ],
+            "correct_sentence": "The computer that has a blue sticker is available.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "classes",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "who": "Use that for the computer."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-07",
+            "prompt": "Which actor did the audience seem to like best?",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]].",
+            "bank": [
+              "which",
+              "the",
+              "who",
+              "the grandmother",
+              "played",
+              "the loudest applause",
+              "got",
+              "actor"
+            ],
+            "answers": [
+              1,
+              7,
+              2,
+              4,
+              3,
+              6,
+              5
+            ],
+            "correct_sentence": "The actor who played the grandmother got the loudest applause.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "movies",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "which": "Use who for the actor."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-08",
+            "prompt": "Which dish did you order last time?",
+            "template": "I ordered [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "grilled vegetables",
+              "the dish",
+              "comes",
+              "that",
+              "with",
+              "come"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              4,
+              0
+            ],
+            "correct_sentence": "I ordered the dish that comes with grilled vegetables.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "restaurants",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "come": "The dish is singular, so the description uses comes."
+              }
+            }
+          },
+          {
+            "id": "relative-people-things-09",
+            "prompt": "Who's going to take photos at the party?",
+            "template": "The friend [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "will take",
+              "them",
+              "who",
+              "took",
+              "our team photos"
+            ],
+            "answers": [
+              2,
+              3,
+              4,
+              0,
+              1
+            ],
+            "correct_sentence": "The friend who took our team photos will take them.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "social",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "relative-people-things-10",
+            "prompt": "Who brought your phone back?",
+            "template": "The woman [[1]] [[2]] [[3]] [[4]] [[5]].",
+            "bank": [
+              "on the bus",
+              "found",
+              "she",
+              "it",
+              "brought it back",
+              "who"
+            ],
+            "answers": [
+              5,
+              1,
+              3,
+              0,
+              4
+            ],
+            "correct_sentence": "The woman who found it on the bus brought it back.",
+            "explanation": "Put the description right after the person or thing it describes. Who usually points to a person.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "relative_clauses",
+                "agreement"
+              ],
+              "topic": "personal",
+              "detail": "A relative clause gives extra information about a noun. In the clerk who found it, who stands for the clerk and is the subject of found. Don't add another subject like he inside that clause.",
+              "examples": [
+                "The neighbor who found my keys called me.",
+                "The bag that has the red strap is mine."
+              ],
+              "distractor_notes": {
+                "she": "Who already acts as the subject of found."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "embedded-wh-basics",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "embedded-wh-basics-01",
+            "prompt": "I'm returning these books before class.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "is",
+              "do",
+              "know",
+              "where",
+              "does",
+              "the return desk",
+              "you"
+            ],
+            "answers": [
+              1,
+              6,
+              2,
+              3,
+              5,
+              0
+            ],
+            "correct_sentence": "Do you know where the return desk is?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "libraries",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "does": "Does doesn't belong in the embedded where clause."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-02",
+            "prompt": "The registration page won't load.",
+            "template": "[[1]] [[2]] [[3]] when [[4]] [[5]]?",
+            "bank": [
+              "can",
+              "does open",
+              "you",
+              "the system",
+              "tell me",
+              "opens"
+            ],
+            "answers": [
+              0,
+              2,
+              4,
+              3,
+              5
+            ],
+            "correct_sentence": "Can you tell me when the system opens?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "registration",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "does open": "Use the system opens in this embedded question."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-03",
+            "prompt": "They moved the airport shuttle stop.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "you",
+              "where",
+              "could",
+              "is",
+              "the new stop",
+              "tell me"
+            ],
+            "answers": [
+              2,
+              0,
+              5,
+              1,
+              4,
+              3
+            ],
+            "correct_sentence": "Could you tell me where the new stop is?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "transit",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-wh-basics-04",
+            "prompt": "I want to get to the arena before warmups.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "open",
+              "you",
+              "when",
+              "do",
+              "opens",
+              "know",
+              "the doors"
+            ],
+            "answers": [
+              3,
+              1,
+              5,
+              2,
+              6,
+              0
+            ],
+            "correct_sentence": "Do you know when the doors open?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "sports",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "opens": "The plural doors takes open."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-05",
+            "prompt": "I'd like to make a copy of this video.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] [[7]]?",
+            "bank": [
+              "can",
+              "me",
+              "you",
+              "show",
+              "how",
+              "does work",
+              "works",
+              "this button"
+            ],
+            "answers": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              7,
+              6
+            ],
+            "correct_sentence": "Can you show me how this button works?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "technology",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "does work": "Inside the question, use this button works."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-06",
+            "prompt": "We can still meet at the food truck tonight.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "closes",
+              "it",
+              "what time",
+              "know",
+              "you",
+              "do",
+              "does close"
+            ],
+            "answers": [
+              5,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "Do you know what time it closes?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "restaurants",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "does close": "Use it closes in the inner question."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-07",
+            "prompt": "They're selling tickets for the school musical.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "cost",
+              "can",
+              "costs",
+              "tell me",
+              "how much",
+              "you",
+              "a ticket"
+            ],
+            "answers": [
+              1,
+              5,
+              3,
+              4,
+              6,
+              2
+            ],
+            "correct_sentence": "Can you tell me how much a ticket costs?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "music",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "cost": "The singular a ticket takes costs here."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-08",
+            "prompt": "I have to send the package before lunch.",
+            "template": "Do you know [[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "into",
+              "the courier",
+              "this building",
+              "gets",
+              "how"
+            ],
+            "answers": [
+              4,
+              1,
+              3,
+              0,
+              2
+            ],
+            "correct_sentence": "Do you know how the courier gets into this building?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "workplace",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "embedded-wh-basics-09",
+            "prompt": "I haven't met the new club advisor.",
+            "template": "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]?",
+            "bank": [
+              "are",
+              "where",
+              "know",
+              "you",
+              "her office",
+              "is",
+              "do"
+            ],
+            "answers": [
+              6,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "correct_sentence": "Do you know where her office is?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "campus",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "are": "Her office is singular and takes is."
+              }
+            }
+          },
+          {
+            "id": "embedded-wh-basics-10",
+            "prompt": "The train is running on a holiday schedule.",
+            "template": "Do you know [[1]] [[2]] [[3]] [[4]] [[5]]?",
+            "bank": [
+              "for",
+              "leave",
+              "Boston",
+              "when",
+              "the last train",
+              "leaves"
+            ],
+            "answers": [
+              3,
+              4,
+              5,
+              0,
+              2
+            ],
+            "correct_sentence": "Do you know when the last train leaves for Boston?",
+            "explanation": "After a phrase like do you know, use normal statement order inside the question: subject, then verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "embedded_questions",
+                "noun_clauses"
+              ],
+              "topic": "travel",
+              "detail": "In where the store is, where introduces the information you want. The store comes before is. Where is the store is the order of a direct question, not a question inside another question.",
+              "examples": [
+                "Do you know when the pool closes?",
+                "Can you tell me where the entrance is?"
+              ],
+              "distractor_notes": {
+                "leave": "The last train takes leaves."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "time-conjunctions",
+        "type": "build_a_sentence",
+        "instructions": "Arrange the words and phrases to complete the reply.",
+        "items": [
+          {
+            "id": "time-conjunctions-01",
+            "prompt": "What time do you want to meet tomorrow?",
+            "template": "Let's meet [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "ends",
+              "your class",
+              "after",
+              "right"
+            ],
+            "answers": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "correct_sentence": "Let's meet right after your class ends.",
+            "explanation": "Use when, before, or after to link a time to a complete idea with a subject and verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "complex_sentences",
+                "prepositions"
+              ],
+              "topic": "plans",
+              "detail": "A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.",
+              "examples": [
+                "We can talk when the movie ends.",
+                "I'll call you after I get home."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "time-conjunctions-02",
+            "prompt": "Should I put the food away now?",
+            "template": "Wait [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "the soup",
+              "down",
+              "until",
+              "cools",
+              "cool"
+            ],
+            "answers": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "correct_sentence": "Wait until the soup cools down.",
+            "explanation": "Use when, before, or after to link a time to a complete idea with a subject and verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "complex_sentences",
+                "prepositions"
+              ],
+              "topic": "restaurants",
+              "detail": "A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.",
+              "examples": [
+                "We can talk when the movie ends.",
+                "I'll call you after I get home."
+              ],
+              "distractor_notes": {
+                "cool": "The soup is singular and needs cools."
+              }
+            }
+          },
+          {
+            "id": "time-conjunctions-03",
+            "prompt": "When can we look over the room?",
+            "template": "We can go in [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "over",
+              "as soon as",
+              "is",
+              "the event"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              0
+            ],
+            "correct_sentence": "We can go in as soon as the event is over.",
+            "explanation": "Use when, before, or after to link a time to a complete idea with a subject and verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "complex_sentences",
+                "prepositions"
+              ],
+              "topic": "campus",
+              "detail": "A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.",
+              "examples": [
+                "We can talk when the movie ends.",
+                "I'll call you after I get home."
+              ],
+              "distractor_notes": {}
+            }
+          },
+          {
+            "id": "time-conjunctions-04",
+            "prompt": "When will you send me the pictures?",
+            "template": "I'll send them [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "home tonight",
+              "when",
+              "get",
+              "I",
+              "will get"
+            ],
+            "answers": [
+              1,
+              3,
+              2,
+              0
+            ],
+            "correct_sentence": "I'll send them when I get home tonight.",
+            "explanation": "Use when, before, or after to link a time to a complete idea with a subject and verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "complex_sentences",
+                "prepositions"
+              ],
+              "topic": "personal",
+              "detail": "A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.",
+              "examples": [
+                "We can talk when the movie ends.",
+                "I'll call you after I get home."
+              ],
+              "distractor_notes": {
+                "will get": "After when, use get to talk about this future time."
+              }
+            }
+          },
+          {
+            "id": "time-conjunctions-05",
+            "prompt": "What do you want me to do at the hotel?",
+            "template": "Text me [[1]] [[2]] [[3]] [[4]].",
+            "bank": [
+              "when",
+              "will give",
+              "gives",
+              "you your key",
+              "the front desk"
+            ],
+            "answers": [
+              0,
+              4,
+              2,
+              3
+            ],
+            "correct_sentence": "Text me when the front desk gives you your key.",
+            "explanation": "Use when, before, or after to link a time to a complete idea with a subject and verb.",
+            "sentencelab": {
+              "format": "MIXED",
+              "level": "B1",
+              "tags": [
+                "complex_sentences",
+                "prepositions"
+              ],
+              "topic": "travel",
+              "detail": "A word like after can be followed by a noun, as in after class, or a subject and verb, as in after class ends. A longer time phrase needs both parts.",
+              "examples": [
+                "We can talk when the movie ends.",
+                "I'll call you after I get home."
+              ],
+              "distractor_notes": {
+                "will give": "In this time clause, use gives, not will give."
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

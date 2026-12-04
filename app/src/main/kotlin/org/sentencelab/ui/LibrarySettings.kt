@@ -50,11 +50,12 @@ fun LibraryScreen(
     val missed = remember(state.reviews) { state.reviews.mapTo(mutableSetOf()) { it.exerciseId } }
     val choices = remember(state.catalog, query, selectedPack, level, state.bookmarks, savedOnly, missedOnly, missed) {
         state.catalog.filter {
-            (selectedPack == null || it.packId == selectedPack) &&
+            (if (selectedPack != null) it.packId == selectedPack else !it.archived || savedOnly || missedOnly) &&
                 (level == null || it.item.sentencelab.level == level) &&
                 (!savedOnly || it.id in state.bookmarks) &&
                 (!missedOnly || it.id in missed) &&
                 (it.item.prompt.contains(query.trim(), ignoreCase = true) ||
+                    it.item.sentencelab.topic.contains(query.trim(), ignoreCase = true) ||
                     it.item.sentencelab.tags.any { tag -> tag.contains(query.trim(), ignoreCase = true) })
         }
     }
@@ -78,19 +79,18 @@ fun LibraryScreen(
             item {
                 LabCard {
                     Choice(stringResource(R.string.question_packs), selectedPack ?: "",
-                        listOf("" to stringResource(R.string.all_packs)) + state.packs.map { it.id to it.title }) {
+                         listOf("" to stringResource(R.string.all_packs)) + state.packs.map {
+                             it.id to if (it.archived) stringResource(R.string.archived_pack, it.title) else it.title
+                         }) {
                         selectedPack = it.ifEmpty { null }
                     }
                     if (selectedPack != null) {
                         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             val packId = selectedPack
                             OutlinedButton(onClick = {
-                                val mode = if (state.catalog.any { it.packId == packId && it.item.sentencelab.format == Format.WORDS }) {
-                                    Mode.QUICK
-                                } else Mode.PHRASES
-                                start(PracticeOptions(mode = mode, length = 10, level = level), packId, null)
+                                 start(PracticeOptions(length = 10, level = level), packId, null)
                             }) { Text(stringResource(R.string.practice_pack)) }
-                            if (choices.count { it.item.sentencelab.format == Format.WORDS } >= 10) {
+                             if (choices.count { !it.archived } >= 10) {
                                 OutlinedButton(onClick = { start(PracticeOptions(mode = Mode.EXAM, level = level), packId, null) }) {
                                     Text(stringResource(R.string.exam))
                                 }
@@ -114,8 +114,7 @@ fun LibraryScreen(
                 val item = source.item
                 ElevatedCard(
                     onClick = {
-                        start(PracticeOptions(mode = if (item.sentencelab.format == Format.PHRASES) Mode.PHRASES else Mode.QUICK,
-                            length = 1), source.packId, source.id)
+                         start(PracticeOptions(length = 1), source.packId, source.id)
                     },
                     modifier = Modifier.fillMaxWidth(),
                 ) {
@@ -124,8 +123,7 @@ fun LibraryScreen(
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                             Text(item.prompt, style = MaterialTheme.typography.titleMedium)
                             val tags = item.sentencelab.tags.take(2).map { topicName(it) }
-                            val meta = listOfNotNull(item.sentencelab.level?.name,
-                                if (item.sentencelab.format == Format.PHRASES) stringResource(R.string.phrase_mode) else null) + tags
+                             val meta = listOfNotNull(item.sentencelab.level?.name) + tags
                             if (meta.isNotEmpty()) Text(meta.joinToString(" · "), style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
@@ -220,20 +218,6 @@ fun SettingsScreen(state: LabState, model: LabViewModel) {
                 model.settings { current -> current.copy(theme = it) }
             }
             Toggle(R.string.dynamic_colors, prefs.dynamic) { enabled -> model.settings { it.copy(dynamic = enabled) } }
-        }
-        Section(stringResource(R.string.languages))
-        LabCard {
-            Choice(stringResource(R.string.app_language), prefs.language,
-                listOf("system" to system, "en" to "English", "ru" to "Русский", "kk" to "Қазақша")) {
-                model.settings { current -> current.copy(language = it) }
-            }
-            Choice(stringResource(R.string.explanation_language), prefs.explanations,
-                listOf("system" to system, "en" to "English", "ru" to "Русский")) {
-                model.settings { current -> current.copy(explanations = it) }
-            }
-            Choice(stringResource(R.string.translations), prefs.translation,
-                listOf("after" to stringResource(R.string.after_answer), "always" to stringResource(R.string.always),
-                    "never" to stringResource(R.string.never))) { value -> model.settings { it.copy(translation = value) } }
         }
         Section(stringResource(R.string.study_preferences))
         LabCard {
