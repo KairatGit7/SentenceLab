@@ -19,6 +19,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
       - uses: android-actions/setup-android@v4.0.4
         with:
+          cmdline-tools-version: '15859902'
+          accept-android-sdk-licenses: true
+          log-accepted-android-sdk-licenses: false
           packages: 'platform-tools platforms;android-37.2 build-tools;36.0.0'
       - name: Check generated questions
         run: |
@@ -48,6 +51,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
       - uses: android-actions/setup-android@v4.0.4
         with:
+          cmdline-tools-version: '15859902'
+          accept-android-sdk-licenses: true
+          log-accepted-android-sdk-licenses: false
           packages: 'platform-tools platforms;android-37.2 build-tools;36.0.0'
       - name: Enable access to KVM
         run: |
