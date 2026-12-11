@@ -15,12 +15,16 @@ import java.util.UUID
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import org.sentencelab.ai.*
 import org.sentencelab.domain.*
 import org.sentencelab.storage.*
 
@@ -30,6 +34,15 @@ data class Ticket(val session: String, val index: Int, val round: Int) {
         fun of(session: SessionDraft) = Ticket(session.id, session.index, session.current.puzzle.round)
     }
 }
+
+data class AiSettingsState(
+    val configuration: AiConfiguration = AiConfiguration(),
+    val loaded: Boolean = false,
+    val saving: Boolean = false,
+    val error: AiFailure? = null,
+)
+
+data class AiReviewState(val text: String = "", val error: AiFailure? = null)
 
 data class LabState(
     val ready: Boolean = false,
@@ -45,6 +58,9 @@ data class LabState(
     val now: Long = System.currentTimeMillis(),
     val notice: Notice? = null,
     val sharedDocument: Boolean = false,
+    val aiSettings: AiSettingsState = AiSettingsState(),
+    val aiReviews: Map<Ticket, AiReviewState> = emptyMap(),
+    val aiActive: Ticket? = null,
 ) {
     val today: LocalDate get() = LocalDate.parse(activityDate(now))
     val topicIds: List<String> get() = catalog.filterNot { it.archived }.flatMap { it.item.sentencelab.tags }.distinct()
@@ -57,6 +73,8 @@ class LabViewModel @Inject constructor(
     @param:ApplicationContext private val context: Context,
     private val repository: LabRepository,
     private val preferences: PreferenceStore,
+    private val aiSettings: AiSettingsStore,
+    private val aiClient: AiClient,
 ) : ViewModel() {
     private val mutable = MutableStateFlow(LabState())
     val state = mutable.asStateFlow()
@@ -64,9 +82,18 @@ class LabViewModel @Inject constructor(
     private var visible = false
     private var checkpoint: Long? = null
     private var byId = emptyMap<String, LibraryExercise>()
+    private var aiJob: Job? = null
 
     init {
         initialize()
+        viewModelScope.launch {
+            try {
+                val configuration = withContext(Dispatchers.IO) { aiSettings.load().first }
+                mutable.update { it.copy(aiSettings = AiSettingsState(configuration, loaded = true)) }
+            } catch (error: AiException) {
+                mutable.update { it.copy(aiSettings = AiSettingsState(loaded = true, error = error.failure)) }
+            }
+        }
         viewModelScope.launch {
             repository.exercises.collect { items ->
                 byId = items.associateBy { it.id }
@@ -171,6 +198,7 @@ class LabViewModel @Inject constructor(
             openedAtMillis = now,
         )
         repository.start(draft)
+        clearAiReviews()
         checkpoint = SystemClock.elapsedRealtime().takeIf { visible }
         mutable.update { it.copy(session = draft, now = now) }
         launched()
@@ -271,6 +299,7 @@ class LabViewModel @Inject constructor(
     fun dismissResults() = operation {
         if (mutable.value.session?.closed == true) {
             repository.dismiss()
+            clearAiReviews()
             mutable.update { it.copy(session = null) }
         }
     }
@@ -315,6 +344,82 @@ class LabViewModel @Inject constructor(
     fun bookmark(id: String) = operation { repository.toggleBookmark(id) }
 
     fun settings(update: (Preferences) -> Preferences) = operation { preferences.update(update) }
+
+    fun saveAiSettings(configuration: AiConfiguration, key: String?, removeKey: Boolean, saved: () -> Unit) {
+        if (mutable.value.aiSettings.saving) return
+        mutable.update { it.copy(aiSettings = it.aiSettings.copy(saving = true, error = null)) }
+        viewModelScope.launch {
+            try {
+                val next = withContext(Dispatchers.IO) { aiSettings.save(configuration, key, removeKey) }
+                clearAiReviews()
+                mutable.update { it.copy(aiSettings = AiSettingsState(next, loaded = true)) }
+                saved()
+            } catch (error: AiException) {
+                mutable.update { it.copy(aiSettings = it.aiSettings.copy(saving = false, error = error.failure)) }
+            }
+        }
+    }
+
+    fun disconnectAi() {
+        if (mutable.value.aiSettings.saving) return
+        mutable.update { it.copy(aiSettings = it.aiSettings.copy(saving = true, error = null)) }
+        viewModelScope.launch {
+            try {
+                withContext(Dispatchers.IO) { aiSettings.clear() }
+                clearAiReviews()
+                mutable.update { it.copy(aiSettings = AiSettingsState(loaded = true)) }
+            } catch (error: AiException) {
+                mutable.update { it.copy(aiSettings = it.aiSettings.copy(saving = false, error = error.failure)) }
+            }
+        }
+    }
+
+    /** Invoked only after the user confirms the provider and the exact data to send. */
+    fun requestAiReview(ticket: Ticket) {
+        val snapshot = mutable.value
+        val draft = snapshot.session ?: return
+        if (draft.id != ticket.session || !canReviewWithAi(draft, ticket.index, ticket.round) ||
+            snapshot.aiActive != null || !snapshot.aiSettings.configuration.saved || snapshot.aiSettings.saving) return
+        val queued = draft.queue[ticket.index]
+        val item = byId[queued.exerciseId]?.item ?: return
+        val result = SentenceEngine.evaluate(item, queued.puzzle.slots)
+        if (result.outcome == Outcome.CORRECT) return
+        mutable.update { it.copy(aiActive = ticket, aiReviews = it.aiReviews - ticket) }
+        aiJob = viewModelScope.launch {
+            val response = try {
+                val text = withTimeout(60_000) {
+                    val (configuration, key) = withContext(Dispatchers.IO) { aiSettings.load() }
+                    if (configuration != snapshot.aiSettings.configuration) throw AiException(AiFailure.CONFIGURATION)
+                    aiClient.explain(configuration, key, AiReviewPrompt.instructions(configuration.language), AiReviewPrompt.data(item, result))
+                }
+                AiReviewState(text = text)
+            } catch (_: TimeoutCancellationException) {
+                AiReviewState(error = AiFailure.NETWORK)
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: AiException) {
+                AiReviewState(error = error.failure)
+            } catch (_: Exception) {
+                AiReviewState(error = AiFailure.NETWORK)
+            }
+            mutable.update {
+                if (it.aiActive != ticket) it else it.copy(
+                    aiActive = null, aiReviews = it.aiReviews.entries.toList().takeLast(11).associate { entry -> entry.toPair() } + (ticket to response),
+                )
+            }
+        }
+    }
+
+    fun cancelAiReview() {
+        aiJob?.cancel()
+        aiJob = null
+        mutable.update { it.copy(aiActive = null) }
+    }
+
+    private fun clearAiReviews() {
+        cancelAiReview()
+        mutable.update { it.copy(aiReviews = emptyMap()) }
+    }
 
     fun notice(notice: Notice?) { mutable.update { it.copy(notice = notice) } }
 

@@ -4,6 +4,8 @@ SentenceLab is a native, offline-first Android trainer for the TOEFL iBT Build a
 
 The bundled collection contains **300 original TOEFL iBT–style dialogues** at levels A2–C1. Exercises mix movable words and short phrases with fixed text, questions and statements, and optional distractors. The app and its teaching content are in English regardless of the device language. See [the content quality report](CONTENT_QUALITY_REPORT.md) for the ETS sources and the bank audit.
 
+Optional **AI mistake review** can explain a checked reply in English, Russian, or Kazakh using your own API, or prepare a prompt for an AI service where you already have an account. Normal practice and scoring remain offline.
+
 ## Install and practice
 
 Install the debug APK on Android 8.0 or later. After opening the app, tap **Quick start**. Tap a word or phrase to place it, an empty blank to select it, or a placed choice to return it to the bank. Touch and hold a choice to drag it. Filling the last blank checks the reply immediately. Tap **Learn more** for examples and details, **Next question** to continue, or **Try again** to correct a missed answer.
@@ -12,14 +14,24 @@ Install the debug APK on Android 8.0 or later. After opening the app, tap **Quic
 
 ## Build locally
 
-Install JDK 21 and Android SDK packages `platforms;android-37.2`, `build-tools;36.0.0`, and `platform-tools`. Set `JAVA_HOME` and `ANDROID_HOME` for the terminal session, or point Android Studio at the SDK. The wrapper installs the pinned Gradle version.
+Install a standard full JDK 21, such as OpenJDK or Eclipse Temurin (including `javac` and `jlink`, not just the Java runtime), and Android SDK packages `platforms;android-37.2`, `build-tools;36.0.0`, and `platform-tools`. GraalVM 21 is incompatible with Android's JDK image transform. Set `JAVA_HOME` and `ANDROID_HOME` for the terminal session, or point Android Studio at the SDK. The wrapper installs the pinned Gradle version and downloads the Maven dependencies; no system Gradle or Kotlin installation is needed. The question-bank checker uses Python 3 and its standard library, with no pip dependencies.
 
 Linux or macOS:
 
 ```sh
+. ./tools/env.sh
 chmod +x gradlew
 ./gradlew assembleDebug :domain:test testDebugUnitTest lintDebug
 ./gradlew connectedDebugAndroidTest
+```
+
+`tools/env.sh` selects a compatible installed JDK 21 and Android SDK (including common Linux, macOS, Jabba, and SDKMAN locations, and a user-local JDK at `~/.local/share/sentencelab/jdk-21`), and adds the Android tools to this shell's `PATH`. Source it in each new terminal; it does not change your system Java default or shell startup files. Custom locations can be supplied through `JAVA_HOME` and `ANDROID_HOME` before sourcing it. On Arch Linux, `jre21-openjdk` is only a runtime; use `jdk21-openjdk` or another full JDK 21.
+
+If SDK packages are missing, install Android SDK Command-line Tools through Android Studio's SDK Manager, then run:
+
+```sh
+. ./tools/env.sh
+sdkmanager 'platforms;android-37.2' 'build-tools;36.0.0' 'platform-tools'
 ```
 
 Windows PowerShell:
@@ -51,7 +63,18 @@ If the emulator reports a modem address-resolution error for `::1`, retry with `
 
 Open **Library → Import JSON** to pick a file, or **Paste JSON** to use the clipboard. You can also share a JSON document into SentenceLab. A pack must pass local validation before anything is saved. Duplicate pack IDs or equivalent exercises produce an error. Choose a pack in Library to export it.
 
-Under **Settings → Local data**, export progress or create a local backup. Restoring a backup merges its learning data with existing data. Under **Library → Generate AI prompt**, pick a level, question count, and topics. Paste the copied prompt into an AI tool of your choice and import its JSON response. SentenceLab itself makes no network requests.
+Under **Settings → Local data**, export progress or create a local backup. Restoring a backup merges its learning data with existing data. Under **Library → Generate AI prompt**, pick a level, question count, and topics. Paste the copied prompt into an AI tool of your choice and import its JSON response. Generating this question-pack prompt does not make a network request.
+
+## AI mistake review
+
+After an incorrect answer, or after submitting an exam, use the **AI mistake review** card:
+
+- **Explain via API:** first configure **Settings → AI mistake review → Configure AI API** with your provider's HTTPS base URL, exact model ID, API key, and explanation language. Examples of base URLs are `https://api.openai.com/v1` and `https://openrouter.ai/api/v1`. The model must support OpenAI-compatible `POST /chat/completions`, text responses, and `max_tokens`. Native Anthropic Messages and Responses-only models are not supported; use a compatible gateway or the account option instead. Your own server may omit a key, but must use HTTPS with a trusted certificate.
+- **Use my AI account:** choose a language, copy or share the prepared prompt, and paste it into ChatGPT, Claude, or another service where you are logged in. Buttons can open ChatGPT or Claude in your browser. Your existing subscription works in that service, subject to its limits; the answer stays there. This is a manual handoff, not embedded OAuth or an in-app subscription integration. SentenceLab never asks for an account password or browser session token.
+
+API subscriptions and chat subscriptions are generally billed separately. Saving a connection makes no API request. Before each API review, SentenceLab shows the destination and exercise data and asks for confirmation. It sends only that exercise, your reply, and its reference explanation—not your progress or history. There are no automatic requests or retries. Canceling locally may not stop provider processing or billing once a request has been sent.
+
+Connection details and API keys are encrypted using Android Keystore, are excluded from exports/backups, and can be deleted in Settings. Changing a base URL requires explicitly re-entering or removing its saved key. Redirects and plaintext HTTP are not allowed. AI answers are advisory, may be wrong, never alter local scores, and are kept only in memory for the current session. Review is unavailable during an active exam.
 
 See [Question schema](QUESTION_SCHEMA.md) for the upstream format, supported extensions, and backup format. See [Architecture](ARCHITECTURE.md) and [Project status](PROJECT_STATUS.md) for implementation and verification details.
 

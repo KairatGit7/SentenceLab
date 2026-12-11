@@ -10,7 +10,7 @@
 - System file and clipboard import, Android share intake, pack and progress exports, local backup, and a prompt generator that works without an AI account.
 - Debug APK, Gradle wrapper, JVM and Compose test source, Room schema, and a GitHub Actions workflow.
 
-## Verification
+## Verification (baseline, before optional AI review)
 
 | Check | Result |
 | --- | --- |
@@ -30,3 +30,12 @@ The Linux build uses the Gradle 9.9.3 wrapper with JDK 21 and Android SDK 37.2. 
 The bundled exercises were reviewed for conversational context, English feedback, and alternative readings. The validation suite cannot establish that it covers every natural alternative reply. Independent linguistic, TalkBack, and device performance testing remain outstanding.
 
 The Kotlin compiler is pinned to 2.4.21. Hilt 2.61 rejected 2.5.0 metadata during compilation. The local backup restores learning data and keeps device-specific settings on the device.
+
+## Optional AI mistake review — 1.1.0
+
+- Added user-configured OpenAI-compatible HTTPS Chat Completions with a base URL, model ID, optional API key, and English/Russian/Kazakh explanation language.
+- Added copy/share and browser handoff to existing AI accounts. This is not embedded OAuth: chat subscriptions remain in the external service and do not supply API credits.
+- Added per-request data preview and consent, post-grading/post-exam eligibility checks, Android Keystore encryption, explicit key decisions on destination changes, safe errors, response limits, and no automatic requests/retries. Normal scoring and practice remain offline. The app now declares internet permission for optional API review.
+- `assembleDebug`, `:domain:test`, `testDebugUnitTest`, `lintDebug`, and `assembleDebugAndroidTest` passed. All **33 JVM tests** and **13 instrumented tests** passed on the read-only Pixel 7 API 33 emulator. Lint has zero errors and four existing warnings (locale bundles and pinned Kotlin versions).
+- Tests cover prompt content, stale retry rounds, active-exam restrictions, HTTP transport and response handling using mock connections, encrypted storage, key replacement/removal, settings persistence, consent cancellation, and account prompt copying. No live paid-provider call or external-account login was made; real-provider compatibility still needs verification with user credentials.
+- The question-bank reproducibility check passed. APK signature verification passed; the package is version code **2**, version name **1.1.0**. APK: `app/build/outputs/apk/debug/app-debug.apk`; SHA-256: `30aed1ff98d71dfd6934904fd5b498d1d9d0cde4c349057dbd55bb0494778e47`.

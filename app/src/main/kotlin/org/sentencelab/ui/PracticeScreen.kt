@@ -44,7 +44,7 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
         return
     }
     if (draft.closed) {
-        SessionResults(state, draft) { model.dismissResults(); progress() }
+        SessionResults(state, draft, model) { model.dismissResults(); progress() }
         return
     }
     val ticket = Ticket.of(draft)
@@ -158,6 +158,7 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
                     if (evaluation != null) {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             Feedback(item, evaluation, Modifier.bringIntoViewRequester(feedbackAnchor))
+                            AiReviewCard(item, evaluation, ticket, state, model)
                             if (!correct) OutlinedButton(onClick = { model.retry(ticket) }, modifier = Modifier.fillMaxWidth()) {
                                 Text(stringResource(R.string.retry))
                             }
@@ -387,11 +388,13 @@ fun Feedback(item: Exercise, evaluation: Evaluation, modifier: Modifier = Modifi
 }
 
 @Composable
-private fun SessionResults(state: LabState, draft: SessionDraft, done: () -> Unit) {
+private fun SessionResults(state: LabState, draft: SessionDraft, model: LabViewModel, done: () -> Unit) {
     val catalog = remember(state.catalog) { state.catalog.associateBy { it.id } }
     val entries = remember(catalog, draft) {
-        draft.queue.filter { !draft.options.instant || it.puzzle.graded }.mapNotNull { queued ->
-            catalog[queued.exerciseId]?.item?.let { it to SentenceEngine.evaluate(it, queued.puzzle.slots) }
+        draft.queue.mapIndexedNotNull { index, queued ->
+            if (draft.options.instant && !queued.puzzle.graded) null else catalog[queued.exerciseId]?.item?.let {
+                Triple(it, SentenceEngine.evaluate(it, queued.puzzle.slots), Ticket(draft.id, index, queued.puzzle.round))
+            }
         }
     }
     val records = state.records.filter { it.sessionId == draft.id && it.round == 0 }
@@ -413,8 +416,10 @@ private fun SessionResults(state: LabState, draft: SessionDraft, done: () -> Uni
             Button(onClick = done, modifier = Modifier.fillMaxWidth()) { Text(stringResource(R.string.view_progress)) }
         }
         items(entries.size) { index ->
-            val (item, result) = entries[index]
+            val (item, result, ticket) = entries[index]
             Feedback(item, result)
+            Spacer(Modifier.height(8.dp))
+            AiReviewCard(item, result, ticket, state, model)
         }
     }
 }

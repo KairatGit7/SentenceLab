@@ -66,6 +66,7 @@ class PracticeFlowTest {
         ui.waitUntilAtLeastOneExists(hasTestTag("quickStart"), startupTimeout)
         ui.onNodeWithTag("quickStart").performScrollTo().performClick()
         ui.waitUntilAtLeastOneExists(hasTestTag("bank"), 15_000)
+        ui.onNodeWithTag("aiReview").assertDoesNotExist()
         ui.onNodeWithTag("nav-practice").assertDoesNotExist()
         ui.onNodeWithText("Submit session").assertDoesNotExist()
     }
@@ -96,6 +97,7 @@ class PracticeFlowTest {
         repeat(blanks) { ui.onAllNodes(tokens).onFirst().performScrollTo().performClick() }
         ui.onNodeWithTag("feedback").assertDoesNotExist()
         ui.onNodeWithTag("learnMore").assertDoesNotExist()
+        ui.onNodeWithTag("aiReview").assertDoesNotExist()
         ui.onNodeWithText(ui.activity.getString(R.string.bank_help)).assertDoesNotExist()
         ui.onNodeWithText("Submit session").performClick()
         ui.onAllNodesWithText("Submit session").onLast().performClick()

@@ -143,7 +143,7 @@
     <string name="create_backup">Create backup</string>
     <string name="restore_backup">Restore backup</string>
     <string name="export_progress">Export progress</string>
-    <string name="privacy">Practice and progress stay on this device. You can export them to a file at any time.</string>
+    <string name="privacy">Practice and progress stay on this device. Optional AI review sends only the displayed exercise and your reply to your chosen provider after confirmation. Copying or sharing a prompt sends it to the app you choose. You can export your learning data at any time; API keys are never included.</string>
     <string name="disclaimer">SentenceLab is an independent educational app and is not affiliated with ETS. Scores are for practice only.</string>
     <string name="cancel">Cancel</string>
     <string name="ok">OK</string>

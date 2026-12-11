@@ -228,6 +228,7 @@ fun SettingsScreen(state: LabState, model: LabViewModel) {
                 model.settings { current -> current.copy(goal = it.toInt()) }
             }
         }
+        AiSettingsCard(state, model)
         Section(stringResource(R.string.local_data))
         LabCard {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

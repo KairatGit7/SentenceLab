@@ -28,6 +28,14 @@ A complete incorrect first attempt makes an exercise due today. A correct first 
 
 The progress screen measures first attempts per question visit. Incomplete exam items contribute zero to first-attempt accuracy and are omitted from the count of questions answered and the average response time. Repeated mistakes are complete incorrect first attempts grouped by exercise. Topic recommendations use observed first-attempt accuracy in tagged exercises with at least two first attempts and at least one miss.
 
+## Optional AI review
+
+The `:domain` module builds a grammar-review prompt from the exercise and evaluated reply and enforces post-grading/post-exam eligibility. `:app` owns the OpenAI-compatible HTTPS Chat Completions transport, Android Keystore–encrypted connection store, settings UI, consent preview, and account handoff. No new third-party networking or security dependency is required.
+
+The ViewModel snapshots the selected provider at consent time and checks the session ID, queue position, and retry round before invoking a model. Requests run outside the session-mutation mutex so the exam clock and persistence are not blocked. A single request can be active, with bounded request/response sizes and timeouts, no redirects, and no automatic retries. Provider errors are mapped to fixed messages; raw provider bodies and secrets are not logged or shown. Keys never enter observable UI state or saved instance state. The settings dialog uses a secure text field and secure window.
+
+AI responses are plain selectable text, not rendered HTML or executable links. Up to twelve explanations remain in memory; starting/dismissing a session or changing/deleting the connection clears them. Requests cannot change scoring or database history. Copy/share is a user-driven alternative for accounts/subscriptions: it does not collect login credentials, call undocumented account APIs, or return the external chat response to SentenceLab.
+
 ## Upstream reuse
 
 The original project was inspected at commit `3de6c7dcbad3df4b3a7565a3199e5fd522290a86`. The Kotlin engine adapts `src/lib/sentence.ts`, the Build a Sentence parts of `src/schema/test.ts`, `src/engine/scoring.ts`, and `src/engine/timing.ts`. The editor follows the upstream numbered-blank and word-bank model and adapts bank capitalization. The JSON intake and external generation prompt follow the upstream documentation and generation workflow. The upstream sample drill is included as a compatibility test fixture under its MIT license. See [Third-party notices](THIRD_PARTY_NOTICES.md).
