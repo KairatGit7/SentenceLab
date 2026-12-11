@@ -1,0 +1,30 @@
+<resources>
+    <string name="unlock_practice">Unlock practice</string>
+    <string name="unlock_intro">Do one short sentence exercise after each phone unlock. Skip instantly whenever you need your phone.</string>
+    <string name="unlock_enable">Practice after unlocking</string>
+    <string name="unlock_consent">This optional mode shows one offline exercise over other apps after the phone is unlocked. It does not replace your lock screen, ask for a PIN, or restrict access to your phone. Skip is always available with no countdown or penalty. Completed replies count toward your progress; skipped or unfinished replies do not. You can turn this mode off here or from its persistent notification.</string>
+    <string name="unlock_limitations">Android requires overlay access and an ongoing notification. Monitoring may use extra battery; some phone makers require allowing background activity. Force stop or system restrictions can pause it—reopen SentenceLab to resume. Exercises are suppressed during an active exam or call audio. Normal sessions are never replaced.</string>
+    <string name="unlock_overlay_allowed">Display over other apps: allowed</string>
+    <string name="unlock_overlay_needed">Display over other apps: permission needed</string>
+    <string name="unlock_allow_overlay">Allow display over other apps</string>
+    <string name="unlock_notifications_allowed">Notifications: allowed</string>
+    <string name="unlock_notifications_needed">Notifications: permission needed</string>
+    <string name="unlock_allow_notifications">Allow monitoring notification</string>
+    <string name="unlock_running">Monitoring is running. Your next unlock will offer one exercise.</string>
+    <string name="unlock_paused">Monitoring is paused or a permission is missing. Check permissions and resume.</string>
+    <string name="unlock_resume">Check and resume</string>
+    <string name="unlock_preview">Preview one exercise</string>
+    <string name="unlock_one_question">One exercise, then back to your phone</string>
+    <string name="unlock_done">Done</string>
+    <string name="unlock_skip_help">Filling the last blank checks your reply. Skip at any time without affecting your score.</string>
+    <string name="unlock_saving">Saving your completed answer…</string>
+    <string name="unlock_saved">Saved to your progress.</string>
+    <string name="unlock_save_failed">Could not save this answer. Retry saving, or close the exercise.</string>
+    <string name="unlock_notification_channel">Persistent controls for optional exercises after unlocking.</string>
+    <string name="unlock_notification_title">Unlock practice is on</string>
+    <string name="unlock_notification_text">One exercise after unlocking. Skip anytime, or turn off below.</string>
+    <string name="unlock_turn_off">Turn off</string>
+    <string name="unlock_start_failed">Could not start unlock practice</string>
+    <string name="unlock_permissions_needed">Allow display over other apps and notifications, then try again.</string>
+    <string name="unlock_settings_unavailable">This device could not open the required Android settings</string>
+</resources>

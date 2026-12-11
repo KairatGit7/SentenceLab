@@ -54,6 +54,11 @@ class MainActivity : AppCompatActivity() {
         if (savedInstanceState == null) handleShare(intent)
         setContent {
             val state by model.state.collectAsStateWithLifecycle()
+            LaunchedEffect(state.preferences.unlockPractice) {
+                if (state.preferences.unlockPractice && org.sentencelab.unlock.UnlockPermissions.ready(this@MainActivity)) {
+                    model.resumeUnlockPractice()
+                }
+            }
             val dark = when (state.preferences.theme) {
                 "dark" -> true
                 "light" -> false

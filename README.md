@@ -6,11 +6,25 @@ The bundled collection contains **300 original TOEFL iBT–style dialogues** at 
 
 Optional **AI mistake review** can explain a checked reply in English, Russian, or Kazakh using your own API, or prepare a prompt for an AI service where you already have an account. Normal practice and scoring remain offline.
 
+Optional **Unlock practice** offers one offline exercise after unlocking your phone, with an immediate, penalty-free **Skip** button.
+
 ## Install and practice
 
 Install the debug APK on Android 8.0 or later. After opening the app, tap **Quick start**. Tap a word or phrase to place it, an empty blank to select it, or a placed choice to return it to the bank. Touch and hold a choice to drag it. Filling the last blank checks the reply immediately. Tap **Learn more** for examples and details, **Next question** to continue, or **Try again** to correct a missed answer.
 
 **Exam mode** runs ten items of varied structures under one 6:30 SentenceLab practice clock by default. Correctness and explanations are revealed after submission or timeout. **Practice** also offers individual grammar topics, custom sessions, and spaced mistake review. Upgrades preserve existing progress, bookmarks, and resumable sessions; older built-in packs appear under their archived Library entries.
+
+### One exercise after unlocking
+
+1. Open **Settings → Unlock practice → Practice after unlocking**.
+2. Read the explanation and grant Android's **Display over other apps** access and notification permission. Then confirm **Practice after unlocking**. The mode is off by default; simply granting permissions does not enable it.
+3. Use **Preview one exercise** to try it. On subsequent screen-off/unlock cycles, one exercise appears over your current app. Fill the last blank to check the answer, then tap **Done** to return to your phone.
+
+**Skip** is fixed at the top and works immediately, even with an incomplete reply. Back also dismisses the exercise. There is no countdown, penalty, or requirement to answer before using the phone. Skipped or unfinished questions create no attempt. Completed answers update progress and mistake review as separate one-question sessions; your active practice session is never replaced.
+
+Disable the mode in Settings or with **Turn off** in its persistent notification. Exercises are not shown on the lock screen or during an unfinished exam. They are suppressed when Android reports ringtone/call/communication audio, and a visible exercise closes if the screen locks, turns off, or call audio starts. The feature does not use accessibility access, phone-state access, full-screen intents, wake locks, or network requests.
+
+Android may suppress overlays over sensitive system screens. Phone-maker battery restrictions, force stop, revoked permissions, or system service management can pause monitoring, so appearance after absolutely every unlock cannot be guaranteed. Reopen SentenceLab, check permissions, and use **Check and resume** if needed. Monitoring attempts to resume after reboot/app updates only if you previously enabled it. An idle monitor does not poll; brief safety checks run only while a question is visible. The ongoing foreground service can still use extra battery. Google Play distribution additionally requires review of the declared `specialUse` foreground-service use case.
 
 ## Build locally
 
@@ -42,6 +56,8 @@ Windows PowerShell:
 ```
 
 The instrumented tests require an emulator or an authorized USB device visible to `adb devices`. Without a device, `assembleDebugAndroidTest` builds the test APK. In Android Studio, open this directory, set the Gradle JDK to 21, install SDK 37.2 via SDK Manager, sync Gradle, and run the `app` configuration.
+
+If the pinned KSP version reports `Number of loaded files in snapshots differs` when switching between build/test task sets, retry with `-Pksp.incremental=false` (or do a clean build). The unlock/overlay instrumented tests should run on a dedicated emulator: they grant overlay/notification access and exercise screen-off/unlock events. Overlay access is restored; notification permission stays granted for the test process because revocation can kill instrumentation.
 
 The app build produces `app/build/outputs/apk/debug/app-debug.apk`. Install from a terminal with `adb install -r app/build/outputs/apk/debug/app-debug.apk`.
 

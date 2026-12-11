@@ -27,6 +27,8 @@ import kotlinx.coroutines.withTimeout
 import org.sentencelab.ai.*
 import org.sentencelab.domain.*
 import org.sentencelab.storage.*
+import org.sentencelab.unlock.UnlockPermissions
+import org.sentencelab.unlock.UnlockPracticeService
 
 data class Notice(@param:StringRes val title: Int, val details: String = "", val count: Int? = null)
 data class Ticket(val session: String, val index: Int, val round: Int) {
@@ -344,6 +346,27 @@ class LabViewModel @Inject constructor(
     fun bookmark(id: String) = operation { repository.toggleBookmark(id) }
 
     fun settings(update: (Preferences) -> Preferences) = operation { preferences.update(update) }
+
+    fun unlockPractice(enabled: Boolean) = operation(R.string.unlock_start_failed) {
+        if (enabled) {
+            check(UnlockPermissions.ready(context)) { context.getString(R.string.unlock_permissions_needed) }
+            preferences.update { it.copy(unlockPractice = true) }
+            try { UnlockPracticeService.start(context) } catch (error: RuntimeException) {
+                preferences.update { it.copy(unlockPractice = false) }
+                throw error
+            }
+        } else {
+            preferences.update { it.copy(unlockPractice = false) }
+            context.stopService(android.content.Intent(context, UnlockPracticeService::class.java))
+        }
+    }
+
+    fun resumeUnlockPractice(preview: Boolean = false) = operation(R.string.unlock_start_failed) {
+        if (mutable.value.preferences.unlockPractice) {
+            check(UnlockPermissions.ready(context)) { context.getString(R.string.unlock_permissions_needed) }
+            UnlockPracticeService.start(context, preview)
+        }
+    }
 
     fun saveAiSettings(configuration: AiConfiguration, key: String?, removeKey: Boolean, saved: () -> Unit) {
         if (mutable.value.aiSettings.saving) return

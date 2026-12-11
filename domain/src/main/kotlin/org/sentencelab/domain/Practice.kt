@@ -4,7 +4,7 @@ import java.time.LocalDate
 import kotlinx.serialization.Serializable
 
 @Serializable
-enum class Mode { QUICK, EXAM, GRAMMAR, REVIEW, CUSTOM, PHRASES }
+enum class Mode { QUICK, EXAM, GRAMMAR, REVIEW, CUSTOM, PHRASES, UNLOCK }
 
 const val DEFAULT_EXAM_SECONDS = 390
 

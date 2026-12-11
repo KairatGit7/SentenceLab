@@ -27,6 +27,7 @@ data class Preferences(
     val haptic: Boolean = true,
     val advance: Boolean = false,
     val goal: Int = 10,
+    val unlockPractice: Boolean = false,
 )
 
 class PreferenceStore(context: Context) {
@@ -42,6 +43,7 @@ class PreferenceStore(context: Context) {
             haptic = this[booleanPreferencesKey("haptic")] ?: true,
             advance = this[booleanPreferencesKey("advance")] ?: false,
             goal = this[intPreferencesKey("goal")] ?: 10,
+            unlockPractice = this[booleanPreferencesKey("unlock_practice")] ?: false,
         )
     }
 
@@ -53,6 +55,7 @@ class PreferenceStore(context: Context) {
             it[booleanPreferencesKey("haptic")] = settings.haptic
             it[booleanPreferencesKey("advance")] = settings.advance
             it[intPreferencesKey("goal")] = settings.goal
+            it[booleanPreferencesKey("unlock_practice")] = settings.unlockPractice
         }
     }
 }

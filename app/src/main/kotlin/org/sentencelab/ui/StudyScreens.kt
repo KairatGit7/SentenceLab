@@ -26,6 +26,7 @@ fun modeName(mode: Mode): Int = when (mode) {
     Mode.REVIEW -> R.string.review
     Mode.CUSTOM -> R.string.custom_mode
     Mode.PHRASES -> R.string.phrase_mode
+    Mode.UNLOCK -> R.string.unlock_practice
 }
 
 @Composable

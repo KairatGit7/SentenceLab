@@ -206,7 +206,7 @@ fun PracticeScreen(state: LabState, model: LabViewModel, back: () -> Unit, progr
 private data class DragToken(val slot: Int? = null, val token: Int? = null)
 
 @Composable
-private fun SentenceEditor(
+internal fun SentenceEditor(
     item: Exercise,
     puzzle: Puzzle,
     result: Evaluation?,

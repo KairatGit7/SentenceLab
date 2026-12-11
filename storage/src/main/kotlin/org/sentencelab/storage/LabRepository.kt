@@ -132,6 +132,29 @@ class LabRepository(private val context: Context, private val db: LabDatabase) {
 
     suspend fun dismiss() = dao.clearActive()
 
+    /** An independent, completed one-item session: never touches clearActive or the resumable draft. */
+    suspend fun recordUnlockPractice(draft: SessionDraft, now: Long) = db.withTransaction {
+        require(draft.options.mode == Mode.UNLOCK && draft.closed && draft.queue.size == 1 && draft.index == 0)
+        val queued = draft.current
+        val puzzle = queued.puzzle
+        require(puzzle.graded && !puzzle.skipped && puzzle.round == 0 && puzzle.elapsedMillis >= 0)
+        val source = requireNotNull(dao.exercise(queued.exerciseId))
+        val item = json.decodeFromString<Exercise>(source.json)
+        val result = SentenceEngine.evaluate(item, puzzle.slots)
+        require(result.outcome != Outcome.INCOMPLETE)
+        val existing = dao.session(draft.id)
+        if (existing != null) {
+            require(existing.json == json.encodeToString(draft))
+            return@withTransaction
+        }
+        dao.saveSession(row(draft, now, active = false))
+        record(AttemptRecord(
+            "${draft.id}:0:0", draft.id, queued.exerciseId, 0, 0, now, activityDate(now),
+            result.outcome == Outcome.CORRECT, puzzle.elapsedMillis, result.response,
+            item.sentencelab.level, item.sentencelab.tags,
+        ), updateReview = true)
+    }
+
     suspend fun commit(draft: SessionDraft, attempts: List<AttemptRecord>, now: Long) = db.withTransaction {
         check(dao.active()?.id == draft.id) { "This practice session is no longer active." }
         dao.saveSession(row(draft, now.takeIf { draft.closed }, active = true))
