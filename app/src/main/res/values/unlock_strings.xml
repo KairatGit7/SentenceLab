@@ -10,7 +10,7 @@
     <string name="unlock_notifications_allowed">Notifications: allowed</string>
     <string name="unlock_notifications_needed">Notifications: permission needed</string>
     <string name="unlock_allow_notifications">Allow monitoring notification</string>
-    <string name="unlock_running">Monitoring is running. Your next unlock will offer one exercise.</string>
+    <string name="unlock_running">The monitoring service is running. Lock and unlock your phone to test it. Phone-maker background restrictions can still prevent exercises.</string>
     <string name="unlock_paused">Monitoring is paused or a permission is missing. Check permissions and resume.</string>
     <string name="unlock_resume">Check and resume</string>
     <string name="unlock_preview">Preview one exercise</string>
@@ -27,4 +27,11 @@
     <string name="unlock_start_failed">Could not start unlock practice</string>
     <string name="unlock_permissions_needed">Allow display over other apps and notifications, then try again.</string>
     <string name="unlock_settings_unavailable">This device could not open the required Android settings</string>
+    <string name="unlock_background_title">Keep unlock practice running in the background</string>
+    <string name="unlock_background_help">If exercises appear only while SentenceLab is open, your phone may be blocking background monitoring. Allow background activity for SentenceLab in your phone settings, then return here and tap Check and resume. Test by going to your home screen, locking, and unlocking the phone. Changing these settings may increase battery use.</string>
+    <string name="unlock_huawei_help">Huawei (including Pura 70): in phone Settings, search for App launch, select SentenceLab, turn off Manage automatically, and enable Auto-launch, Secondary launch, and Run in background. Also search for Battery optimization, select All apps, find SentenceLab, and choose Don\'t allow (optimization). Menu names vary by firmware. The app cannot check Huawei\'s switches, and Android battery access alone is not enough.</string>
+    <string name="unlock_app_launch">Open Huawei App launch</string>
+    <string name="unlock_battery_settings">Open battery optimization settings</string>
+    <string name="unlock_battery_optimized">Android battery optimization is enabled. Find SentenceLab in All apps and disable optimization, or select Unrestricted if offered. This is optional, not a requirement to enable practice.</string>
+    <string name="unlock_battery_unrestricted">Android battery optimization is disabled for SentenceLab. Phone-maker background restrictions may still apply.</string>
 </resources>

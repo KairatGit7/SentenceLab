@@ -1,7 +1,7 @@
 <resources>
     <string name="ai_tutor">AI mistake review</string>
     <string name="ai_settings_intro">Optional: connect your own model to explain mistakes. Normal practice still works offline.</string>
-    <string name="ai_account_note">A ChatGPT or Claude subscription is separate from API billing. Use “Use my AI account” after a mistake to take the question to your existing account.</string>
+    <string name="ai_account_note">Connect ChatGPT above to use an eligible plan inside SentenceLab. The API connection below has separate billing. “Use my AI account” remains a manual copy/share option for other services.</string>
     <string name="ai_configure">Configure AI API</string>
     <string name="ai_disconnect">Delete API connection</string>
     <string name="ai_connection_summary">%1$s · %2$s</string>

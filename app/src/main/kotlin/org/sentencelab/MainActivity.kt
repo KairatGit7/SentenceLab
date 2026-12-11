@@ -179,7 +179,7 @@ private fun LabNavigation(state: LabState, model: LabViewModel) {
                 entryProvider = entryProvider {
                     entry<Route> { key ->
                         when (key) {
-                            Route.HOME -> HomeScreen(state, resume, { start(it, null, null) }) { navigate(Route.PROGRESS) }
+                            Route.HOME -> HomeScreen(state, resume, { start(it, null, null) }, { navigate(Route.PROGRESS) }, { model.openTutor() })
                             Route.PRACTICE -> ModeScreen(state, { start(it, null, null) }, resume)
                             Route.LIBRARY -> LibraryScreen(state, model, start)
                             Route.PROGRESS -> ProgressScreen(state) { start(PracticeOptions(mode = Mode.REVIEW), null, null) }
@@ -191,6 +191,8 @@ private fun LabNavigation(state: LabState, model: LabViewModel) {
             )
         }
     }
+    TutorDialog(state, model)
+    ChatGptWelcome(state, model)
     state.notice?.let { notice ->
         val label = if (notice.count != null) stringResource(notice.title, notice.count) else stringResource(notice.title)
         AlertDialog(

@@ -35,6 +35,7 @@ import org.sentencelab.domain.*
 
 @Composable
 fun AiSettingsCard(state: LabState, model: LabViewModel) {
+    ChatGptSettingsCard(state, model)
     var configure by remember { mutableStateOf(false) }
     val settings = state.aiSettings
     Section(stringResource(R.string.ai_tutor))
@@ -125,6 +126,8 @@ fun AiReviewCard(item: Exercise, result: Evaluation, ticket: Ticket, state: LabS
     var configure by remember(ticket) { mutableStateOf(false) }
     var consent by remember(ticket) { mutableStateOf(false) }
     var account by remember(ticket) { mutableStateOf(false) }
+    var chatGptSetup by remember(ticket) { mutableStateOf(false) }
+    var useChatGpt by remember(ticket) { mutableStateOf(false) }
     val configuration = state.aiSettings.configuration
     val review = state.aiReviews[ticket]
     val loading = state.aiActive == ticket
@@ -135,11 +138,19 @@ fun AiReviewCard(item: Exercise, result: Evaluation, ticket: Ticket, state: LabS
         Text(stringResource(R.string.ai_tutor), style = MaterialTheme.typography.titleMedium)
         Text(stringResource(R.string.ai_review_intro), style = MaterialTheme.typography.bodySmall)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedButton(onClick = { if (configuration.saved) consent = true else configure = true },
-                enabled = state.aiSettings.loaded && !state.aiSettings.saving && state.aiActive == null && !tooLarge,
+            OutlinedButton(onClick = {
+                useChatGpt = true
+                if (state.chatGpt.connected && state.chatGpt.planEnabled && state.chatGpt.model.isNotBlank()) consent = true else chatGptSetup = true
+            }, enabled = state.aiActive == null && !state.tutor.sending && !state.chatGpt.busy && !tooLarge,
+                modifier = Modifier.testTag("aiAskChatGpt")) { Text(stringResource(R.string.chatgpt_explain)) }
+            OutlinedButton(onClick = { useChatGpt = false; if (configuration.saved) consent = true else configure = true },
+                enabled = state.aiSettings.loaded && !state.aiSettings.saving && state.aiActive == null && !state.tutor.sending && !tooLarge,
                 modifier = Modifier.testTag("aiAsk")) { Text(stringResource(R.string.ai_ask)) }
             TextButton(onClick = { account = true }, enabled = !tooLarge, modifier = Modifier.testTag("aiAccount")) {
                 Text(stringResource(R.string.ai_use_account))
+            }
+            TextButton(onClick = { model.openTutor(ticket) }, enabled = !tooLarge, modifier = Modifier.testTag("aiDiscuss")) {
+                Text(stringResource(R.string.tutor_discuss))
             }
         }
         if (tooLarge) Text(stringResource(R.string.ai_error_size), color = MaterialTheme.colorScheme.error)
@@ -149,7 +160,7 @@ fun AiReviewCard(item: Exercise, result: Evaluation, ticket: Ticket, state: LabS
             TextButton(onClick = model::cancelAiReview) { Text(stringResource(R.string.cancel)) }
         }
         review?.error?.let {
-            Text(stringResource(aiFailureMessage(it)), color = MaterialTheme.colorScheme.error,
+            Text(stringResource(if (review.chatGpt) chatGptFailureMessage(it) else aiFailureMessage(it)), color = MaterialTheme.colorScheme.error,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
         }
         if (!review?.text.isNullOrEmpty()) {
@@ -160,14 +171,26 @@ fun AiReviewCard(item: Exercise, result: Evaluation, ticket: Ticket, state: LabS
         }
     }
     if (configure) AiSettingsDialog(state, model) { configure = false }
+    if (chatGptSetup) AlertDialog(
+        onDismissRequest = { chatGptSetup = false },
+        title = { Text(stringResource(R.string.chatgpt_title)) },
+        text = { Column(Modifier.verticalScroll(rememberScrollState())) { ChatGptSettingsCard(state, model) } },
+        confirmButton = { TextButton(onClick = { chatGptSetup = false }) { Text(stringResource(R.string.ok)) } },
+    )
     if (consent) {
         AlertDialog(
             onDismissRequest = { consent = false },
             title = { Text(stringResource(R.string.ai_send_title)) },
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(stringResource(R.string.ai_send_consent, configuration.host, configuration.model))
-                    Text(configuration.baseUrl, style = MaterialTheme.typography.bodySmall)
+                    if (useChatGpt) {
+                        Text(stringResource(R.string.chatgpt_review_consent, state.chatGpt.model))
+                        Text(state.chatGpt.accounts.firstOrNull { it.id == state.chatGpt.active }?.label.orEmpty())
+                        ChatGptUsageLink()
+                    } else {
+                        Text(stringResource(R.string.ai_send_consent, configuration.host, configuration.model))
+                        Text(configuration.baseUrl, style = MaterialTheme.typography.bodySmall)
+                    }
                     Text(stringResource(R.string.ai_data_preview), style = MaterialTheme.typography.titleSmall)
                     SelectionContainer(Modifier.heightIn(max = 260.dp).verticalScroll(rememberScrollState())) {
                         Text(data, style = MaterialTheme.typography.bodySmall)
@@ -175,7 +198,7 @@ fun AiReviewCard(item: Exercise, result: Evaluation, ticket: Ticket, state: LabS
                 }
             },
             confirmButton = {
-                TextButton(onClick = { consent = false; model.requestAiReview(ticket) }, modifier = Modifier.testTag("aiSend")) {
+                TextButton(onClick = { consent = false; model.requestAiReview(ticket, useChatGpt) }, modifier = Modifier.testTag("aiSend")) {
                     Text(stringResource(R.string.ai_send))
                 }
             },
@@ -233,7 +256,7 @@ private fun AiAccountDialog(item: Exercise, result: Evaluation, initialLanguage:
 }
 
 @StringRes
-private fun aiFailureMessage(failure: AiFailure): Int = when (failure) {
+internal fun aiFailureMessage(failure: AiFailure): Int = when (failure) {
     AiFailure.CONFIGURATION -> R.string.ai_error_configuration
     AiFailure.KEY_DESTINATION -> R.string.ai_error_destination
     AiFailure.CREDENTIALS -> R.string.ai_error_credentials
@@ -244,4 +267,9 @@ private fun aiFailureMessage(failure: AiFailure): Int = when (failure) {
     AiFailure.RESPONSE -> R.string.ai_error_response
     AiFailure.TOO_LARGE -> R.string.ai_error_size
     AiFailure.STORAGE -> R.string.ai_error_storage
+    AiFailure.SIGN_IN -> R.string.chatgpt_error_sign_in
+    AiFailure.REAUTHENTICATE -> R.string.chatgpt_error_reauthenticate
+    AiFailure.PLAN_PERMISSION -> R.string.chatgpt_error_permission
+    AiFailure.PLAN_LIMIT -> R.string.chatgpt_error_limit
+    AiFailure.PLAN_UNAVAILABLE -> R.string.chatgpt_error_unavailable
 }

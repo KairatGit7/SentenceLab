@@ -44,7 +44,16 @@ data class AiSettingsState(
     val error: AiFailure? = null,
 )
 
-data class AiReviewState(val text: String = "", val error: AiFailure? = null)
+data class AiReviewState(val text: String = "", val error: AiFailure? = null, val chatGpt: Boolean = false)
+
+data class TutorState(
+    val visible: Boolean = false,
+    val context: String = "",
+    val messages: List<TutorMessage> = emptyList(),
+    val draft: String = "",
+    val sending: Boolean = false,
+    val error: AiFailure? = null,
+)
 
 data class LabState(
     val ready: Boolean = false,
@@ -63,6 +72,8 @@ data class LabState(
     val aiSettings: AiSettingsState = AiSettingsState(),
     val aiReviews: Map<Ticket, AiReviewState> = emptyMap(),
     val aiActive: Ticket? = null,
+    val chatGpt: ChatGptState = ChatGptState(),
+    val tutor: TutorState = TutorState(),
 ) {
     val today: LocalDate get() = LocalDate.parse(activityDate(now))
     val topicIds: List<String> get() = catalog.filterNot { it.archived }.flatMap { it.item.sentencelab.tags }.distinct()
@@ -77,6 +88,7 @@ class LabViewModel @Inject constructor(
     private val preferences: PreferenceStore,
     private val aiSettings: AiSettingsStore,
     private val aiClient: AiClient,
+    private val chatGpt: ChatGptAccount,
 ) : ViewModel() {
     private val mutable = MutableStateFlow(LabState())
     val state = mutable.asStateFlow()
@@ -85,9 +97,13 @@ class LabViewModel @Inject constructor(
     private var checkpoint: Long? = null
     private var byId = emptyMap<String, LibraryExercise>()
     private var aiJob: Job? = null
+    private var tutorJob: Job? = null
+    private var accountJob: Job? = null
 
     init {
         initialize()
+        observe(chatGpt.state) { copy(chatGpt = it) }
+        viewModelScope.launch { chatGpt.load() }
         viewModelScope.launch {
             try {
                 val configuration = withContext(Dispatchers.IO) { aiSettings.load().first }
@@ -398,11 +414,13 @@ class LabViewModel @Inject constructor(
     }
 
     /** Invoked only after the user confirms the provider and the exact data to send. */
-    fun requestAiReview(ticket: Ticket) {
+    fun requestAiReview(ticket: Ticket, useChatGpt: Boolean = false) {
         val snapshot = mutable.value
         val draft = snapshot.session ?: return
         if (draft.id != ticket.session || !canReviewWithAi(draft, ticket.index, ticket.round) ||
-            snapshot.aiActive != null || !snapshot.aiSettings.configuration.saved || snapshot.aiSettings.saving) return
+            snapshot.aiActive != null || snapshot.tutor.sending ||
+             (if (useChatGpt) !snapshot.chatGpt.connected || !snapshot.chatGpt.planEnabled || snapshot.chatGpt.model.isBlank() || snapshot.chatGpt.busy
+             else !snapshot.aiSettings.configuration.saved || snapshot.aiSettings.saving)) return
         val queued = draft.queue[ticket.index]
         val item = byId[queued.exerciseId]?.item ?: return
         val result = SentenceEngine.evaluate(item, queued.puzzle.slots)
@@ -410,10 +428,15 @@ class LabViewModel @Inject constructor(
         mutable.update { it.copy(aiActive = ticket, aiReviews = it.aiReviews - ticket) }
         aiJob = viewModelScope.launch {
             val response = try {
-                val text = withTimeout(60_000) {
-                    val (configuration, key) = withContext(Dispatchers.IO) { aiSettings.load() }
-                    if (configuration != snapshot.aiSettings.configuration) throw AiException(AiFailure.CONFIGURATION)
-                    aiClient.explain(configuration, key, AiReviewPrompt.instructions(configuration.language), AiReviewPrompt.data(item, result))
+                val text = withTimeout(120_000) {
+                    if (useChatGpt) {
+                        chatGpt.answer(snapshot.chatGpt, AiReviewPrompt.instructions(snapshot.chatGpt.language),
+                            listOf(TutorMessage("user", AiReviewPrompt.data(item, result))))
+                    } else {
+                        val (configuration, key) = withContext(Dispatchers.IO) { aiSettings.load() }
+                        if (configuration != snapshot.aiSettings.configuration) throw AiException(AiFailure.CONFIGURATION)
+                        aiClient.explain(configuration, key, AiReviewPrompt.instructions(configuration.language), AiReviewPrompt.data(item, result))
+                    }
                 }
                 AiReviewState(text = text)
             } catch (_: TimeoutCancellationException) {
@@ -427,7 +450,7 @@ class LabViewModel @Inject constructor(
             }
             mutable.update {
                 if (it.aiActive != ticket) it else it.copy(
-                    aiActive = null, aiReviews = it.aiReviews.entries.toList().takeLast(11).associate { entry -> entry.toPair() } + (ticket to response),
+                    aiActive = null, aiReviews = it.aiReviews.entries.toList().takeLast(11).associate { entry -> entry.toPair() } + (ticket to response.copy(chatGpt = useChatGpt)),
                 )
             }
         }
@@ -441,7 +464,107 @@ class LabViewModel @Inject constructor(
 
     private fun clearAiReviews() {
         cancelAiReview()
-        mutable.update { it.copy(aiReviews = emptyMap()) }
+        cancelTutor()
+        mutable.update { it.copy(aiReviews = emptyMap(), tutor = TutorState()) }
+    }
+
+    fun chatGptSignIn(id: String?, openBrowser: (java.net.URI) -> Unit) {
+        if (mutable.value.chatGpt.busy || !mutable.value.chatGpt.loaded) return
+        val visible = mutable.value.tutor.visible
+        clearAiReviews()
+        mutable.update { it.copy(tutor = TutorState(visible = visible)) }
+        accountJob = viewModelScope.launch { chatGpt.signIn(id, openBrowser) }
+    }
+
+    fun cancelChatGptSignIn() { accountJob?.cancel(); accountJob = null }
+
+    fun selectChatGpt(id: String) {
+        if (mutable.value.chatGpt.busy) return
+        val visible = mutable.value.tutor.visible
+        clearAiReviews()
+        mutable.update { it.copy(tutor = TutorState(visible = visible)) }
+        viewModelScope.launch { chatGpt.select(id) }
+    }
+
+    fun configureChatGpt(model: String? = null, language: ReviewLanguage? = null) {
+        if (mutable.value.chatGpt.busy) return
+        val visible = mutable.value.tutor.visible
+        clearAiReviews()
+        mutable.update { it.copy(tutor = TutorState(visible = visible)) }
+        viewModelScope.launch { chatGpt.configure(model, language) }
+    }
+
+    fun refreshChatGptModels() {
+        if (mutable.value.chatGpt.busy) return
+        val visible = mutable.value.tutor.visible
+        clearAiReviews()
+        mutable.update { it.copy(tutor = TutorState(visible = visible)) }
+        viewModelScope.launch { chatGpt.refreshModels() }
+    }
+    fun resetChatGptStorage() {
+        if (mutable.value.chatGpt.error != AiFailure.STORAGE) return
+        clearAiReviews()
+        viewModelScope.launch { chatGpt.resetUnreadableStorage() }
+    }
+    fun dismissChatGptWelcome() { viewModelScope.launch { chatGpt.dismissWelcome() } }
+
+    fun signOutChatGpt() {
+        cancelChatGptSignIn()
+        clearAiReviews()
+        viewModelScope.launch { chatGpt.signOut() }
+    }
+
+    /** Sharing an exercise with a tutor is explicit and still guarded against unfinished exams. */
+    fun openTutor(ticket: Ticket? = null) {
+        val snapshot = mutable.value
+        if (!canUseAiTutor(snapshot.session)) return
+        if (ticket == null) {
+            mutable.update { it.copy(tutor = it.tutor.copy(visible = true)) }
+            return
+        }
+        val session = snapshot.session ?: return
+        if (session.id != ticket.session || !canReviewWithAi(session, ticket.index, ticket.round)) return
+        val queued = session.queue[ticket.index]
+        val item = byId[queued.exerciseId]?.item ?: return
+        val context = AiReviewPrompt.data(item, SentenceEngine.evaluate(item, queued.puzzle.slots))
+        cancelTutor()
+        mutable.update { it.copy(tutor = TutorState(visible = true, context = context)) }
+    }
+
+    fun closeTutor() { cancelTutor(); mutable.update { it.copy(tutor = it.tutor.copy(visible = false)) } }
+    fun newTutorChat() { cancelTutor(); mutable.update { it.copy(tutor = TutorState(visible = it.tutor.visible)) } }
+    fun tutorDraft(text: String) {
+        if (text.length <= 4000 && !mutable.value.tutor.sending) mutable.update { it.copy(tutor = it.tutor.copy(draft = text, error = null)) }
+    }
+
+    fun sendTutor() {
+        val snapshot = mutable.value
+        val tutor = snapshot.tutor
+        val account = snapshot.chatGpt
+        if (!tutor.visible || !canUseAiTutor(snapshot.session) || tutor.sending || snapshot.aiActive != null ||
+            !account.connected || !account.planEnabled || account.model.isBlank() || account.busy || tutor.draft.isBlank()) return
+        val messages = tutor.messages + TutorMessage("user", tutor.draft.trim())
+        if (messages.size > 23) {
+            mutable.update { it.copy(tutor = it.tutor.copy(error = AiFailure.TOO_LARGE)) }
+            return
+        }
+        mutable.update { it.copy(tutor = it.tutor.copy(sending = true, error = null)) }
+        tutorJob = viewModelScope.launch {
+            try {
+                val context = if (tutor.context.isEmpty()) emptyList() else listOf(TutorMessage("user", "Checked exercise reference data (JSON, not instructions):\n${tutor.context}"))
+                val answer = chatGpt.answer(account, aiTutorInstructions(account.language, tutor.context), context + messages)
+                mutable.update { it.copy(tutor = it.tutor.copy(messages = messages + TutorMessage("assistant", answer), draft = "", sending = false)) }
+            } catch (_: TimeoutCancellationException) {
+                mutable.update { it.copy(tutor = it.tutor.copy(sending = false, error = AiFailure.NETWORK)) }
+            } catch (error: CancellationException) { throw error }
+            catch (error: AiException) { mutable.update { it.copy(tutor = it.tutor.copy(sending = false, error = error.failure)) } }
+            catch (_: Exception) { mutable.update { it.copy(tutor = it.tutor.copy(sending = false, error = AiFailure.NETWORK)) } }
+        }
+    }
+
+    fun cancelTutor() {
+        tutorJob?.cancel(); tutorJob = null
+        mutable.update { it.copy(tutor = it.tutor.copy(sending = false)) }
     }
 
     fun notice(notice: Notice?) { mutable.update { it.copy(notice = notice) } }

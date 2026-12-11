@@ -16,6 +16,14 @@ import org.sentencelab.unlock.UnlockPermissions
 class UnlockSettingsUiTest {
     @get:Rule val ui = createAndroidComposeRule<MainActivity>()
 
+    @Test fun backgroundHelpIsAvailableWithoutEnablingPractice(): Unit = runBlocking {
+        ui.waitUntilAtLeastOneExists(hasTestTag("nav-settings"), 45_000)
+        ui.onNodeWithTag("nav-settings").performClick()
+        ui.onNodeWithTag("unlockBatterySettings").performScrollTo().assertIsDisplayed().assertIsEnabled()
+        ui.onNodeWithText(ui.activity.getString(R.string.unlock_background_help)).performScrollTo().assertIsDisplayed()
+        assertFalse(PreferenceStore(ui.activity).settings.first().unlockPractice)
+    }
+
     @Test fun optingInRequiresConfirmationAndCancelKeepsItDisabled(): Unit = runBlocking {
         ui.waitUntilAtLeastOneExists(hasTestTag("nav-settings"), 45_000)
         ui.onNodeWithTag("nav-settings").performClick()

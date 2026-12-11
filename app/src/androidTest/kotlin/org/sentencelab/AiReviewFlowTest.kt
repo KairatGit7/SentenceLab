@@ -84,6 +84,17 @@ class AiReviewFlowTest {
         }
     }
 
+    @Test fun checkedMistakeCanBeDiscussedWithoutAutomaticallySendingIt() {
+        openExercise()
+        placeWrongAnswer()
+        ui.onNodeWithTag("aiDiscuss").performScrollTo().performClick()
+        ui.onNodeWithTag("tutorChat").assertExists()
+        ui.onNodeWithTag("tutorContext").performScrollTo().assertTextContains(item.prompt, substring = true)
+        ui.onNodeWithTag("tutorSend").assertIsNotEnabled()
+        ui.onNodeWithText("Close tutor").performClick()
+        ui.onNodeWithTag("aiReview").assertExists()
+    }
+
     private fun openExercise() {
         ui.waitUntilAtLeastOneExists(hasTestTag("nav-library"), 45_000)
         ui.onNodeWithTag("nav-library").performClick()

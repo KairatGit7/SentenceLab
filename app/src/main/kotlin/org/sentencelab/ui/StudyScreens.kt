@@ -67,6 +67,7 @@ fun HomeScreen(
     resume: () -> Unit,
     start: (PracticeOptions) -> Unit,
     viewProgress: () -> Unit,
+    openTutor: () -> Unit,
 ) {
     val stats = remember(state.records, state.today) { calculateStatistics(state.records, state.today) }
     val overall = remember(state.records) { Totals(state.records.size, state.records.count { it.correct }) }
@@ -77,6 +78,9 @@ fun HomeScreen(
         .sortedBy { it.value.percentage }.take(3).map { it.key }
     StudyColumn {
         Heading(stringResource(R.string.app_name), stringResource(R.string.home_intro))
+        OutlinedButton(onClick = openTutor, enabled = canUseAiTutor(state.session), modifier = Modifier.testTag("homeTutor")) {
+            Text(stringResource(R.string.tutor_open))
+        }
         LabCard(color = MaterialTheme.colorScheme.primaryContainer) {
             val active = state.session != null
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {

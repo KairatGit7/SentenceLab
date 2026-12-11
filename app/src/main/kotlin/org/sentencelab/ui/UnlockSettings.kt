@@ -1,7 +1,6 @@
 package org.sentencelab.ui
 
 import android.Manifest
-import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
@@ -27,6 +26,7 @@ import org.sentencelab.LabState
 import org.sentencelab.LabViewModel
 import org.sentencelab.Notice
 import org.sentencelab.R
+import org.sentencelab.unlock.UnlockBackgroundSettings
 import org.sentencelab.unlock.UnlockMonitorStatus
 import org.sentencelab.unlock.UnlockPermissions
 
@@ -36,10 +36,12 @@ fun UnlockSettingsCard(state: LabState, model: LabViewModel) {
     var setup by rememberSaveable { mutableStateOf(false) }
     var overlays by remember { mutableStateOf(Settings.canDrawOverlays(context)) }
     var notifications by remember { mutableStateOf(UnlockPermissions.notificationsAllowed(context)) }
+    var batteryUnrestricted by remember { mutableStateOf(UnlockBackgroundSettings.batteryUnrestricted(context)) }
     val running by UnlockMonitorStatus.running.collectAsStateWithLifecycle()
     fun refresh() {
         overlays = Settings.canDrawOverlays(context)
         notifications = UnlockPermissions.notificationsAllowed(context)
+        batteryUnrestricted = UnlockBackgroundSettings.batteryUnrestricted(context)
     }
     LifecycleResumeEffect(Unit) {
         UnlockPermissions.createChannel(context)
@@ -48,9 +50,10 @@ fun UnlockSettingsCard(state: LabState, model: LabViewModel) {
     }
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { refresh() }
     val settings = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { refresh() }
-    fun open(intent: Intent) {
-        try { settings.launch(intent) } catch (_: ActivityNotFoundException) { model.notice(Notice(R.string.unlock_settings_unavailable)) }
+    fun openSettings(intents: List<Intent>) {
+        if (!UnlockBackgroundSettings.open(intents) { settings.launch(it) }) model.notice(Notice(R.string.unlock_settings_unavailable))
     }
+    fun open(intent: Intent) = openSettings(listOf(intent))
     fun requestNotifications() {
         if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
             permission.launch(Manifest.permission.POST_NOTIFICATIONS)
@@ -78,6 +81,7 @@ fun UnlockSettingsCard(state: LabState, model: LabViewModel) {
             }
         }
         Text(stringResource(R.string.unlock_limitations), style = MaterialTheme.typography.bodySmall)
+        UnlockBackgroundHelp(batteryUnrestricted, open = ::openSettings)
     }
     if (setup) AlertDialog(
         onDismissRequest = { setup = false },
@@ -91,6 +95,7 @@ fun UnlockSettingsCard(state: LabState, model: LabViewModel) {
                 }) { Text(stringResource(R.string.unlock_allow_overlay)) }
                 Text(stringResource(if (notifications) R.string.unlock_notifications_allowed else R.string.unlock_notifications_needed))
                 if (!notifications) OutlinedButton(onClick = ::requestNotifications) { Text(stringResource(R.string.unlock_allow_notifications)) }
+                UnlockBackgroundHelp(batteryUnrestricted, open = ::openSettings)
                 Text(stringResource(R.string.unlock_limitations), style = MaterialTheme.typography.bodySmall)
             }
         },
@@ -100,4 +105,26 @@ fun UnlockSettingsCard(state: LabState, model: LabViewModel) {
         },
         dismissButton = { TextButton(onClick = { setup = false }) { Text(stringResource(R.string.cancel)) } },
     )
+}
+
+@Composable
+internal fun UnlockBackgroundHelp(
+    batteryUnrestricted: Boolean,
+    huawei: Boolean = UnlockBackgroundSettings.isHuawei(),
+    open: (List<Intent>) -> Unit,
+) {
+    val context = LocalContext.current
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.testTag("unlockBackgroundHelp")) {
+        Text(stringResource(R.string.unlock_background_title), style = MaterialTheme.typography.titleSmall)
+        Text(stringResource(R.string.unlock_background_help), style = MaterialTheme.typography.bodySmall)
+        if (huawei) {
+            Text(stringResource(R.string.unlock_huawei_help), style = MaterialTheme.typography.bodySmall)
+            OutlinedButton(onClick = { open(UnlockBackgroundSettings.appLaunch(context)) },
+                modifier = Modifier.testTag("unlockAppLaunch")) { Text(stringResource(R.string.unlock_app_launch)) }
+        }
+        Text(stringResource(if (batteryUnrestricted) R.string.unlock_battery_unrestricted else R.string.unlock_battery_optimized),
+            style = MaterialTheme.typography.bodySmall)
+        OutlinedButton(onClick = { open(UnlockBackgroundSettings.batteryOptimization(context)) },
+            modifier = Modifier.testTag("unlockBatterySettings")) { Text(stringResource(R.string.unlock_battery_settings)) }
+    }
 }

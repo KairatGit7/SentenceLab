@@ -16,6 +16,7 @@ data class AiConfiguration(
 
 enum class AiFailure {
     CONFIGURATION, KEY_DESTINATION, CREDENTIALS, RATE_LIMIT, SERVER, HTTP, NETWORK, RESPONSE, TOO_LARGE, STORAGE,
+    SIGN_IN, REAUTHENTICATE, PLAN_PERMISSION, PLAN_LIMIT, PLAN_UNAVAILABLE,
 }
 
 class AiException(val failure: AiFailure) : Exception(failure.name)
